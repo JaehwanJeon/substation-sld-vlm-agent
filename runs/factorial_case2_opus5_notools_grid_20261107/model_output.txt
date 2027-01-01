@@ -1,0 +1,119 @@
+Looking at the drawing I read it as a 500 kV breaker‑and‑a‑half yard (north/south buses, BAY 1 complete with three breakers, BAY 2 with only disconnects), two 500/230‑12 kV autotransformers, and a 230 kV breaker‑and‑a‑half yard with two diameters (north/south buses). Three circuits leave the sheet: the 500 kV line to Imperial Valley and the two 230 kV lines to Sycamore Canyon.
+
+```json
+{
+  "nodes": [
+    {"id": "bus500n", "kind": "bus", "label": "500KV NORTH BUS", "x": 423, "y": 822, "voltage_kv": 500},
+    {"id": "bus500s", "kind": "bus", "label": "500KV SOUTH BUS", "x": 1265, "y": 822, "voltage_kv": 500},
+
+    {"id": "t_iv", "kind": "terminal", "label": "500KV T/L TO IMPERIAL VALLEY", "x": 238, "y": 1310, "voltage_kv": 500},
+    {"id": "ds_iv1", "kind": "disconnect", "x": 299, "y": 1273, "voltage_kv": 500},
+    {"id": "ds_iv2", "kind": "disconnect", "x": 393, "y": 1273, "voltage_kv": 500},
+
+    {"id": "ds_b1_1", "kind": "disconnect", "x": 475, "y": 1384, "voltage_kv": 500},
+    {"id": "cb_b1_1", "kind": "breaker", "x": 576, "y": 1384, "voltage_kv": 500},
+    {"id": "ds_b1_2", "kind": "disconnect", "x": 677, "y": 1384, "voltage_kv": 500},
+    {"id": "j_b1_iv", "kind": "junction", "x": 710, "y": 1384, "voltage_kv": 500},
+    {"id": "ds_b1_3", "kind": "disconnect", "x": 734, "y": 1384, "voltage_kv": 500},
+    {"id": "cb_b1_2", "kind": "breaker", "x": 834, "y": 1384, "voltage_kv": 500},
+    {"id": "ds_b1_4", "kind": "disconnect", "x": 938, "y": 1384, "voltage_kv": 500},
+    {"id": "j_b1_t2", "kind": "junction", "x": 984, "y": 1384, "voltage_kv": 500},
+    {"id": "ds_b1_5", "kind": "disconnect", "x": 1025, "y": 1384, "voltage_kv": 500},
+    {"id": "cb_b1_3", "kind": "breaker", "x": 1115, "y": 1384, "voltage_kv": 500},
+    {"id": "ds_b1_6", "kind": "disconnect", "x": 1224, "y": 1384, "voltage_kv": 500},
+
+    {"id": "ds_b2_1", "kind": "disconnect", "x": 503, "y": 814, "voltage_kv": 500},
+    {"id": "j_b2_t1", "kind": "junction", "x": 984, "y": 814, "voltage_kv": 500},
+    {"id": "ds_b2_2", "kind": "disconnect", "x": 1199, "y": 814, "voltage_kv": 500},
+
+    {"id": "xfmr1", "kind": "transformer", "label": "500/230-12KV AUTO TRANSFORMER #1", "x": 1547, "y": 682},
+    {"id": "xfmr2", "kind": "transformer", "label": "500/230-12KV AUTO TRANSFORMER #2", "x": 1547, "y": 1360},
+
+    {"id": "bus230n", "kind": "bus", "label": "230KV NORTH BUS", "x": 2039, "y": 1070, "voltage_kv": 230},
+    {"id": "bus230s", "kind": "bus", "label": "230KV SOUTH BUS", "x": 2964, "y": 1070, "voltage_kv": 230},
+
+    {"id": "ds_u1", "kind": "disconnect", "x": 2102, "y": 748, "voltage_kv": 230},
+    {"id": "cb_u1", "kind": "breaker", "x": 2206, "y": 748, "voltage_kv": 230},
+    {"id": "ds_u2", "kind": "disconnect", "x": 2308, "y": 748, "voltage_kv": 230},
+    {"id": "j_u_t1", "kind": "junction", "x": 2362, "y": 748, "voltage_kv": 230},
+    {"id": "ds_u3", "kind": "disconnect", "x": 2411, "y": 748, "voltage_kv": 230},
+    {"id": "cb_u2", "kind": "breaker", "x": 2509, "y": 748, "voltage_kv": 230},
+    {"id": "ds_u4", "kind": "disconnect", "x": 2607, "y": 748, "voltage_kv": 230},
+    {"id": "j_u_syc2", "kind": "junction", "x": 2672, "y": 748, "voltage_kv": 230},
+    {"id": "ds_u5", "kind": "disconnect", "x": 2721, "y": 748, "voltage_kv": 230},
+    {"id": "cb_u3", "kind": "breaker", "x": 2811, "y": 748, "voltage_kv": 230},
+    {"id": "ds_u6", "kind": "disconnect", "x": 2914, "y": 748, "voltage_kv": 230},
+    {"id": "t_syc2", "kind": "terminal", "label": "230KV T/L TO SYCAMORE CANYON #2", "x": 2835, "y": 640, "voltage_kv": 230},
+
+    {"id": "ds_l1", "kind": "disconnect", "x": 2102, "y": 1426, "voltage_kv": 230},
+    {"id": "cb_l1", "kind": "breaker", "x": 2206, "y": 1426, "voltage_kv": 230},
+    {"id": "ds_l2", "kind": "disconnect", "x": 2308, "y": 1426, "voltage_kv": 230},
+    {"id": "j_l_t2", "kind": "junction", "x": 2362, "y": 1426, "voltage_kv": 230},
+    {"id": "ds_l3", "kind": "disconnect", "x": 2411, "y": 1426, "voltage_kv": 230},
+    {"id": "cb_l2", "kind": "breaker", "x": 2509, "y": 1426, "voltage_kv": 230},
+    {"id": "ds_l4", "kind": "disconnect", "x": 2607, "y": 1426, "voltage_kv": 230},
+    {"id": "j_l_syc1", "kind": "junction", "x": 2672, "y": 1426, "voltage_kv": 230},
+    {"id": "ds_l5", "kind": "disconnect", "x": 2721, "y": 1426, "voltage_kv": 230},
+    {"id": "cb_l3", "kind": "breaker", "x": 2811, "y": 1426, "voltage_kv": 230},
+    {"id": "ds_l6", "kind": "disconnect", "x": 2914, "y": 1426, "voltage_kv": 230},
+    {"id": "t_syc1", "kind": "terminal", "label": "230KV T/L TO SYCAMORE CANYON #1", "x": 2835, "y": 1326, "voltage_kv": 230}
+  ],
+  "edges": [
+    {"a": "bus500n", "b": "ds_b1_1"},
+    {"a": "ds_b1_1", "b": "cb_b1_1"},
+    {"a": "cb_b1_1", "b": "ds_b1_2"},
+    {"a": "ds_b1_2", "b": "j_b1_iv"},
+    {"a": "j_b1_iv", "b": "ds_b1_3"},
+    {"a": "ds_b1_3", "b": "cb_b1_2"},
+    {"a": "cb_b1_2", "b": "ds_b1_4"},
+    {"a": "ds_b1_4", "b": "j_b1_t2"},
+    {"a": "j_b1_t2", "b": "ds_b1_5"},
+    {"a": "ds_b1_5", "b": "cb_b1_3"},
+    {"a": "cb_b1_3", "b": "ds_b1_6"},
+    {"a": "ds_b1_6", "b": "bus500s"},
+
+    {"a": "bus500n", "b": "ds_b2_1"},
+    {"a": "ds_b2_1", "b": "j_b2_t1"},
+    {"a": "j_b2_t1", "b": "ds_b2_2"},
+    {"a": "ds_b2_2", "b": "bus500s"},
+
+    {"a": "t_iv", "b": "ds_iv1"},
+    {"a": "ds_iv1", "b": "ds_iv2"},
+    {"a": "ds_iv2", "b": "j_b1_iv"},
+
+    {"a": "xfmr1", "b": "j_b2_t1"},
+    {"a": "xfmr2", "b": "j_b1_t2"},
+    {"a": "xfmr1", "b": "j_u_t1"},
+    {"a": "xfmr2", "b": "j_l_t2"},
+
+    {"a": "bus230n", "b": "ds_u1"},
+    {"a": "ds_u1", "b": "cb_u1"},
+    {"a": "cb_u1", "b": "ds_u2"},
+    {"a": "ds_u2", "b": "j_u_t1"},
+    {"a": "j_u_t1", "b": "ds_u3"},
+    {"a": "ds_u3", "b": "cb_u2"},
+    {"a": "cb_u2", "b": "ds_u4"},
+    {"a": "ds_u4", "b": "j_u_syc2"},
+    {"a": "j_u_syc2", "b": "ds_u5"},
+    {"a": "ds_u5", "b": "cb_u3"},
+    {"a": "cb_u3", "b": "ds_u6"},
+    {"a": "ds_u6", "b": "bus230s"},
+    {"a": "t_syc2", "b": "j_u_syc2"},
+
+    {"a": "bus230n", "b": "ds_l1"},
+    {"a": "ds_l1", "b": "cb_l1"},
+    {"a": "cb_l1", "b": "ds_l2"},
+    {"a": "ds_l2", "b": "j_l_t2"},
+    {"a": "j_l_t2", "b": "ds_l3"},
+    {"a": "ds_l3", "b": "cb_l2"},
+    {"a": "cb_l2", "b": "ds_l4"},
+    {"a": "ds_l4", "b": "j_l_syc1"},
+    {"a": "j_l_syc1", "b": "ds_l5"},
+    {"a": "ds_l5", "b": "cb_l3"},
+    {"a": "cb_l3", "b": "ds_l6"},
+    {"a": "ds_l6", "b": "bus230s"},
+    {"a": "t_syc1", "b": "j_l_syc1"}
+  ],
+  "report": "COUNTS: 47 nodes - 4 bus (500 kV north/south, 230 kV north/south), 9 breaker (3 in 500 kV BAY 1, 3 in each 230 kV diameter), 22 disconnect, 7 junction, 3 terminal, 2 transformer; 49 edges. Terminal check: each terminal has exactly 1 edge, each breaker/disconnect exactly 2, each junction exactly 3.\n\nEASY: the two 230 kV breaker-and-a-half diameters (bus - DS - CB - DS - tap - DS - CB - DS - tap - DS - CB - DS - bus) are clearly drawn and symmetric; the two 500 kV buses (x~423 and x~1265, both running y~160-1480 with bus CVTs at the lower ends); the three external line exits (500 kV Imperial Valley at left y~1310, 230 kV Sycamore Canyon #2 upper right y~640, #1 lower right y~1326); the two autotransformers and their 500 kV (H1) leads, which visibly rise from the bay tap points at x~984 and run right, crossing the 500 kV south bus without connecting to it.\n\nHARD / UNCERTAIN:\n1. 230 kV transformer leads. The X1 leads leave the transformers rightward at y~640 (T1) and y~1293 (T2) and reach the 230 kV north bus; I could not resolve at this resolution whether they STOP on the north bus or cross it and continue to the mid-diameter tap at x~2362 (which otherwise has only a CVT and would leave two disconnects back-to-back with nothing between them). I modelled them at the diameter taps (j_u_t1 / j_l_t2), consistent with breaker-and-a-half practice and with the way this drawing routes the 500 kV leads across a bus. If the drawing in fact lands them on the north bus, the all-closed connectivity between terminals is unchanged, but switching studies would differ.\n2. Imperial Valley line attachment. Its terminal equipment is drawn left of the 500 kV north bus at y~1310, while BAY 1's first tap (CVT + LA, x~710, y~1384) is right of the bus. I connected the line to that bay tap (so it sits between breakers, as a line must), implying the lead crosses the north bus. An alternative reading is that it lands directly on the 500 kV north bus and the bay tap is a spare position. Flagged as the single most uncertain connection in the model.\n3. The Imperial Valley line entrance contains more switching than I modelled: there appear to be ~4 motor-operated switches and a series element (likely a series capacitor with bypass, the '-| |-' symbols at ~x 330-400, y~1330). I simplified it to two series disconnects between the terminal and the bay tap; the extra parallel/bypass path is NOT represented.\n4. BAY 2 (upper 500 kV bay, y~814) shows only two motor-operated disconnects and no breakers - modelled exactly as drawn (likely a future/partial bay), so transformer #1's 500 kV side has no breaker in this model.\n5. Device-type reading: squares with adjacent arc clusters were read as circuit breakers with CTs; circled 'M' over a hinged blade was read as a motor-operated disconnect. CT arcs create no nodes.\n\nEXCLUDED per scope (no effect on terminal-to-terminal connectivity): all CVTs/LAs, the 4x45 MVAR 12 kV capacitor banks and station-service feeds on each transformer tertiary, the 12 kV tertiary itself, and the 68 MVAR shunt reactors hanging off the 230 kV north bus (~x 2070, y 1650) and south bus (~x 2930, y 1650) via their own switch/breaker."
+}
+```

@@ -1,0 +1,84 @@
+{
+  "id": "r001-20261103T195903-690812",
+  "created_at": "2026-11-03T19:59:03+00:00",
+  "run": "cpuc_sunrise_centraleast_500-230kV_figB-31",
+  "request": "왼쪽 500Kv line 쪽에서 junction 연결 전에 연결성들이 제대로 표현이 안된거 같아요. 도와줄 수 있어요?",
+  "provider": "anthropic",
+  "model": "claude-opus-5",
+  "max_steps": 40,
+  "drawing": {
+    "path": "uploads/cpuc_sunrise_centraleast_500-230kV_figB-31.pdf",
+    "sha256": "80b8689643440df2547515273f608e11c5575a7fb3bd475562fc56540b24051f",
+    "px": [
+      3301,
+      2550
+    ]
+  },
+  "drawing_px": [
+    3301,
+    2550
+  ],
+  "parent": {
+    "network": "e0a75b7535ebe10013af687cee45a20736f5e1941291460fc55776f4facbb042",
+    "links": "abdd58c62fd253412f15b2dcae171c551e1b8ebf1f0319f51a4e0f28742f6b1e"
+  },
+  "status": "applied",
+  "finished_at": "2026-11-03T20:04:17+00:00",
+  "returncode": 0,
+  "stopped": false,
+  "outcome": "submitted",
+  "applied": "1dfbcc318efe6fe0f13b50be33c21c2f9e347e3183181da8b4eab33f37e7b782",
+  "diff": {
+    "added_nodes": [
+      "d21",
+      "d22",
+      "d23",
+      "d24",
+      "j_lnL",
+      "j_lnR"
+    ],
+    "removed_nodes": [],
+    "changed_nodes": {},
+    "added_edges": [
+      [
+        "d21",
+        "d22"
+      ],
+      [
+        "d21",
+        "j_lnL"
+      ],
+      [
+        "d22",
+        "j_lnR"
+      ],
+      [
+        "d23",
+        "d24"
+      ],
+      [
+        "d23",
+        "j_lnL"
+      ],
+      [
+        "d24",
+        "j_lnR"
+      ],
+      [
+        "j_iv",
+        "j_lnR"
+      ],
+      [
+        "j_lnL",
+        "t_iv"
+      ]
+    ],
+    "removed_edges": [
+      [
+        "j_iv",
+        "t_iv"
+      ]
+    ]
+  },
+  "kept": "the revised model is the run's model; Submit it after review"
+}

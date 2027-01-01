@@ -1,0 +1,8 @@
+{
+  "input_tokens": 6421,
+  "output_tokens": 32177,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "calls": 1,
+  "seconds_total": 434.9
+}

@@ -1,0 +1,75 @@
+{
+  "launched_from": "factorial retry wrapper (cases/benchmark1/analysis/factorial_grid_tools_20261105/retry_tools_nogrid)",
+  "condition": "tools",
+  "scope": "Extract the substation model for assessing electrical connectivity\nbetween the external line terminals shown in the drawing.",
+  "factorial": {
+    "arm": "tools_nogrid",
+    "tools": true,
+    "grid": false,
+    "experiment": "cases/benchmark1/analysis/factorial_grid_tools_20261105",
+    "manifest": "cases/benchmark1/analysis/factorial_grid_tools_20261105/manifest.json",
+    "model": "claude-opus-5",
+    "max_calls": 80,
+    "max_tokens": 64000,
+    "sdk_max_retries": 0,
+    "sent_image": "sent_overview.png"
+  },
+  "retry": {
+    "attempt": 2,
+    "fresh_restart": true,
+    "retry_of": "factorial_benchmark1_opus5_tools_nogrid_20261105",
+    "reason": "attempt 1 stopped on HTTP 400 credit balance; the user topped up and asked to proceed",
+    "attempt1_outcome": "the run stopped at step 33 on BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CgkSfEPdQXejMcA96V3P2'}",
+    "retry_manifest": "cases/benchmark1/analysis/factorial_grid_tools_20261105/retry_tools_nogrid/retry_manifest.json"
+  },
+  "drawing": "uploads/SLD_benchmark1.png",
+  "provider": "anthropic",
+  "model": "claude-opus-5",
+  "prompt": "cases/benchmark1/analysis/factorial_grid_tools_20261105/prompts/tools_nogrid.md",
+  "max_steps": 80,
+  "max_nudges": 3,
+  "started_at": "2026-11-05T20:57:58+00:00",
+  "code": {
+    "commit": "8c521f3641aff42f676f58c23125aed867924375",
+    "dirty": true
+  },
+  "drawing_sha256": "3910b8bb1835a3f3e228b737a6b77653f539598fca2e41e3ca83c2a2e33cd5ae",
+  "drawing_px": [
+    1280,
+    506
+  ],
+  "prompt_sha256": "efff4f26eed7eaa6e55aa77fbda1d7e4bf123c9a58d4cda227a0e93c82d8df50",
+  "kickoff": "Below is the whole SLD. The drawing is 1280x506 pixels, origin top-left, shown here at one image pixel per drawing pixel with no grid on it.\nEvery coordinate you ever give — crop boxes, place_node, move — is in these drawing pixels. The images you are shown carry no grid: each crop and each picture of your own work is reported with the box it covers in drawing pixels and its scale, so a position seen in a magnified image is located in the same drawing pixels as on the whole sheet.\nYou do not write out a topology: you DRAW the network onto the drawing. place_node each element where you see it and connect what is joined by a conductor. Call view_network to see your own work drawn over the drawing — check each glyph against the symbol under it, and fix any that missed with edit_network(op='move').\nCrop when something is too small to read; when the whole drawing is covered, hand it over with submit_network.",
+  "tools": [
+    "crop",
+    "place_node",
+    "connect",
+    "start_wiring",
+    "edit_network",
+    "view_network",
+    "review_network",
+    "submit_network"
+  ],
+  "grid": false,
+  "config": {
+    "OPENAI_REASONING_EFFORT": "high",
+    "BASE_DPI": 300,
+    "OVERVIEW_MAX_SIDE": 2000,
+    "CROP_MAX_SIDE": 2000,
+    "MAX_STEPS": 80,
+    "ANTHROPIC_MAX_TOKENS": 64000,
+    "OPENAI_MAX_TOKENS": 32000,
+    "MAX_NUDGES": 3,
+    "FEEDBACK_SCALE": 2.0,
+    "FEEDBACK_MAX_TOKENS": 1500,
+    "FEEDBACK_MAX_SIDE": 2000,
+    "TOKENS_PER_IMAGE_PIXEL": 0.0013333333333333333,
+    "RULER_LINES": 8,
+    "KEEP_IMAGES": 40
+  },
+  "finished_at": "2026-11-05T21:13:02+00:00",
+  "outcome": "submitted",
+  "model_served": [
+    "claude-opus-5"
+  ]
+}

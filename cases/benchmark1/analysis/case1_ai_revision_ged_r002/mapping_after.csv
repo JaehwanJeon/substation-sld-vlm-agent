@@ -1,0 +1,162 @@
+candidate_id,reference_id,basis,reason
+b220I,b2I,bus,cand label 'I (232.475)'; labelled bays reached 9/9 shared with b2I (9 in reference)
+b220II,b2II,bus,cand label 'II (232.089)'; labelled bays reached 9/9 shared with b2II (9 in reference)
+b220III,b2III,bus,cand label 'III (232.282)'; labelled bays reached 9/9 shared with b2III (9 in reference)
+b220IV,b2IV,bus,cand label 'IV (232.218)'; labelled bays reached 9/9 shared with b2IV (9 in reference)
+b35I,b35I,bus,cand label 'I (34.6674)'; labelled bays reached 1/1 shared with b35I (1 in reference)
+b35II,b35II,bus,cand label 'II (35.2519)'; labelled bays reached 1/1 shared with b35II (1 in reference)
+b500I,b5I,bus,cand label 'I (526.688)'; labelled bays reached 5/5 shared with b5I (5 in reference)
+b500II,b5II,bus,cand label 'II (526.434)'; labelled bays reached 5/5 shared with b5II (5 in reference)
+cb201,cb201,label,breaker label 201
+cb202,cb202,label,breaker label 202
+cb212,cb212,label,breaker label 212
+cb213,cb213,label,breaker label 213
+cb224,cb224,label,breaker label 224
+cb234,cb234,label,breaker label 234
+cb261,cb2611,label,breaker label 261
+cb262,cb2621,label,breaker label 262
+cb263,cb2631,label,breaker label 263
+cb264,cb2641,label,breaker label 264
+cb265,cb2651,label,breaker label 265
+cb266,cb2661,label,breaker label 266
+cb268,cb2681,label,breaker label 268
+cb269,cb2691,label,breaker label 269
+cb270,cb2701,label,breaker label 270
+cb271,cb2711,label,breaker label 271
+cb272,cb2721,label,breaker label 272
+cb273,cb2731,label,breaker label 273
+cb301,cb301,label,breaker label 301
+cb302,cb302,label,breaker label 302
+cb5021,cb5021,label,breaker label 5021
+cb5022,cb5022,label,breaker label 5022
+cb5023,cb5023,label,breaker label 5023
+cb5032,cb5032,label,breaker label 5032
+cb5033,cb5033,label,breaker label 5033
+cb5041,cb5041,label,breaker label 5041
+cb5042,cb5042,label,breaker label 5042
+cb5043,cb5043,label,breaker label 5043
+cb5051,cb5051,label,breaker label 5051
+cb5052,cb5052,label,breaker label 5052
+cb5053,cb5053,label,breaker label 5053
+cb5061,cb5061,label,breaker label 5061
+cb5062,cb5062,label,breaker label 5062
+d201a,d201a,ds,between b2II and j201
+d201b,d201b,ds,between b2I and j201
+d201t,ds201t,ds,between cb201 and tr1
+d202a,d202a,ds,between b2IV and j202
+d202b,d202b,ds,between b2III and j202
+d202t,ds202t,ds,between cb202 and tr2
+d212a,d212a,ds,between b2II and cb212
+d212b,d212b,ds,between b2I and cb212
+d213a,d213a,ds,between b2III and cb213
+d213b,d213b,ds,between b2I and cb213
+d224a,d224a,ds,between b2IV and cb224
+d224b,d224b,ds,between b2II and cb224
+d234a,d234a,ds,between b2IV and cb234
+d234b,d234b,ds,between b2III and cb234
+d261a,d261a,ds,between b2II and j261
+d261b,d261b,ds,between b2I and j261
+d262a,d262a,ds,between b2II and j262
+d262b,d262b,ds,between b2I and j262
+d263a,d263a,ds,between b2II and j263
+d263b,d263b,ds,between b2I and j263
+d264a,d264a,ds,between b2II and j264
+d264b,d264b,ds,between b2I and j264
+d265a,d265a,ds,between b2II and j265
+d265b,d265b,ds,between b2I and j265
+d266a,d266a,ds,between b2II and j266
+d266b,d266b,ds,between b2I and j266
+d268a,d268a,ds,between b2IV and j268
+d268b,d268b,ds,between b2III and j268
+d269a,d269a,ds,between b2IV and j269
+d269b,d269b,ds,between b2III and j269
+d270a,d270a,ds,between b2IV and j270
+d270b,d270b,ds,between b2III and j270
+d271a,d271a,ds,between b2IV and j271
+d271b,d271b,ds,between b2III and j271
+d272a,d272a,ds,between b2IV and j272
+d272b,d272b,ds,between b2III and j272
+d273a,d273a,ds,between b2IV and j273
+d273b,d273b,ds,between b2III and j273
+d301t,ds301t,ds,between cb301 and tr1
+d302t,ds302t,ds,between cb302 and tr2
+dl261,ds261L,ds,between cb2611 and L261
+dl262,ds262L,ds,between cb2621 and L262
+dl263,ds263L,ds,between cb2631 and L263
+dl264,ds264L,ds,between cb2641 and L264
+dl265,ds265L,ds,between cb2651 and L265
+dl266,ds266L,ds,between cb2661 and L266
+dl268,ds268L,ds,between cb2681 and L268
+dl269,ds269L,ds,between cb2691 and L269
+dl270,ds270L,ds,between cb2701 and L270
+dl271,ds271L,ds,between cb2711 and L271
+dl272,ds272L,ds,between cb2721 and L272
+dl273,ds273L,ds,between cb2731 and L273
+ds5021a,ds5021a,ds,between cb5021 and jE2
+ds5021b,ds5021b,ds,between b5I and cb5021
+ds5022a,ds5022a,ds,between cb5022 and jE1
+ds5022b,ds5022b,ds,between cb5022 and jE2
+ds5023a,ds5023a,ds,between b5II and cb5023
+ds5023b,ds5023b,ds,between cb5023 and jE1
+ds5032a,ds5032a,ds,between cb5032 and jC
+ds5032b,ds5032b,ds,between b5I and cb5032
+ds5033a,ds5033a,ds,between b5II and cb5033
+ds5033b,ds5033b,ds,between cb5033 and jC
+ds5041a,ds5041a,ds,between cb5041 and jB2
+ds5041b,ds5041b,ds,between b5I and cb5041
+ds5042a,ds5042a,ds,between cb5042 and jB1
+ds5042b,ds5042b,ds,between cb5042 and jB2
+ds5043a,ds5043a,ds,between b5II and cb5043
+ds5043b,ds5043b,ds,between cb5043 and jB1
+ds5051a,ds5051a,ds,between cb5051 and jD2
+ds5051b,ds5051b,ds,between b5I and cb5051
+ds5052a,ds5052a,ds,between cb5052 and jD1
+ds5052b,ds5052b,ds,between cb5052 and jD2
+ds5053a,ds5053a,ds,between b5II and cb5053
+ds5053b,ds5053b,ds,between cb5053 and jD1
+ds5061a,ds5061a,ds,between cb5061 and jA
+ds5061b,ds5061b,ds,between b5I and cb5061
+ds5062a,ds5062a,ds,between b5II and cb5062
+ds5062b,ds5062b,ds,between cb5062 and jA
+j201,j201,junction,joins cb201
+j202,j202,junction,joins cb202
+j261,j261,junction,joins cb2611
+j262,j262,junction,joins cb2621
+j263,j263,junction,joins cb2631
+j264,j264,junction,joins cb2641
+j265,j265,junction,joins cb2651
+j266,j266,junction,joins cb2661
+j268,j268,junction,joins cb2681
+j269,j269,junction,joins cb2691
+j270,j270,junction,joins cb2701
+j271,j271,junction,joins cb2711
+j272,j272,junction,joins cb2721
+j273,j273,junction,joins cb2731
+j2b,jE2,junction,joins cb5021+cb5022
+j2t,jE1,junction,joins cb5022+cb5023
+j3,jC,junction,joins cb5032+cb5033
+j4b,jB2,junction,joins cb5041+cb5042
+j4t,jB1,junction,joins cb5042+cb5043
+j5b,jD2,junction,joins cb5051+cb5052
+j5t,jD1,junction,joins cb5052+cb5053
+j6,jA,junction,joins cb5061+cb5062
+t261,L261,term220,ends bay of cb2611
+t262,L262,term220,ends bay of cb2621
+t263,L263,term220,ends bay of cb2631
+t264,L264,term220,ends bay of cb2641
+t265,L265,term220,ends bay of cb2651
+t266,L266,term220,ends bay of cb2661
+t268,L268,term220,ends bay of cb2681
+t269,L269,term220,ends bay of cb2691
+t270,L270,term220,ends bay of cb2701
+t271,L271,term220,ends bay of cb2711
+t272,L272,term220,ends bay of cb2721
+t273,L273,term220,ends bay of cb2731
+t500a,L5a,term500,x25; wired to j6
+t500b,L5b,term500,x117; wired to j4b
+t500c,L5c,term500,x178; wired to j3
+t500d,L5d,term500,x269; wired to j5b
+t500e,L5e,term500,x308; wired to j5t
+t500f,L5f,term500,x390; wired to j2t
+tr1,tr1,label,transformer 1#
+tr2,tr2,label,transformer 2#

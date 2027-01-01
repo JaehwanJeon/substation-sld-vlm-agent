@@ -1,0 +1,1 @@
+The pairs of short vertical marks represent closed disconnect switches. Review these symbols throughout the drawing and add any missing disconnect switches and their connections to the current model.

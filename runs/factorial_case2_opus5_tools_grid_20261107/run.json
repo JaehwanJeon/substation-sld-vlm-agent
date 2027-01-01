@@ -1,0 +1,81 @@
+{
+  "launched_from": "factorial controller (cases/centraleast/analysis/factorial_grid_tools_3models_20261107), parallel: twelve processes, each started without waiting for another to finish, one coordinator",
+  "condition": "tools",
+  "scope": "Extract the substation model for assessing electrical connectivity\nbetween the external line terminals shown in the drawing.",
+  "factorial": {
+    "arm": "tools_grid",
+    "tools": true,
+    "grid": true,
+    "worker": "opus5_tools_grid",
+    "experiment": "cases/centraleast/analysis/factorial_grid_tools_3models_20261107",
+    "manifest": "cases/centraleast/analysis/factorial_grid_tools_3models_20261107/manifest.json",
+    "model": "claude-opus-5",
+    "max_calls": 80,
+    "max_tokens": 64000,
+    "sdk_max_retries": 0,
+    "sent_image": "sent_overview.png",
+    "tariff": {
+      "model": "claude-opus-5",
+      "tier": "standard",
+      "inference_geo": "global",
+      "input": 5.0,
+      "cache_write_5m": 6.25,
+      "cache_write_1h": 10.0,
+      "cache_read": 0.5,
+      "output": 25.0,
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing.md",
+      "retrieved_utc": "2026-11-06T21:21:40Z",
+      "page_sha256": "5864b14c0eb020db52f96b3f42787810ad65d3f28823e317c03b7e9ca345aa49"
+    }
+  },
+  "drawing": "uploads/cpuc_sunrise_centraleast_500-230kV_figB-31.pdf",
+  "provider": "anthropic",
+  "model": "claude-opus-5",
+  "prompt": "cases/centraleast/analysis/factorial_grid_tools_3models_20261107/prompts/tools_grid.md",
+  "max_steps": 80,
+  "max_nudges": 3,
+  "started_at": "2026-11-07T01:30:47+00:00",
+  "code": {
+    "commit": "8c521f3641aff42f676f58c23125aed867924375",
+    "dirty": true
+  },
+  "drawing_sha256": "80b8689643440df2547515273f608e11c5575a7fb3bd475562fc56540b24051f",
+  "drawing_px": [
+    3301,
+    2550
+  ],
+  "prompt_sha256": "09dde29e404102678c4d5af6407943c0da67b8b03a5abdd5508f12e6ba1f749f",
+  "kickoff": "Below is the whole SLD. The drawing is 3301x2550 pixels, and the blue grid on it is labelled in those pixels.\nEvery coordinate you ever give — crop boxes, place_node, move — is in these drawing pixels, and every image you are shown carries the same grid, so a position read from a magnified crop is the same pair of numbers as on the whole sheet. Read positions off the grid; never estimate them and never convert.\nYou do not write out a topology: you DRAW the network onto the drawing. place_node each element where you see it and connect what is joined by a conductor. Call view_network to see your own work drawn over the drawing — check each glyph against the symbol under it, and fix any that missed with edit_network(op='move').\nCrop when something is too small to read; when the whole drawing is covered, hand it over with submit_network.",
+  "tools": [
+    "crop",
+    "place_node",
+    "connect",
+    "start_wiring",
+    "edit_network",
+    "view_network",
+    "review_network",
+    "submit_network"
+  ],
+  "grid": true,
+  "config": {
+    "OPENAI_REASONING_EFFORT": "high",
+    "BASE_DPI": 300,
+    "OVERVIEW_MAX_SIDE": 2000,
+    "CROP_MAX_SIDE": 2000,
+    "MAX_STEPS": 80,
+    "ANTHROPIC_MAX_TOKENS": 64000,
+    "OPENAI_MAX_TOKENS": 32000,
+    "MAX_NUDGES": 3,
+    "FEEDBACK_SCALE": 2.0,
+    "FEEDBACK_MAX_TOKENS": 1500,
+    "FEEDBACK_MAX_SIDE": 2000,
+    "TOKENS_PER_IMAGE_PIXEL": 0.0013333333333333333,
+    "RULER_LINES": 8,
+    "KEEP_IMAGES": 40
+  },
+  "finished_at": "2026-11-07T01:42:24+00:00",
+  "outcome": "submitted",
+  "model_served": [
+    "claude-opus-5"
+  ]
+}

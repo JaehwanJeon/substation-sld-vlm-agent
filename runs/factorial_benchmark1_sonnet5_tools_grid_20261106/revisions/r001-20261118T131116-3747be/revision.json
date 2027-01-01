@@ -1,0 +1,213 @@
+{
+  "id": "r001-20261118T131116-3747be",
+  "created_at": "2026-11-18T13:11:16+00:00",
+  "run": "factorial_benchmark1_sonnet5_tools_grid_20261106",
+  "request": "Review disconnect switches against the drawing and418\ncorrect any errors or omissions in the current model",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "max_steps": 80,
+  "drawing": {
+    "path": "uploads/SLD_benchmark1.png",
+    "sha256": "3910b8bb1835a3f3e228b737a6b77653f539598fca2e41e3ca83c2a2e33cd5ae",
+    "px": [
+      1280,
+      506
+    ]
+  },
+  "drawing_px": [
+    1280,
+    506
+  ],
+  "parent": {
+    "network": "6bae1e161758357362329b0bb0b33b0cb1953f5c5ade3a374b2f07ea1b32a869",
+    "links": null
+  },
+  "status": "restored",
+  "finished_at": "2026-11-18T13:19:10+00:00",
+  "returncode": 0,
+  "stopped": false,
+  "outcome": "submitted",
+  "applied": "66d0e6cbf3f7563037c95d258c634aec78a587a9f2e01cb2d9fe74d3e36248ec",
+  "diff": {
+    "added_nodes": [],
+    "removed_nodes": [],
+    "changed_nodes": {
+      "d201a": {
+        "y": [
+          160,
+          190
+        ]
+      },
+      "d201b": {
+        "x": [
+          1102,
+          1095
+        ],
+        "y": [
+          178,
+          190
+        ]
+      },
+      "d202a": {
+        "x": [
+          675,
+          674
+        ],
+        "y": [
+          160,
+          188
+        ]
+      },
+      "d202b": {
+        "x": [
+          695,
+          687
+        ],
+        "y": [
+          178,
+          188
+        ]
+      },
+      "d261b": {
+        "x": [
+          1072,
+          1064
+        ],
+        "y": [
+          163,
+          140
+        ]
+      },
+      "d262b": {
+        "x": [
+          973,
+          970
+        ],
+        "y": [
+          163,
+          140
+        ]
+      },
+      "d263b": {
+        "x": [
+          1166,
+          1160
+        ],
+        "y": [
+          163,
+          140
+        ]
+      },
+      "d264b": {
+        "x": [
+          1215,
+          1212
+        ],
+        "y": [
+          163,
+          140
+        ]
+      },
+      "d265b": {
+        "x": [
+          1026,
+          1020
+        ],
+        "y": [
+          163,
+          140
+        ]
+      },
+      "d266b": {
+        "x": [
+          1120,
+          1116
+        ],
+        "y": [
+          163,
+          140
+        ]
+      },
+      "d268b": {
+        "x": [
+          710,
+          705
+        ],
+        "y": [
+          160,
+          140
+        ]
+      },
+      "d269b": {
+        "x": [
+          575,
+          570
+        ],
+        "y": [
+          160,
+          140
+        ]
+      },
+      "d270b": {
+        "x": [
+          621,
+          617
+        ],
+        "y": [
+          160,
+          140
+        ]
+      },
+      "d271b": {
+        "x": [
+          755,
+          748
+        ],
+        "y": [
+          160,
+          140
+        ]
+      },
+      "d272b": {
+        "x": [
+          800,
+          793
+        ],
+        "y": [
+          160,
+          140
+        ]
+      },
+      "d273b": {
+        "x": [
+          665,
+          660
+        ],
+        "y": [
+          160,
+          140
+        ]
+      },
+      "j201": {
+        "y": [
+          190,
+          195
+        ]
+      },
+      "j202": {
+        "x": [
+          682,
+          681
+        ],
+        "y": [
+          190,
+          195
+        ]
+      }
+    },
+    "added_edges": [],
+    "removed_edges": []
+  },
+  "kept": "the pre-revision model is the run's model again; the revised version stays in the revision folder",
+  "restored_at": "2026-11-19T00:39:48+00:00"
+}

@@ -1,0 +1,3 @@
+{"action": "revision", "ok": false, "revision": "r001-20261108T154320-947a8f", "status": "not_applied", "msg": "the model did not hand over a network that passed the graph check"}
+{"action": "review_revoked", "ok": true, "by": "revision", "revision": "r002-20261108T164515-9e3e2a", "event": "applied"}
+{"action": "revision", "ok": true, "revision": "r002-20261108T164515-9e3e2a", "status": "applied"}

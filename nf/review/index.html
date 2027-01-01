@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Network canvas</title>
+<link rel="stylesheet" href="/static/leaflet.css">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header>
+  <div class="bar" id="bar-run" role="group" aria-label="run">
+    <span class="brand">🏗️ network canvas</span>
+    <select id="run" aria-label="run"></select>
+    <span id="live" class="live off" title="live updates">●</span>
+    <button id="report-go" title="read the report the model handed over with this run's extraction — read only, nothing is sent">📄 Report</button>
+    <span id="stats"></span>
+    <span id="progress" title="what the run is doing: its state, and the region the harness last cropped"></span>
+    <span id="jobchip" hidden><span id="job-text"></span> <button id="job-stop">■ stop</button></span>
+    <span id="msg" role="status"></span>
+    <span id="revstate" hidden><span id="rev-text"></span> <button id="rev-restore" hidden title="put back the model as it was before this revision; the revised version is kept in the revision's folder">↺ Restore pre-revision model</button></span>
+    <span id="cursor" title="drawing pixels under the cursor"></span>
+    <button id="new-run" title="upload a drawing and run the harness on it">▶ New run</button>
+  </div><!-- /bar-run -->
+  <div class="bar" id="bar-tools">
+    <div class="group" id="bar-edit" role="group" aria-label="edit the drawing">
+      <span class="group-label">edit</span>
+      <nav id="tools">
+        <button data-mode="select" class="on" title="click an element to inspect / edit it; drag to move it">Select</button>
+        <button data-mode="place"  title="click the drawing to place a new element; click a connection to insert one into it">Place</button>
+        <select id="kind" title="kind for newly placed elements">
+          <option>breaker</option><option>bus</option><option>disconnect</option>
+          <option>transformer</option><option>junction</option><option>terminal</option>
+        </select>
+        <button data-mode="connect" title="click one element, then the other">Connect</button>
+        <button data-mode="delete" title="click an element or a connection to remove it">Delete</button>
+        <button id="undo" title="Ctrl+Z">↩ Undo</button>
+      </nav>
+      <button id="revise-go" disabled title="ask a model to revise this network as it stands now, edits included — opens a request; nothing is sent until you press Send">✎ Ask AI to revise</button>
+    </div><!-- /bar-edit -->
+    <div class="group" id="bar-assess" role="group" aria-label="assess the reviewed drawing">
+      <span class="group-label">assess</span>
+      <button id="link-go" title="assign every element to a row of the locked tables — a lookup; what the tables do not cover is left blank for you">🔗 Link</button>
+      <button id="tables-toggle" title="show the two component tables">📋 Tables</button>
+      <button id="submit-go" title="sign off on the reviewed drawing — compute needs this">✔ Submit</button>
+      <select id="scenario" title="hazard scenario"></select>
+      <select id="towers" title="one drawing, two readings: with its dead-end towers, or with them treated as never failing">
+        <option value="in">towers in</option><option value="out">towers out</option>
+      </select>
+      <button id="blockers-go" hidden title="the elements Compute needs that have no component row (no failure probability), for the towers reading chosen — click to list and locate them">⚠ <span id="blockers-n"></span></button>
+      <button id="compute-go" disabled title="sweep the hazard at 100 evenly spaced points over the scenario's span and draw P_sub(x)">▶ Compute</button>
+    </div><!-- /bar-assess -->
+  </div>
+</header>
+<dialog id="launch">
+  <form id="launch-form" method="dialog">
+    <h3>New run</h3>
+    <label>drawing <input id="l-file" type="file" accept=".png,.pdf,.jpg,.jpeg" required></label>
+    <label>run name <input id="l-name" pattern="[A-Za-z0-9_\-]{1,64}" required></label>
+    <label title="with tools: the harness draws with crop, grid and the graph tools. without tools: the comparison condition, prompt and drawing only, kept as written. empty graph: the drawing alone, to draw by hand">condition <select id="l-condition">
+      <option value="tools">with tools</option>
+      <option value="no_tools">without tools (comparison)</option>
+      <option value="empty">empty graph (draw by hand)</option>
+    </select></label>
+    <label id="l-provider-row">provider <select id="l-provider"></select></label>
+    <label id="l-scope-row" title="added to the prompt of this run under its own heading; leave it empty for none">analysis scope
+      <textarea id="l-scope" rows="3" style="font: inherit; width: 200px; padding: 3px 5px; resize: vertical;"></textarea></label>
+    <label id="l-model-row" title="every model this provider's account lists on the server, labelled by what is known of whether this harness can run it">model
+      <span class="pick"><select id="l-model-pick"></select>
+      <button type="button" id="l-models-refresh" title="list the provider's models afresh (a list request only, no cost)">⟳</button></span></label>
+    <label id="l-custom-row" title="sent exactly as typed">model ID <input id="l-model" placeholder="exact model ID" autocomplete="off" spellcheck="false"></label>
+    <p id="l-models-note" class="models-note"></p>
+    <label id="l-steps-row">max steps <input id="l-steps" type="number" min="1" placeholder="80"></label>
+    <p id="l-cost" class="cost"></p>
+    <div class="row">
+      <button type="button" id="l-cancel">Cancel</button>
+      <button type="submit" id="l-go">Run</button>
+    </div>
+  </form>
+</dialog>
+<dialog id="revise">
+  <form id="revise-form" method="dialog">
+    <h3>Ask AI to revise this network</h3>
+    <p class="cost" id="v-what">The model is given the drawing, this network as it stands now (your edits included) and your request, and edits it with the same tools as an extraction. You review the result and Submit it before anything is computed.</p>
+    <label>provider <select id="v-provider"></select></label>
+    <label id="v-model-row" title="every model this provider's account lists on the server">model
+      <span class="pick"><select id="v-model-pick"></select>
+      <button type="button" id="v-models-refresh" title="list the provider's models afresh (a list request only, no cost)">⟳</button></span></label>
+    <label id="v-custom-row">model ID <input id="v-model" placeholder="exact model ID" autocomplete="off" spellcheck="false"></label>
+    <p id="v-models-note" class="models-note"></p>
+    <label>max steps <input id="v-steps" type="number" min="1" max="80" placeholder="40"></label>
+    <label class="v-req">request <textarea id="v-request" rows="5" maxlength="4000" required
+      placeholder="e.g. Add the disconnect between breaker 52-1 and the OUT line; it is drawn but missing."></textarea></label>
+    <p class="cost" id="v-cost"></p>
+    <p class="v-status" id="v-status" role="status"></p>
+    <div class="row">
+      <button type="button" id="v-check" hidden title="read the run's revision record again — sends nothing to the model">Check status</button>
+      <button type="button" id="v-cancel">Cancel</button>
+      <button type="submit" id="v-send">Send (paid run)</button>
+    </div>
+  </form>
+</dialog>
+<dialog id="report" aria-labelledby="rep-title">
+  <div class="rep-head"><h3 id="rep-title">Initial extraction report</h3><button type="button" id="rep-close" title="close (the run is unchanged)" aria-label="close the report">✕</button></div>
+  <p class="rep-what" id="rep-what"></p>
+  <p class="rep-none" id="rep-none" role="status"></p>
+  <pre id="rep-text" tabindex="0" hidden></pre>
+</dialog>
+<main id="stage">
+<div id="map"></div>
+<aside id="panel" hidden>
+  <div class="row"><b id="p-id"></b> <span id="p-state"></span></div>
+  <label>kind <select id="p-kind">
+    <option>breaker</option><option>bus</option><option>disconnect</option>
+    <option>transformer</option><option>junction</option><option>terminal</option>
+  </select></label>
+  <label>label <input id="p-label"></label>
+  <label>kV <input id="p-kv" type="number" step="any"></label>
+  <div class="row">
+    <button id="p-save">Save</button>
+    <button id="p-close">Close</button>
+  </div>
+  <div id="p-link" hidden>
+    <hr>
+    <div class="row"><b id="p-class">—</b> <span id="p-status" class="chip"></span></div>
+    <div id="p-verdict" class="muted"></div>
+    <div id="p-reason" class="muted why"></div>
+    <label>row <select id="p-classpick"></select></label>
+    <div class="row">
+      <button id="p-setclass" title="applies to every element of this (kind, voltage)">Set</button>
+      <button id="p-revert" title="put the tables' answer back">↩ tables</button>
+    </div>
+  </div>
+</aside>
+<aside id="tables" hidden>
+  <div class="row"><b>component tables</b><button id="tables-close">✕</button></div>
+  <div id="t-case" class="muted"></div>
+  <div id="t-curve"></div>
+  <h4>functional — unavailability</h4>
+  <div id="t-func" class="tlist"></div>
+  <h4>structural — fragility fits</h4>
+  <div id="t-struct" class="tlist"></div>
+</aside>
+<aside id="blockers" hidden aria-label="what blocks Compute">
+  <div class="row"><b id="b-title">Compute blockers</b><button id="b-close" title="hide this list (the rings follow the switch below)">✕</button></div>
+  <div id="b-what" class="muted"></div>
+  <label class="b-show"><input type="checkbox" id="b-show" checked> show them on the drawing</label>
+  <div id="b-list" class="b-list" role="list"></div>
+</aside>
+<aside id="result" hidden>
+  <div class="row"><b id="r-title">substation fragility</b><span class="r-win"><button id="r-min" title="minimise to the Results bar (keeps this view)" aria-label="minimise results">–</button><button id="r-close" title="close (the Results bar reopens it)" aria-label="close results">✕</button></span></div>
+  <div id="r-toggle" role="tablist">
+    <button id="r-view-curve" class="on" role="tab" title="P_sub(x): any initially connected pair separated">curve</button>
+    <button id="r-view-matrix" role="tab" title="one probability per pair of external lines, at one intensity">pair matrix</button>
+  </div>
+  <div id="r-curve-view">
+    <div class="muted">Failure: an initially connected pair of external lines becomes disconnected.</div>
+    <div id="r-plot"></div>
+    <div id="r-cap" class="cap"></div>
+  </div>
+  <div id="r-matrix" hidden>
+    <div class="muted" id="m-title"></div>
+    <label class="m-im">intensity <input type="range" id="m-im" min="0" max="0" value="0"> <output id="m-im-val"></output></label>
+    <div id="m-plot"></div>
+    <div id="m-pair" hidden>
+      <div class="row"><b id="m-pair-title"></b><button id="m-back" title="back to the matrix, at the same intensity">← Back to matrix</button></div>
+      <div id="m-pair-plot"></div>
+      <div id="m-pair-fn" class="m-fn"></div>
+      <div id="m-pair-stats" class="cap"></div>
+    </div>
+    <div id="m-read" class="m-read" role="status"></div>
+    <div id="m-cap" class="cap"></div>
+  </div>
+</aside>
+<button id="results-bar" hidden aria-label="reopen results"><span aria-hidden="true">▸ </span><span id="results-bar-text">Results</span></button>
+</main><!-- /stage: the map and its panels, all below the header -->
+<script src="/static/leaflet.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

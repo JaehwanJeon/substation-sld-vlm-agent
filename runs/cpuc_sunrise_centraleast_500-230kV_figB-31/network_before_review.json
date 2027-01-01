@@ -1,0 +1,1677 @@
+{
+  "nodes": [
+    {
+      "id": "b500n",
+      "kind": "bus",
+      "label": "500KV NORTH BUS",
+      "x": 462,
+      "y": 1000,
+      "voltage_kv": 500,
+      "step": 14,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "b500s",
+      "kind": "bus",
+      "label": "500KV SOUTH BUS",
+      "x": 1318,
+      "y": 1000,
+      "voltage_kv": 500,
+      "step": 14,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "t_iv",
+      "kind": "terminal",
+      "label": "500KV T/L TO IMPERIAL VALLEY",
+      "x": 178,
+      "y": 1332,
+      "voltage_kv": 500,
+      "step": 14,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "j_iv",
+      "kind": "junction",
+      "label": "",
+      "x": 750,
+      "y": 1400,
+      "voltage_kv": 500,
+      "step": 14,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "j_t2h",
+      "kind": "junction",
+      "label": "",
+      "x": 1027,
+      "y": 1400,
+      "voltage_kv": 500,
+      "step": 14,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "j_t1h",
+      "kind": "junction",
+      "label": "",
+      "x": 1026,
+      "y": 815,
+      "voltage_kv": 500,
+      "step": 14,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d1",
+      "kind": "disconnect",
+      "label": "",
+      "x": 494,
+      "y": 1400,
+      "voltage_kv": 500,
+      "step": 15,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "cb1",
+      "kind": "breaker",
+      "label": "",
+      "x": 612,
+      "y": 1400,
+      "voltage_kv": 500,
+      "step": 15,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d2",
+      "kind": "disconnect",
+      "label": "",
+      "x": 730,
+      "y": 1400,
+      "voltage_kv": 500,
+      "step": 15,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d3",
+      "kind": "disconnect",
+      "label": "",
+      "x": 772,
+      "y": 1400,
+      "voltage_kv": 500,
+      "step": 15,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "cb2",
+      "kind": "breaker",
+      "label": "",
+      "x": 887,
+      "y": 1400,
+      "voltage_kv": 500,
+      "step": 15,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d4",
+      "kind": "disconnect",
+      "label": "",
+      "x": 1005,
+      "y": 1400,
+      "voltage_kv": 500,
+      "step": 15,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d5",
+      "kind": "disconnect",
+      "label": "",
+      "x": 1050,
+      "y": 1400,
+      "voltage_kv": 500,
+      "step": 15,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "cb3",
+      "kind": "breaker",
+      "label": "",
+      "x": 1166,
+      "y": 1400,
+      "voltage_kv": 500,
+      "step": 15,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d6",
+      "kind": "disconnect",
+      "label": "",
+      "x": 1284,
+      "y": 1400,
+      "voltage_kv": 500,
+      "step": 15,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d7",
+      "kind": "disconnect",
+      "label": "",
+      "x": 533,
+      "y": 815,
+      "voltage_kv": 500,
+      "step": 15,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d8",
+      "kind": "disconnect",
+      "label": "",
+      "x": 1258,
+      "y": 815,
+      "voltage_kv": 500,
+      "step": 15,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "tr1",
+      "kind": "transformer",
+      "label": "500/230-12KV AUTO TRANSFORMER #1",
+      "x": 1745,
+      "y": 680,
+      "voltage_kv": null,
+      "step": 16,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "tr2",
+      "kind": "transformer",
+      "label": "500/230-12KV AUTO TRANSFORMER #2",
+      "x": 1745,
+      "y": 1385,
+      "voltage_kv": null,
+      "step": 16,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "b230n",
+      "kind": "bus",
+      "label": "230KV NORTH BUS",
+      "x": 2100,
+      "y": 1050,
+      "voltage_kv": 230,
+      "step": 16,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "b230s",
+      "kind": "bus",
+      "label": "230KV SOUTH BUS",
+      "x": 3036,
+      "y": 1050,
+      "voltage_kv": 230,
+      "step": 16,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "t_sc2",
+      "kind": "terminal",
+      "label": "230KV T/L TO SYCAMORE CANYON #2",
+      "x": 2935,
+      "y": 662,
+      "voltage_kv": 230,
+      "step": 16,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "t_sc1",
+      "kind": "terminal",
+      "label": "230KV T/L TO SYCAMORE CANYON #1",
+      "x": 2935,
+      "y": 1372,
+      "voltage_kv": 230,
+      "step": 16,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "j_t1x",
+      "kind": "junction",
+      "label": "",
+      "x": 2426,
+      "y": 768,
+      "voltage_kv": 230,
+      "step": 17,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "j_sc2",
+      "kind": "junction",
+      "label": "",
+      "x": 2729,
+      "y": 768,
+      "voltage_kv": 230,
+      "step": 17,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d9",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2155,
+      "y": 768,
+      "voltage_kv": 230,
+      "step": 17,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "cb4",
+      "kind": "breaker",
+      "label": "",
+      "x": 2269,
+      "y": 768,
+      "voltage_kv": 230,
+      "step": 17,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d10",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2387,
+      "y": 768,
+      "voltage_kv": 230,
+      "step": 17,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d11",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2474,
+      "y": 768,
+      "voltage_kv": 230,
+      "step": 17,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "cb5",
+      "kind": "breaker",
+      "label": "",
+      "x": 2579,
+      "y": 768,
+      "voltage_kv": 230,
+      "step": 17,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d12",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2696,
+      "y": 768,
+      "voltage_kv": 230,
+      "step": 17,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d13",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2774,
+      "y": 768,
+      "voltage_kv": 230,
+      "step": 17,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "cb6",
+      "kind": "breaker",
+      "label": "",
+      "x": 2877,
+      "y": 768,
+      "voltage_kv": 230,
+      "step": 17,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d14",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2997,
+      "y": 768,
+      "voltage_kv": 230,
+      "step": 17,
+      "region": [
+        1290,
+        600,
+        1360,
+        660
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "j_t2x",
+      "kind": "junction",
+      "label": "",
+      "x": 2426,
+      "y": 1480,
+      "voltage_kv": 230,
+      "step": 19,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "j_sc1",
+      "kind": "junction",
+      "label": "",
+      "x": 2729,
+      "y": 1480,
+      "voltage_kv": 230,
+      "step": 19,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d15",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2155,
+      "y": 1480,
+      "voltage_kv": 230,
+      "step": 19,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "cb7",
+      "kind": "breaker",
+      "label": "",
+      "x": 2269,
+      "y": 1480,
+      "voltage_kv": 230,
+      "step": 19,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d16",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2387,
+      "y": 1480,
+      "voltage_kv": 230,
+      "step": 19,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d17",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2474,
+      "y": 1480,
+      "voltage_kv": 230,
+      "step": 19,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "cb8",
+      "kind": "breaker",
+      "label": "",
+      "x": 2579,
+      "y": 1480,
+      "voltage_kv": 230,
+      "step": 19,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d18",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2696,
+      "y": 1480,
+      "voltage_kv": 230,
+      "step": 19,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d19",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2774,
+      "y": 1480,
+      "voltage_kv": 230,
+      "step": 19,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "cb9",
+      "kind": "breaker",
+      "label": "",
+      "x": 2877,
+      "y": 1480,
+      "voltage_kv": 230,
+      "step": 19,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "d20",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2997,
+      "y": 1480,
+      "voltage_kv": 230,
+      "step": 19,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": false
+    },
+    {
+      "id": "j_lnL",
+      "kind": "junction",
+      "label": "",
+      "x": 355,
+      "y": 1331,
+      "voltage_kv": 500,
+      "step": 11,
+      "region": [
+        330,
+        1285,
+        380,
+        1335
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": true
+    },
+    {
+      "id": "j_lnR",
+      "kind": "junction",
+      "label": "",
+      "x": 411,
+      "y": 1331,
+      "voltage_kv": 500,
+      "step": 11,
+      "region": [
+        330,
+        1285,
+        380,
+        1335
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": true
+    },
+    {
+      "id": "d21",
+      "kind": "disconnect",
+      "label": "",
+      "x": 352,
+      "y": 1301,
+      "voltage_kv": 500,
+      "step": 11,
+      "region": [
+        330,
+        1285,
+        380,
+        1335
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": true
+    },
+    {
+      "id": "d22",
+      "kind": "disconnect",
+      "label": "",
+      "x": 413,
+      "y": 1301,
+      "voltage_kv": 500,
+      "step": 11,
+      "region": [
+        330,
+        1285,
+        380,
+        1335
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": true
+    },
+    {
+      "id": "d23",
+      "kind": "disconnect",
+      "label": "",
+      "x": 359,
+      "y": 1351,
+      "voltage_kv": 500,
+      "step": 11,
+      "region": [
+        330,
+        1285,
+        380,
+        1335
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": true
+    },
+    {
+      "id": "d24",
+      "kind": "disconnect",
+      "label": "",
+      "x": 407,
+      "y": 1351,
+      "voltage_kv": 500,
+      "step": 11,
+      "region": [
+        330,
+        1285,
+        380,
+        1335
+      ],
+      "approved": false,
+      "by": "model",
+      "edited": false,
+      "late": true
+    }
+  ],
+  "edges": [
+    {
+      "a": "b500n",
+      "b": "d1",
+      "step": 25,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d1",
+      "b": "cb1",
+      "step": 25,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "cb1",
+      "b": "d2",
+      "step": 25,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d2",
+      "b": "j_iv",
+      "step": 25,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "j_iv",
+      "b": "d3",
+      "step": 25,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d3",
+      "b": "cb2",
+      "step": 25,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "cb2",
+      "b": "d4",
+      "step": 25,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d4",
+      "b": "j_t2h",
+      "step": 25,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "j_t2h",
+      "b": "d5",
+      "step": 25,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d5",
+      "b": "cb3",
+      "step": 25,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "cb3",
+      "b": "d6",
+      "step": 25,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d6",
+      "b": "b500s",
+      "step": 25,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "b500n",
+      "b": "d7",
+      "step": 25,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d7",
+      "b": "j_t1h",
+      "step": 25,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "j_t1h",
+      "b": "d8",
+      "step": 25,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d8",
+      "b": "b500s",
+      "step": 25,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "j_t1h",
+      "b": "tr1",
+      "step": 25,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "j_t2h",
+      "b": "tr2",
+      "step": 25,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "tr1",
+      "b": "j_t1x",
+      "step": 26,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "tr2",
+      "b": "j_t2x",
+      "step": 26,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "b230n",
+      "b": "d9",
+      "step": 26,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d9",
+      "b": "cb4",
+      "step": 26,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "cb4",
+      "b": "d10",
+      "step": 26,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d10",
+      "b": "j_t1x",
+      "step": 26,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "j_t1x",
+      "b": "d11",
+      "step": 26,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d11",
+      "b": "cb5",
+      "step": 26,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "cb5",
+      "b": "d12",
+      "step": 26,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d12",
+      "b": "j_sc2",
+      "step": 26,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "j_sc2",
+      "b": "t_sc2",
+      "step": 26,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "j_sc2",
+      "b": "d13",
+      "step": 26,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d13",
+      "b": "cb6",
+      "step": 26,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "cb6",
+      "b": "d14",
+      "step": 26,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d14",
+      "b": "b230s",
+      "step": 26,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "b230n",
+      "b": "d15",
+      "step": 27,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d15",
+      "b": "cb7",
+      "step": 27,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "cb7",
+      "b": "d16",
+      "step": 27,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d16",
+      "b": "j_t2x",
+      "step": 27,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "j_t2x",
+      "b": "d17",
+      "step": 27,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d17",
+      "b": "cb8",
+      "step": 27,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "cb8",
+      "b": "d18",
+      "step": 27,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d18",
+      "b": "j_sc1",
+      "step": 27,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "j_sc1",
+      "b": "t_sc1",
+      "step": 27,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "j_sc1",
+      "b": "d19",
+      "step": 27,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d19",
+      "b": "cb9",
+      "step": 27,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "cb9",
+      "b": "d20",
+      "step": 27,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d20",
+      "b": "b230s",
+      "step": 27,
+      "region": [
+        2560,
+        1445,
+        3060,
+        1510
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "t_iv",
+      "b": "j_lnL",
+      "step": 13,
+      "region": [
+        330,
+        1285,
+        380,
+        1335
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "j_lnL",
+      "b": "d21",
+      "step": 13,
+      "region": [
+        330,
+        1285,
+        380,
+        1335
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d21",
+      "b": "d22",
+      "step": 13,
+      "region": [
+        330,
+        1285,
+        380,
+        1335
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d22",
+      "b": "j_lnR",
+      "step": 13,
+      "region": [
+        330,
+        1285,
+        380,
+        1335
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "j_lnL",
+      "b": "d23",
+      "step": 13,
+      "region": [
+        330,
+        1285,
+        380,
+        1335
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d23",
+      "b": "d24",
+      "step": 13,
+      "region": [
+        330,
+        1285,
+        380,
+        1335
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "d24",
+      "b": "j_lnR",
+      "step": 13,
+      "region": [
+        330,
+        1285,
+        380,
+        1335
+      ],
+      "approved": false,
+      "by": "model"
+    },
+    {
+      "a": "j_lnR",
+      "b": "j_iv",
+      "step": 13,
+      "region": [
+        330,
+        1285,
+        380,
+        1335
+      ],
+      "approved": false,
+      "by": "model"
+    }
+  ]
+}

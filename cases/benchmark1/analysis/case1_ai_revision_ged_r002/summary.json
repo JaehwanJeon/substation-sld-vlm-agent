@@ -1,0 +1,63 @@
+{
+  "host": "idrgt7920",
+  "project_root": ".",
+  "revision": "r002-20261108T164515-9e3e2a",
+  "request": "Review disconnect switches against the drawing and correct any errors or omissions in the current model.",
+  "model": "claude-opus-5",
+  "reference": {
+    "path": "runs/SLD_benchmark1/network.json",
+    "sha256": "23e8b42ccad1404ef8a6ac1a1b2d14fb944494e1727230b8d1a2b956ba8c026b",
+    "nodes": 161,
+    "edges": 180
+  },
+  "method": "Existing Case I physical-object correspondence; independent unit node/edge insertion/deletion costs; no attribute costs or contractions.",
+  "before": {
+    "path": "runs/factorial_benchmark1_opus5_tools_grid_20261105/revisions/r002-20261108T164515-9e3e2a/pre/network.json",
+    "nodes": 119,
+    "edges": 138,
+    "V+": 42,
+    "V-": 0,
+    "E+": 84,
+    "E-": 42,
+    "GED": 168,
+    "nodes_matched": 119,
+    "edges_matched": 96,
+    "E+_at_inserted_node": 84,
+    "E+_between_matched": 0,
+    "E-_at_deleted_node": 0,
+    "E-_between_matched": 42
+  },
+  "after": {
+    "path": "runs/factorial_benchmark1_opus5_tools_grid_20261105/revisions/r002-20261108T164515-9e3e2a/network.json",
+    "nodes": 161,
+    "edges": 180,
+    "V+": 0,
+    "V-": 0,
+    "E+": 0,
+    "E-": 0,
+    "GED": 0,
+    "nodes_matched": 161,
+    "edges_matched": 180,
+    "E+_at_inserted_node": 0,
+    "E+_between_matched": 0,
+    "E-_at_deleted_node": 0,
+    "E-_between_matched": 0
+  },
+  "after_exact_zero_verified_by_bijection_and_edge_set": true,
+  "before_interpretation": "Reproduces the existing table correspondence-based edit count; not an unrestricted minimum-search certificate.",
+  "tests_passed": 7,
+  "input_sha256": {
+    "runs/SLD_benchmark1/network.json": "23e8b42ccad1404ef8a6ac1a1b2d14fb944494e1727230b8d1a2b956ba8c026b",
+    "runs/factorial_benchmark1_opus5_tools_grid_20261105/revisions/r002-20261108T164515-9e3e2a/pre/network.json": "bce354c5eb1b00934f7636862a98e10f53f5fadd134140208cf7d013e5e762d0",
+    "runs/factorial_benchmark1_opus5_tools_grid_20261105/revisions/r002-20261108T164515-9e3e2a/network.json": "f8b79b723debfe22de9afcb481c3959d0849ac865bcf7357ea54397dea561208",
+    "runs/factorial_benchmark1_opus5_tools_grid_20261105/revisions/r002-20261108T164515-9e3e2a/revision.json": "559b1de00e58c0c46a27951320c0582f5c3a97bc2bce64c3022bfbbe8d5e6af3",
+    "runs/factorial_benchmark1_opus5_tools_grid_20261105/network.json": "f8b79b723debfe22de9afcb481c3959d0849ac865bcf7357ea54397dea561208",
+    "cases/benchmark1/analysis/case1_table_ged_20261107/mapping/opus_tools.csv": "08141779e63579eb16802dee0e0c247c8626885443316f629edbb623865cf89d",
+    "cases/benchmark1/analysis/case1_table_ged_20261107/source_hashes_before.sha256": "d9ef9787d50413f829c86dd73377d40df25082ce7be94cec3383328101f8e453",
+    "cases/benchmark1/analysis/case1_table_ged_20261107/out/summary.json": "f32166e0ed38633428e6e52974a403d3bd36f0cdb7bd1297f25d969860c8ac63",
+    "cases/benchmark1/analysis/case1_table_ged_20261107/build_mapping.py": "15dec6a343104fc21578f9a88b9e4ce8d69bca5e7489acf875a684cd61b5c806",
+    "cases/benchmark1/analysis/case1_table_ged_20261107/count_ged.py": "5443d0cfa1e8359a640d06e2afbfcd445eb7116cabd026e2794d9cda78efb1e3",
+    "cases/benchmark1/analysis/case1_table_ged_20261107/check_count.py": "1c6fd5299d5bef3f26ce82612b3647fa25c5c0c78a682c1daf4c955f908009a5"
+  },
+  "inputs_unchanged": true
+}

@@ -1,0 +1,652 @@
+{
+ "status": "finished: 12/12 runs ended with a deliverable (provider completion + parse/submit); one launch, no retries, no API errors",
+ "experiment": "cases/centraleast/analysis/factorial_grid_tools_3models_20261107",
+ "manifest_sha256": "868fdffb03b422106b75d2ce17b9ea30199d943adf21483add9ddabb965324d6",
+ "manifest_unchanged": true,
+ "window_utc": "2026-11-07T01:30:43Z to 2026-11-07T01:48:06Z",
+ "execution": {
+  "mode": "parallel: twelve processes, each started without waiting for another to finish, one coordinator",
+  "coordinator_pid": 2014225,
+  "coordinator_exit": 0,
+  "batch_wall_s": 1041.3,
+  "first_to_last_start_s": 0.008,
+  "sum_of_run_walls_s": 5546.0,
+  "retries_or_reruns": 0,
+  "cancel_requested": null
+ },
+ "design": "Case 2 (Central East 500/230 kV, Sunrise Powerlink Fig. B-31) drawing uploads/cpuc_sunrise_centraleast_500-230kV_figB-31.pdf (sha 80b86896...), 3301x2550 render, production overview 2000x1545 for all twelve; scope = C2 reference; claude-opus-5, gpt-6.1-sol, claude-sonnet-5 x tools on/off x grid on/off, one run each",
+ "settings_verified_every_request": "model exact; Anthropic max_tokens 64000, adaptive/summarized thinking, timeout 3600; GPT max_output_tokens 64000, reasoning high, store false, client timeout 3600; system/tools/first image hashes as manifest; SDK retries 0; cap 80 calls",
+ "rate_limits": "account rate/concurrency limits not exposed (GET /v1/models had no rate-limit headers); unknown; no 429 occurred",
+ "by_model": {
+  "claude-opus-5": {
+   "runs": 4,
+   "calls": 64,
+   "api_errors": 0,
+   "output_tokens": 136762,
+   "estimated_usd": 6.9513
+  },
+  "gpt-6.1-sol": {
+   "runs": 4,
+   "calls": 64,
+   "api_errors": 0,
+   "output_tokens": 40822,
+   "estimated_usd": 0.8525
+  },
+  "claude-sonnet-5": {
+   "runs": 4,
+   "calls": 111,
+   "api_errors": 0,
+   "output_tokens": 221768,
+   "estimated_usd": 9.0198
+  }
+ },
+ "total_estimated_usd": 16.8236,
+ "cost_note": "tariff estimate from reported usage (recomputed independently from raw requests.jsonl, equal to the launcher record), not the invoice; 0 calls of unknown cost",
+ "cells": {
+  "opus5_notools_grid": {
+   "run": "factorial_case2_opus5_notools_grid_20261107",
+   "model": "claude-opus-5",
+   "arm": "notools_grid",
+   "pid": 2014227,
+   "exit_code": 0,
+   "status": "deliverable",
+   "outcome": "network read",
+   "calls": 1,
+   "api_errors": 0,
+   "stops": {
+    "end_turn": 1
+   },
+   "served": [
+    "claude-opus-5"
+   ],
+   "tokens": {
+    "input_uncached": 6421,
+    "cache_read": 0,
+    "cache_write": 0,
+    "output": 32177,
+    "thinking_in_output": 27052
+   },
+   "estimated_usd": 0.8365,
+   "calls_cost_unknown": 0,
+   "process_wall_s": 437.9,
+   "api_seconds_sum": 434.8,
+   "network": {
+    "nodes": 47,
+    "edges": 49,
+    "kinds": {
+     "breaker": 9,
+     "bus": 4,
+     "disconnect": 22,
+     "junction": 7,
+     "terminal": 3,
+     "transformer": 2
+    },
+    "connected_components": 1,
+    "network_json_sha256": "799ef256fd51fa0d536a9d1dc2a2b86f0070758e58c5ac491b4091db185fe787"
+   },
+   "network_internal_checks_zero": true,
+   "parse_report": {
+    "ok": true,
+    "stop": "end_turn",
+    "found_in": "fenced block",
+    "nodes": 47,
+    "edges": 49,
+    "error": null,
+    "problems": 0,
+    "coordinate_problems": 0
+   }
+  },
+  "opus5_notools_nogrid": {
+   "run": "factorial_case2_opus5_notools_nogrid_20261107",
+   "model": "claude-opus-5",
+   "arm": "notools_nogrid",
+   "pid": 2014228,
+   "exit_code": 0,
+   "status": "deliverable",
+   "outcome": "network read",
+   "calls": 1,
+   "api_errors": 0,
+   "stops": {
+    "end_turn": 1
+   },
+   "served": [
+    "claude-opus-5"
+   ],
+   "tokens": {
+    "input_uncached": 6505,
+    "cache_read": 0,
+    "cache_write": 0,
+    "output": 20641,
+    "thinking_in_output": 15514
+   },
+   "estimated_usd": 0.5485,
+   "calls_cost_unknown": 0,
+   "process_wall_s": 269.5,
+   "api_seconds_sum": 266.1,
+   "network": {
+    "nodes": 51,
+    "edges": 55,
+    "kinds": {
+     "breaker": 9,
+     "bus": 4,
+     "disconnect": 25,
+     "junction": 8,
+     "terminal": 3,
+     "transformer": 2
+    },
+    "connected_components": 1,
+    "network_json_sha256": "1ef7f98f9a9f1457b952b9d8b522cdcbf573a09fea65f6730a5d7d6e31d8706a"
+   },
+   "network_internal_checks_zero": true,
+   "parse_report": {
+    "ok": true,
+    "stop": "end_turn",
+    "found_in": "fenced block",
+    "nodes": 51,
+    "edges": 55,
+    "error": null,
+    "problems": 0,
+    "coordinate_problems": 0
+   }
+  },
+  "opus5_tools_grid": {
+   "run": "factorial_case2_opus5_tools_grid_20261107",
+   "model": "claude-opus-5",
+   "arm": "tools_grid",
+   "pid": 2014229,
+   "exit_code": 0,
+   "status": "deliverable",
+   "outcome": "submitted",
+   "calls": 33,
+   "api_errors": 0,
+   "stops": {
+    "tool_use": 33
+   },
+   "served": [
+    "claude-opus-5"
+   ],
+   "tokens": {
+    "input_uncached": 66,
+    "cache_read": 2290231,
+    "cache_write": 112429,
+    "output": 45055,
+    "thinking_in_output": 26939
+   },
+   "estimated_usd": 2.9745,
+   "calls_cost_unknown": 0,
+   "process_wall_s": 700.3,
+   "api_seconds_sum": 656.8,
+   "network": {
+    "nodes": 53,
+    "edges": 56,
+    "kinds": {
+     "breaker": 11,
+     "bus": 4,
+     "disconnect": 24,
+     "junction": 9,
+     "terminal": 3,
+     "transformer": 2
+    },
+    "connected_components": 1,
+    "network_json_sha256": "8afdf69d1dac0f0ce7f7fd3d018d4ca5f57145ce6a8e0529bd4777d7a5a1fe9e"
+   },
+   "network_internal_checks_zero": true
+  },
+  "opus5_tools_nogrid": {
+   "run": "factorial_case2_opus5_tools_nogrid_20261107",
+   "model": "claude-opus-5",
+   "arm": "tools_nogrid",
+   "pid": 2014230,
+   "exit_code": 0,
+   "status": "deliverable",
+   "outcome": "submitted",
+   "calls": 29,
+   "api_errors": 0,
+   "stops": {
+    "tool_use": 29
+   },
+   "served": [
+    "claude-opus-5"
+   ],
+   "tokens": {
+    "input_uncached": 58,
+    "cache_read": 1864220,
+    "cache_write": 109945,
+    "output": 38889,
+    "thinking_in_output": 21397
+   },
+   "estimated_usd": 2.5918,
+   "calls_cost_unknown": 0,
+   "process_wall_s": 604.6,
+   "api_seconds_sum": 549.3,
+   "network": {
+    "nodes": 51,
+    "edges": 54,
+    "kinds": {
+     "breaker": 9,
+     "bus": 4,
+     "disconnect": 24,
+     "junction": 9,
+     "terminal": 3,
+     "transformer": 2
+    },
+    "connected_components": 1,
+    "network_json_sha256": "066b6557d1943a0494faee82da78abfbc519d7bf512a1bab3ac087057b4aebc4"
+   },
+   "network_internal_checks_zero": true
+  },
+  "gpt61sol_notools_grid": {
+   "run": "factorial_case2_gpt61sol_notools_grid_20261107",
+   "model": "gpt-6.1-sol",
+   "arm": "notools_grid",
+   "pid": 2014231,
+   "exit_code": 0,
+   "status": "deliverable",
+   "outcome": "network read",
+   "calls": 1,
+   "api_errors": 0,
+   "stops": {
+    "completed": 1
+   },
+   "served": [
+    "gpt-6.1-sol"
+   ],
+   "tokens": {
+    "input_incl_cached": 4538,
+    "cached": 0,
+    "cache_write": 4535,
+    "output": 10940,
+    "reasoning_in_output": 8286
+   },
+   "estimated_usd": 0.1207,
+   "calls_cost_unknown": 0,
+   "process_wall_s": 185.3,
+   "api_seconds_sum": 181.5,
+   "network": {
+    "nodes": 50,
+    "edges": 53,
+    "kinds": {
+     "breaker": 9,
+     "bus": 4,
+     "disconnect": 23,
+     "junction": 9,
+     "terminal": 3,
+     "transformer": 2
+    },
+    "connected_components": 1,
+    "network_json_sha256": "fddb92a92ac43409d5b892ce2fbc526c3428e2864992709fc81c293ecc3c3d5c"
+   },
+   "network_internal_checks_zero": true,
+   "parse_report": {
+    "ok": true,
+    "stop": "completed",
+    "found_in": "fenced block",
+    "nodes": 50,
+    "edges": 53,
+    "error": null,
+    "problems": 0,
+    "coordinate_problems": 0
+   }
+  },
+  "gpt61sol_notools_nogrid": {
+   "run": "factorial_case2_gpt61sol_notools_nogrid_20261107",
+   "model": "gpt-6.1-sol",
+   "arm": "notools_nogrid",
+   "pid": 2014232,
+   "exit_code": 0,
+   "status": "deliverable",
+   "outcome": "network read",
+   "calls": 1,
+   "api_errors": 0,
+   "stops": {
+    "completed": 1
+   },
+   "served": [
+    "gpt-6.1-sol"
+   ],
+   "tokens": {
+    "input_incl_cached": 4598,
+    "cached": 0,
+    "cache_write": 4595,
+    "output": 12097,
+    "reasoning_in_output": 8804
+   },
+   "estimated_usd": 0.1325,
+   "calls_cost_unknown": 0,
+   "process_wall_s": 199.4,
+   "api_seconds_sum": 195.4,
+   "network": {
+    "nodes": 51,
+    "edges": 54,
+    "kinds": {
+     "breaker": 9,
+     "bus": 4,
+     "disconnect": 24,
+     "junction": 9,
+     "terminal": 3,
+     "transformer": 2
+    },
+    "connected_components": 1,
+    "network_json_sha256": "3dc6af721b3c97c4115b363d6fd6740ee00ff2babf88953ca12c64801bee2f2c"
+   },
+   "network_internal_checks_zero": true,
+   "parse_report": {
+    "ok": true,
+    "stop": "completed",
+    "found_in": "fenced block",
+    "nodes": 51,
+    "edges": 54,
+    "error": null,
+    "problems": 0,
+    "coordinate_problems": 0
+   }
+  },
+  "gpt61sol_tools_grid": {
+   "run": "factorial_case2_gpt61sol_tools_grid_20261107",
+   "model": "gpt-6.1-sol",
+   "arm": "tools_grid",
+   "pid": 2014233,
+   "exit_code": 0,
+   "status": "deliverable",
+   "outcome": "submitted",
+   "calls": 39,
+   "api_errors": 0,
+   "stops": {
+    "completed": 39
+   },
+   "served": [
+    "gpt-6.1-sol"
+   ],
+   "tokens": {
+    "input_incl_cached": 1250649,
+    "cached": 1195247,
+    "cache_write": 55285,
+    "output": 9743,
+    "reasoning_in_output": 3359
+   },
+   "estimated_usd": 0.3554,
+   "calls_cost_unknown": 0,
+   "process_wall_s": 290.5,
+   "api_seconds_sum": 267.5,
+   "network": {
+    "nodes": 55,
+    "edges": 59,
+    "kinds": {
+     "breaker": 11,
+     "bus": 4,
+     "disconnect": 24,
+     "junction": 11,
+     "terminal": 3,
+     "transformer": 2
+    },
+    "connected_components": 1,
+    "network_json_sha256": "2c24e85665a0cd7d5c19df928ac50456fd16f1ae32987dad6deea058cb0765e1"
+   },
+   "network_internal_checks_zero": true
+  },
+  "gpt61sol_tools_nogrid": {
+   "run": "factorial_case2_gpt61sol_tools_nogrid_20261107",
+   "model": "gpt-6.1-sol",
+   "arm": "tools_nogrid",
+   "pid": 2014234,
+   "exit_code": 0,
+   "status": "deliverable",
+   "outcome": "submitted",
+   "calls": 23,
+   "api_errors": 0,
+   "stops": {
+    "completed": 23
+   },
+   "served": [
+    "gpt-6.1-sol"
+   ],
+   "tokens": {
+    "input_incl_cached": 590763,
+    "cached": 547232,
+    "cache_write": 43462,
+    "output": 8042,
+    "reasoning_in_output": 2521
+   },
+   "estimated_usd": 0.2439,
+   "calls_cost_unknown": 0,
+   "process_wall_s": 169.2,
+   "api_seconds_sum": 154.2,
+   "network": {
+    "nodes": 55,
+    "edges": 59,
+    "kinds": {
+     "breaker": 11,
+     "bus": 4,
+     "disconnect": 24,
+     "junction": 11,
+     "terminal": 3,
+     "transformer": 2
+    },
+    "connected_components": 1,
+    "network_json_sha256": "9550c29da3ce747a5da35e8ff8e48c5d25822f8a88b9219424393beeb457b33d"
+   },
+   "network_internal_checks_zero": true
+  },
+  "sonnet5_notools_grid": {
+   "run": "factorial_case2_sonnet5_notools_grid_20261107",
+   "model": "claude-sonnet-5",
+   "arm": "notools_grid",
+   "pid": 2014235,
+   "exit_code": 0,
+   "status": "deliverable",
+   "outcome": "network read",
+   "calls": 1,
+   "api_errors": 0,
+   "stops": {
+    "end_turn": 1
+   },
+   "served": [
+    "claude-sonnet-5"
+   ],
+   "tokens": {
+    "input_uncached": 6421,
+    "cache_read": 0,
+    "cache_write": 0,
+    "output": 35000,
+    "thinking_in_output": 31520
+   },
+   "estimated_usd": 0.3628,
+   "calls_cost_unknown": 0,
+   "process_wall_s": 395.8,
+   "api_seconds_sum": 392.4,
+   "network": {
+    "nodes": 28,
+    "edges": 30,
+    "kinds": {
+     "breaker": 4,
+     "bus": 4,
+     "disconnect": 13,
+     "junction": 2,
+     "terminal": 3,
+     "transformer": 2
+    },
+    "connected_components": 1,
+    "network_json_sha256": "75d4fe704fe83c3902d05fc4d49e3a0e423f5c78bdf5e30089c6ab50663fbf31"
+   },
+   "network_internal_checks_zero": true,
+   "parse_report": {
+    "ok": true,
+    "stop": "end_turn",
+    "found_in": "fenced block",
+    "nodes": 28,
+    "edges": 30,
+    "error": null,
+    "problems": 0,
+    "coordinate_problems": 0
+   }
+  },
+  "sonnet5_notools_nogrid": {
+   "run": "factorial_case2_sonnet5_notools_nogrid_20261107",
+   "model": "claude-sonnet-5",
+   "arm": "notools_nogrid",
+   "pid": 2014236,
+   "exit_code": 0,
+   "status": "deliverable",
+   "outcome": "network read",
+   "calls": 1,
+   "api_errors": 0,
+   "stops": {
+    "end_turn": 1
+   },
+   "served": [
+    "claude-sonnet-5"
+   ],
+   "tokens": {
+    "input_uncached": 6505,
+    "cache_read": 0,
+    "cache_write": 0,
+    "output": 34758,
+    "thinking_in_output": 31624
+   },
+   "estimated_usd": 0.3606,
+   "calls_cost_unknown": 0,
+   "process_wall_s": 383.7,
+   "api_seconds_sum": 380.3,
+   "network": {
+    "nodes": 26,
+    "edges": 28,
+    "kinds": {
+     "breaker": 7,
+     "bus": 4,
+     "disconnect": 10,
+     "terminal": 3,
+     "transformer": 2
+    },
+    "connected_components": 1,
+    "network_json_sha256": "ccb7d2e5ccb9afe38c549e0c9035f5f73a4200bd2a4010c925e458cbc2a971f9"
+   },
+   "network_internal_checks_zero": true,
+   "parse_report": {
+    "ok": true,
+    "stop": "end_turn",
+    "found_in": "fenced block",
+    "nodes": 26,
+    "edges": 28,
+    "error": null,
+    "problems": 0,
+    "coordinate_problems": 0
+   }
+  },
+  "sonnet5_tools_grid": {
+   "run": "factorial_case2_sonnet5_tools_grid_20261107",
+   "model": "claude-sonnet-5",
+   "arm": "tools_grid",
+   "pid": 2014237,
+   "exit_code": 0,
+   "status": "deliverable",
+   "outcome": "submitted",
+   "calls": 57,
+   "api_errors": 0,
+   "stops": {
+    "tool_use": 57
+   },
+   "served": [
+    "claude-sonnet-5"
+   ],
+   "tokens": {
+    "input_uncached": 114,
+    "cache_read": 4877602,
+    "cache_write": 1392884,
+    "output": 81346,
+    "thinking_in_output": 60237
+   },
+   "estimated_usd": 5.2714,
+   "calls_cost_unknown": 0,
+   "process_wall_s": 1040.8,
+   "api_seconds_sum": 985.8,
+   "network": {
+    "nodes": 52,
+    "edges": 54,
+    "kinds": {
+     "breaker": 10,
+     "bus": 4,
+     "disconnect": 25,
+     "junction": 8,
+     "terminal": 3,
+     "transformer": 2
+    },
+    "connected_components": 1,
+    "network_json_sha256": "690bffcd6d6b3ffd31258972df4aa37871ce91d8c9b189b225d597d0eb0e663c"
+   },
+   "network_internal_checks_zero": true
+  },
+  "sonnet5_tools_nogrid": {
+   "run": "factorial_case2_sonnet5_tools_nogrid_20261107",
+   "model": "claude-sonnet-5",
+   "arm": "tools_nogrid",
+   "pid": 2014238,
+   "exit_code": 0,
+   "status": "deliverable",
+   "outcome": "submitted",
+   "calls": 52,
+   "api_errors": 0,
+   "stops": {
+    "tool_use": 52
+   },
+   "served": [
+    "claude-sonnet-5"
+   ],
+   "tokens": {
+    "input_uncached": 104,
+    "cache_read": 4496155,
+    "cache_write": 567551,
+    "output": 70664,
+    "thinking_in_output": 49588
+   },
+   "estimated_usd": 3.025,
+   "calls_cost_unknown": 0,
+   "process_wall_s": 869.0,
+   "api_seconds_sum": 830.4,
+   "network": {
+    "nodes": 56,
+    "edges": 60,
+    "kinds": {
+     "breaker": 11,
+     "bus": 4,
+     "disconnect": 25,
+     "junction": 11,
+     "terminal": 3,
+     "transformer": 2
+    },
+    "connected_components": 1,
+    "network_json_sha256": "d104fdc854445d45f93687a6086e22d53d07a0b217fb2836e5943651e1135805"
+   },
+   "network_internal_checks_zero": true
+  }
+ },
+ "verification": {
+  "expected_12_run_dirs_only": true,
+  "protected_unchanged": true,
+  "source_unchanged": true,
+  "archived_runs_not_restored": true,
+  "deleted_opus_run_not_restored": true,
+  "all_request_and_hash_checks": true
+ },
+ "correctness": "NOT assessed: deliverable/outcome means the provider completed and the network was parsed or submitted; network checks are internal consistency only. No GED, drawing-based accuracy, engineer review or fragility computation.",
+ "reference_size_only": {
+  "run": "runs/cpuc_sunrise_centraleast_500-230kV_figB-31",
+  "nodes": 51,
+  "edges": 54,
+  "kinds": {
+   "breaker": 9,
+   "bus": 4,
+   "disconnect": 24,
+   "junction": 9,
+   "terminal": 3,
+   "transformer": 2
+  },
+  "note": "counts for orientation, not a correctness comparison"
+ },
+ "display": {
+  "file": "runs/_display.json",
+  "added": 12,
+  "existing_kept": 14,
+  "sha256_after": "6e9a1863b43b5199ec91d84a867ef72959fa42d23b9867120f7d04cf9d92f4ce",
+  "live_api": "GET /api/runs/display: 26 entries, 0 ignored, 12 C2 titles; no restart"
+ }
+}

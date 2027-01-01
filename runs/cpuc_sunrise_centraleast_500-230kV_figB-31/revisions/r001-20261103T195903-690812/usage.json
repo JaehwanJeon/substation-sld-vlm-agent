@@ -1,0 +1,26 @@
+{
+  "input_tokens": 34,
+  "output_tokens": 18625,
+  "cache_creation_input_tokens": 55717,
+  "cache_read_input_tokens": 571918,
+  "calls": 17,
+  "seconds_per_step": [
+    6.7,
+    13.5,
+    4.7,
+    11.7,
+    51.3,
+    11.6,
+    14.4,
+    11.3,
+    21.3,
+    66.6,
+    41.8,
+    7.8,
+    6.2,
+    2.7,
+    4.8,
+    12.5
+  ],
+  "seconds_total": 289.0
+}

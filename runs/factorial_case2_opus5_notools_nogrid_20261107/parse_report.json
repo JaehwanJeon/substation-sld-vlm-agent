@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "stop": "end_turn",
+  "found_in": "fenced block",
+  "nodes": 51,
+  "edges": 55,
+  "problems": [],
+  "coordinate_problems": []
+}

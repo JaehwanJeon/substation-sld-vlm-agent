@@ -1,0 +1,136 @@
+Looking at this drawing, I identify three voltage levels (red ~500kV, magenta ~220kV, blue ~35kV) joined by two three-winding transformers (1#, 2#).
+
+```json
+{
+  "nodes": [
+    {"id":"busII","kind":"bus","x":15,"y":80,"voltage_kv":500,"label":"II"},
+    {"id":"busI","kind":"bus","x":15,"y":205,"voltage_kv":500,"label":"I"},
+
+    {"id":"t1","kind":"terminal","x":33,"y":20},
+    {"id":"b1_d1","kind":"breaker","label":"5062","x":33,"y":130},
+    {"id":"b1_j","kind":"junction","x":33,"y":145},
+    {"id":"b1_d2","kind":"disconnect","label":"5061","x":33,"y":178},
+
+    {"id":"t2","kind":"terminal","x":133,"y":20},
+    {"id":"b2_d1","kind":"disconnect","label":"5043","x":133,"y":101},
+    {"id":"b2_j","kind":"junction","x":133,"y":118},
+    {"id":"b2_d2","kind":"breaker","label":"5042","x":133,"y":152},
+    {"id":"b2_d3","kind":"disconnect","label":"5041","x":133,"y":178},
+
+    {"id":"t3","kind":"terminal","x":212,"y":20},
+    {"id":"b3_d1","kind":"breaker","label":"5033","x":212,"y":130},
+    {"id":"b3_j","kind":"junction","x":212,"y":150},
+    {"id":"b3_d2","kind":"disconnect","label":"5032","x":212,"y":178},
+
+    {"id":"t4","kind":"terminal","x":285,"y":20},
+    {"id":"b4_d1","kind":"disconnect","label":"5053","x":285,"y":101},
+    {"id":"b4_j","kind":"junction","x":285,"y":115},
+    {"id":"b4_d2","kind":"breaker","label":"5052","x":285,"y":130},
+    {"id":"b4_d3","kind":"disconnect","label":"5051","x":285,"y":178},
+
+    {"id":"t5","kind":"terminal","x":357,"y":20},
+    {"id":"b5_d1","kind":"disconnect","label":"5023","x":357,"y":101},
+    {"id":"b5_j","kind":"junction","x":357,"y":115},
+    {"id":"b5_d2","kind":"breaker","label":"5022","x":357,"y":130},
+    {"id":"b5_d3","kind":"disconnect","label":"5021","x":357,"y":178},
+
+    {"id":"xf2","kind":"transformer","label":"2#","x":150,"y":295},
+    {"id":"xf1","kind":"transformer","label":"1#","x":345,"y":335},
+
+    {"id":"br202","kind":"breaker","label":"202","x":678,"y":195},
+    {"id":"br302","kind":"breaker","label":"302","x":145,"y":418},
+    {"id":"br201","kind":"breaker","label":"201","x":1083,"y":195},
+    {"id":"br301","kind":"breaker","label":"301","x":345,"y":418},
+
+    {"id":"busIV_L","kind":"bus","x":600,"y":155,"voltage_kv":220,"label":"IV"},
+    {"id":"busIV_R","kind":"bus","x":1100,"y":155,"voltage_kv":220,"label":"IV"},
+    {"id":"busIII_L","kind":"bus","x":600,"y":170,"voltage_kv":220,"label":"III"},
+    {"id":"busIII_R","kind":"bus","x":1100,"y":170,"voltage_kv":220,"label":"III"},
+    {"id":"tie224","kind":"breaker","label":"224","x":930,"y":155},
+    {"id":"tie212","kind":"breaker","label":"212","x":930,"y":170},
+    {"id":"tie213","kind":"breaker","label":"213","x":870,"y":190},
+
+    {"id":"f234","kind":"breaker","label":"234","x":538,"y":108},
+    {"id":"t234","kind":"terminal","x":538,"y":50},
+    {"id":"f270","kind":"breaker","label":"270","x":570,"y":108},
+    {"id":"t270","kind":"terminal","x":570,"y":50},
+    {"id":"f273","kind":"breaker","label":"273","x":601,"y":108},
+    {"id":"t273","kind":"terminal","x":601,"y":50},
+    {"id":"f268","kind":"breaker","label":"268","x":632,"y":108},
+    {"id":"t268","kind":"terminal","x":632,"y":50},
+    {"id":"f271","kind":"breaker","label":"271","x":663,"y":108},
+    {"id":"t271","kind":"terminal","x":663,"y":50},
+    {"id":"f272","kind":"breaker","label":"272","x":695,"y":108},
+    {"id":"t272","kind":"terminal","x":695,"y":50},
+
+    {"id":"f262","kind":"breaker","label":"262","x":990,"y":108},
+    {"id":"t262","kind":"terminal","x":990,"y":50},
+    {"id":"f265","kind":"breaker","label":"265","x":1022,"y":108},
+    {"id":"t265","kind":"terminal","x":1022,"y":50},
+    {"id":"f261","kind":"breaker","label":"261","x":1054,"y":108},
+    {"id":"t261","kind":"terminal","x":1054,"y":50},
+    {"id":"f266","kind":"breaker","label":"266","x":1086,"y":108},
+    {"id":"t266","kind":"terminal","x":1086,"y":50},
+    {"id":"f263","kind":"breaker","label":"263","x":1118,"y":108},
+    {"id":"t263","kind":"terminal","x":1118,"y":50},
+    {"id":"f264","kind":"breaker","label":"264","x":1150,"y":108},
+    {"id":"t264","kind":"terminal","x":1150,"y":50},
+
+    {"id":"busB_II","kind":"bus","x":20,"y":447,"voltage_kv":35,"label":"II"},
+    {"id":"busB_I","kind":"bus","x":260,"y":428,"voltage_kv":35,"label":"I"},
+
+    {"id":"f325","kind":"breaker","label":"325","x":75,"y":478},
+    {"id":"t325","kind":"terminal","x":75,"y":498},
+    {"id":"f321","kind":"breaker","label":"321","x":145,"y":478},
+    {"id":"t321","kind":"terminal","x":145,"y":498},
+    {"id":"f326","kind":"breaker","label":"326","x":195,"y":478},
+    {"id":"t326","kind":"terminal","x":195,"y":498},
+    {"id":"f310","kind":"breaker","label":"310","x":290,"y":478},
+    {"id":"t310","kind":"terminal","x":290,"y":498},
+    {"id":"f311","kind":"breaker","label":"311","x":360,"y":478},
+    {"id":"t311","kind":"terminal","x":360,"y":498}
+  ],
+  "edges": [
+    {"a":"busII","b":"b1_d1"},{"a":"b1_d1","b":"b1_j"},{"a":"b1_j","b":"t1"},{"a":"b1_j","b":"b1_d2"},{"a":"b1_d2","b":"busI"},
+
+    {"a":"busII","b":"b2_d1"},{"a":"b2_d1","b":"b2_j"},{"a":"b2_j","b":"t2"},{"a":"b2_j","b":"b2_d2"},{"a":"b2_d2","b":"b2_d3"},{"a":"b2_d3","b":"busI"},
+
+    {"a":"busII","b":"b3_d1"},{"a":"b3_d1","b":"b3_j"},{"a":"b3_j","b":"t3"},{"a":"b3_j","b":"b3_d2"},{"a":"b3_d2","b":"busI"},
+
+    {"a":"busII","b":"b4_d1"},{"a":"b4_d1","b":"b4_j"},{"a":"b4_j","b":"t4"},{"a":"b4_j","b":"b4_d2"},{"a":"b4_d2","b":"b4_d3"},{"a":"b4_d3","b":"busI"},
+
+    {"a":"busII","b":"b5_d1"},{"a":"b5_d1","b":"b5_j"},{"a":"b5_j","b":"t5"},{"a":"b5_j","b":"b5_d2"},{"a":"b5_d2","b":"b5_d3"},{"a":"b5_d3","b":"busI"},
+
+    {"a":"busI","b":"xf2"},{"a":"busI","b":"xf1"},
+    {"a":"xf2","b":"br202"},{"a":"br202","b":"busIV_L"},
+    {"a":"xf2","b":"br302"},{"a":"br302","b":"busB_II"},
+    {"a":"xf1","b":"br201"},{"a":"br201","b":"busIV_R"},
+    {"a":"xf1","b":"br301"},{"a":"br301","b":"busB_I"},
+
+    {"a":"busIV_L","b":"tie224"},{"a":"tie224","b":"busIV_R"},
+    {"a":"busIII_L","b":"tie212"},{"a":"tie212","b":"busIII_R"},
+    {"a":"busIV_L","b":"tie213"},{"a":"tie213","b":"busIII_L"},
+
+    {"a":"busIV_L","b":"f234"},{"a":"f234","b":"t234"},
+    {"a":"busIV_L","b":"f270"},{"a":"f270","b":"t270"},
+    {"a":"busIV_L","b":"f273"},{"a":"f273","b":"t273"},
+    {"a":"busIII_L","b":"f268"},{"a":"f268","b":"t268"},
+    {"a":"busIV_L","b":"f271"},{"a":"f271","b":"t271"},
+    {"a":"busIV_L","b":"f272"},{"a":"f272","b":"t272"},
+
+    {"a":"busIV_R","b":"f262"},{"a":"f262","b":"t262"},
+    {"a":"busIV_R","b":"f265"},{"a":"f265","b":"t265"},
+    {"a":"busIV_R","b":"f261"},{"a":"f261","b":"t261"},
+    {"a":"busIV_R","b":"f266"},{"a":"f266","b":"t266"},
+    {"a":"busIV_R","b":"f263"},{"a":"f263","b":"t263"},
+    {"a":"busIV_R","b":"f264"},{"a":"f264","b":"t264"},
+
+    {"a":"busB_II","b":"f325"},{"a":"f325","b":"t325"},
+    {"a":"busB_II","b":"f321"},{"a":"f321","b":"t321"},
+    {"a":"busB_II","b":"f326"},{"a":"f326","b":"t326"},
+    {"a":"busB_I","b":"f310"},{"a":"f310","b":"t310"},
+    {"a":"busB_I","b":"f311"},{"a":"f311","b":"t311"}
+  ],
+  "report": "Three voltage levels: red (~500kV, buses I/II, 5 feeder bays), magenta (~220kV, buses III/IV, 12 feeder bays + tie breakers), blue (~35kV, buses I/II, 5 feeders). Two 3-winding transformers (1#, 2#) link red HV, magenta MV (via breakers 202/201) and blue LV (via 302/301). Counts: 8 buses, 2 transformers, ~37 breaker/disconnect devices, 5 junctions, 22 terminals.\n\nEASY: overall three-tier structure, bus identification, transformer role as the HV/MV/LV hub, blue-section feeders (clean, few devices), magenta feeder count (matches 6+6 telemetry readouts exactly).\n\nUNCERTAIN/HARD:\n(1) Red section: 5 distinct bay columns were identified (506x,504x,503x,505x,502x families) but 6 telemetry readout pairs appear above the red bus, so a 6th external line may exist that I could not resolve into a device column — flagged as a possible missing terminal.\n(2) Device typing (breaker vs disconnect) within each red bay string is inferred from stacking order only, not from symbol shape, so individual kind assignments (e.g. 5043 vs 5042) are low-confidence; likewise the exact point where the external line taps into each string (assumed between the bus-II-side device and the rest) is an assumption.\n(3) The two transformers' HV windings are modeled as connecting directly to bus I (the lower red bus) rather than through one of the 5 bay strings — this placement is inferred from proximity in the drawing, not fully certain.\n(4) Magenta bus is modeled as segmented left/right (justified by differing telemetry values 232.218/232.089 and 232.282/232.475) with breakers 224/212 as the segment-tie devices and 213 as the IV–III coupler; this reading is plausible but not fully certain — these three devices could alternatively be ordinary feeders. If so, the segmentation would be wrong (though the identified terminals connect to the same overall bus mass through the given ties either way).\n(5) Assignment of each ordinary magenta feeder to bus IV vs bus III is largely uniform (all IV) except feeder 268, which a visible jumper suggested ties to bus III instead — low confidence on this and on the general left/right-only segmentation.\n(6) Small ground symbols near a few red-section bays were treated as grounding disconnects out of scope (dead-end to earth) and omitted, per the connectivity-between-terminals scope.\n(7) Blue-section line-end symbols at the bottom edge were assumed to be external terminals rather than grounding switches, based on their position at the sheet edge."
+}
+```

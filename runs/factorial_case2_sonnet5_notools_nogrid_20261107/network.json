@@ -1,0 +1,380 @@
+{
+  "nodes": [
+    {
+      "id": "B500N",
+      "kind": "bus",
+      "label": "500KV NORTH BUS",
+      "x": 470,
+      "y": 990,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "B500S",
+      "kind": "bus",
+      "label": "500KV SOUTH BUS",
+      "x": 1329,
+      "y": 990,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "B230N",
+      "kind": "bus",
+      "label": "230KV NORTH BUS",
+      "x": 2096,
+      "y": 1155,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "B230S",
+      "kind": "bus",
+      "label": "230KV SOUTH BUS",
+      "x": 3013,
+      "y": 1155,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "T_IV",
+      "kind": "terminal",
+      "label": "500KV T/L TO IMPERIAL VALLEY",
+      "x": 182,
+      "y": 1485,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "T_SC2",
+      "kind": "terminal",
+      "label": "230KV T/L TO SYCAMORE CANYON #2",
+      "x": 3086,
+      "y": 578,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "T_SC1",
+      "kind": "terminal",
+      "label": "230KV T/L TO SYCAMORE CANYON #1",
+      "x": 3086,
+      "y": 1544,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "TR1",
+      "kind": "transformer",
+      "label": "AUTO TRANSFORMER #1 (500/230/12kV)",
+      "x": 1585,
+      "y": 710,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "TR2",
+      "kind": "transformer",
+      "label": "AUTO TRANSFORMER #2 (500/230/12kV)",
+      "x": 1585,
+      "y": 1576,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "D1_IV",
+      "kind": "disconnect",
+      "label": "",
+      "x": 322,
+      "y": 1296,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "CB_IV",
+      "kind": "breaker",
+      "label": "",
+      "x": 371,
+      "y": 1296,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "D2_IV",
+      "kind": "disconnect",
+      "label": "",
+      "x": 426,
+      "y": 1296,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "D3",
+      "kind": "disconnect",
+      "label": "BAY 1 tie",
+      "x": 545,
+      "y": 1576,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "D4",
+      "kind": "disconnect",
+      "label": "BAY 1 tie",
+      "x": 1246,
+      "y": 1576,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "D5",
+      "kind": "disconnect",
+      "label": "BAY 2 tie",
+      "x": 495,
+      "y": 842,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "D6",
+      "kind": "disconnect",
+      "label": "BAY 2 tie",
+      "x": 1246,
+      "y": 842,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "CB_T1a",
+      "kind": "breaker",
+      "label": "",
+      "x": 1898,
+      "y": 660,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "D_N1",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2030,
+      "y": 660,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "CB_T1b",
+      "kind": "breaker",
+      "label": "",
+      "x": 2476,
+      "y": 693,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "D_S1",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2938,
+      "y": 693,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "CB_T1c",
+      "kind": "breaker",
+      "label": "",
+      "x": 3136,
+      "y": 644,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "CB_T2a",
+      "kind": "breaker",
+      "label": "",
+      "x": 1898,
+      "y": 1617,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "D_N2",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2030,
+      "y": 1617,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "CB_T2b",
+      "kind": "breaker",
+      "label": "",
+      "x": 2476,
+      "y": 1576,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "D_S2",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2938,
+      "y": 1576,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "CB_T2c",
+      "kind": "breaker",
+      "label": "",
+      "x": 3136,
+      "y": 1535,
+      "voltage_kv": 230,
+      "by": "model"
+    }
+  ],
+  "edges": [
+    {
+      "a": "T_IV",
+      "b": "D1_IV",
+      "by": "model"
+    },
+    {
+      "a": "D1_IV",
+      "b": "CB_IV",
+      "by": "model"
+    },
+    {
+      "a": "CB_IV",
+      "b": "D2_IV",
+      "by": "model"
+    },
+    {
+      "a": "D2_IV",
+      "b": "B500N",
+      "by": "model"
+    },
+    {
+      "a": "B500N",
+      "b": "D3",
+      "by": "model"
+    },
+    {
+      "a": "D3",
+      "b": "D4",
+      "by": "model"
+    },
+    {
+      "a": "D4",
+      "b": "B500S",
+      "by": "model"
+    },
+    {
+      "a": "B500N",
+      "b": "D5",
+      "by": "model"
+    },
+    {
+      "a": "D5",
+      "b": "D6",
+      "by": "model"
+    },
+    {
+      "a": "D6",
+      "b": "B500S",
+      "by": "model"
+    },
+    {
+      "a": "TR1",
+      "b": "B500S",
+      "by": "model"
+    },
+    {
+      "a": "TR2",
+      "b": "B500S",
+      "by": "model"
+    },
+    {
+      "a": "TR1",
+      "b": "CB_T1a",
+      "by": "model"
+    },
+    {
+      "a": "CB_T1a",
+      "b": "D_N1",
+      "by": "model"
+    },
+    {
+      "a": "D_N1",
+      "b": "B230N",
+      "by": "model"
+    },
+    {
+      "a": "TR2",
+      "b": "CB_T2a",
+      "by": "model"
+    },
+    {
+      "a": "CB_T2a",
+      "b": "D_N2",
+      "by": "model"
+    },
+    {
+      "a": "D_N2",
+      "b": "B230N",
+      "by": "model"
+    },
+    {
+      "a": "B230N",
+      "b": "CB_T1b",
+      "by": "model"
+    },
+    {
+      "a": "CB_T1b",
+      "b": "D_S1",
+      "by": "model"
+    },
+    {
+      "a": "D_S1",
+      "b": "B230S",
+      "by": "model"
+    },
+    {
+      "a": "B230N",
+      "b": "CB_T2b",
+      "by": "model"
+    },
+    {
+      "a": "CB_T2b",
+      "b": "D_S2",
+      "by": "model"
+    },
+    {
+      "a": "D_S2",
+      "b": "B230S",
+      "by": "model"
+    },
+    {
+      "a": "B230S",
+      "b": "CB_T1c",
+      "by": "model"
+    },
+    {
+      "a": "CB_T1c",
+      "b": "T_SC2",
+      "by": "model"
+    },
+    {
+      "a": "B230S",
+      "b": "CB_T2c",
+      "by": "model"
+    },
+    {
+      "a": "CB_T2c",
+      "b": "T_SC1",
+      "by": "model"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{"action": "review_revoked", "ok": true, "by": "revision", "revision": "r001-20261029T141247-3501cd", "event": "applied"}
+{"action": "revision", "ok": true, "revision": "r001-20261029T141247-3501cd", "status": "applied"}
+{"action": "link", "ok": true}
+{"action": "submit", "ok": true}
+{"action": "class_set", "kind": "bus", "voltage_kv": 220.0, "class_key": "bus@230", "ok": true, "msg": "bus 220kV set to bus@230 (4 element(s))"}
+{"action": "class_set", "kind": "terminal", "voltage_kv": 220.0, "class_key": "deadend@230", "ok": true, "msg": "terminal 220kV set to deadend@230 (12 element(s))"}
+{"action": "submit", "ok": true}

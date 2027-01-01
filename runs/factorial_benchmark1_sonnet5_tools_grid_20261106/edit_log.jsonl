@@ -1,0 +1,22 @@
+{"action": "review_revoked", "ok": true, "by": "revision", "revision": "r001-20261118T131116-3747be", "event": "applied"}
+{"action": "revision", "ok": true, "revision": "r001-20261118T131116-3747be", "status": "applied"}
+{"action": "review_revoked", "ok": true, "by": "revision", "revision": "r001-20261118T131116-3747be", "event": "restored"}
+{"action": "revision_restore", "ok": true, "revision": "r001-20261118T131116-3747be"}
+{"action": "review_revoked", "ok": true, "by": "revision", "revision": "r002-20261119T004004-73f256", "event": "applied"}
+{"action": "revision", "ok": true, "revision": "r002-20261119T004004-73f256", "status": "applied"}
+{"action": "review_revoked", "ok": true, "by": "revision", "revision": "r003-20261119T015420-689872", "event": "applied"}
+{"action": "revision", "ok": true, "revision": "r003-20261119T015420-689872", "status": "applied"}
+{"action": "edit", "op": "split", "a": "T2", "b": "b302", "x": 147.0, "y": 390.0, "kind": "disconnect", "ok": true, "msg": "inserted n1 (disconnect) between T2 and b302"}
+{"action": "edit", "op": "split", "a": "T1", "b": "b301", "x": 331.0, "y": 388.0, "kind": "disconnect", "ok": true, "msg": "inserted n2 (disconnect) between T1 and b301"}
+{"action": "edit", "op": "split", "a": "b234", "b": "bus_III", "x": 597.0, "y": 148.0, "kind": "disconnect", "ok": true, "msg": "inserted n3 (disconnect) between b234 and bus_III"}
+{"action": "edit", "op": "split", "a": "bus_IV", "b": "b234", "x": 584.0, "y": 139.0, "kind": "disconnect", "ok": true, "msg": "inserted n4 (disconnect) between bus_IV and b234"}
+{"action": "edit", "op": "split", "a": "bus_IV", "b": "b224", "x": 846.0, "y": 134.0, "kind": "disconnect", "ok": true, "msg": "inserted n5 (disconnect) between bus_IV and b224"}
+{"action": "edit", "op": "split", "a": "b224", "b": "bus_II_220", "x": 899.0, "y": 134.0, "kind": "disconnect", "ok": true, "msg": "inserted n6 (disconnect) between b224 and bus_II_220"}
+{"action": "edit", "op": "split", "a": "bus_III", "b": "b213", "x": 846.0, "y": 187.0, "kind": "disconnect", "ok": true, "msg": "inserted n7 (disconnect) between bus_III and b213"}
+{"action": "edit", "op": "place", "x": 901.121691393312, "y": 187.89472417042992, "kind": "disconnect", "ok": true, "msg": "placed n8 (disconnect)"}
+{"action": "undo", "ok": true, "msg": "undone (7 left)"}
+{"action": "edit", "op": "split", "a": "b213", "b": "bus_I_220", "x": 897.0, "y": 188.0, "kind": "disconnect", "ok": true, "msg": "inserted n8 (disconnect) between b213 and bus_I_220"}
+{"action": "edit", "op": "split", "a": "b212", "b": "bus_I_220", "x": 948.0, "y": 136.0, "kind": "disconnect", "ok": true, "msg": "inserted n9 (disconnect) between b212 and bus_I_220"}
+{"action": "edit", "op": "split", "a": "bus_II_220", "b": "b212", "x": 953.0, "y": 135.0, "kind": "disconnect", "ok": true, "msg": "inserted n10 (disconnect) between bus_II_220 and b212"}
+{"action": "edit", "op": "split", "a": "T2", "b": "b202", "x": 667.0, "y": 217.0, "kind": "disconnect", "ok": true, "msg": "inserted n11 (disconnect) between T2 and b202"}
+{"action": "edit", "op": "split", "a": "T1", "b": "b201", "x": 1069.0, "y": 218.0, "kind": "disconnect", "ok": true, "msg": "inserted n12 (disconnect) between T1 and b201"}

@@ -1,0 +1,5 @@
+mkdir -p failed for path /.config/matplotlib: [Errno 13] Permission denied: '/.config'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-6er_4fao because there was an issue with the default path (/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Bogus memory allocation size
+Bogus memory allocation size
+✅ done: /workspaces/network-fragility/runs/cpuc_sunrise_centraleast_500-230kV_figB-31/revisions/r001-20261103T195903-690812/network.json  (nodes=51 edges=54 (breaker=9, bus=4, disconnect=24, junction=9, terminal=3, transformer=2); trace: /workspaces/network-fragility/runs/cpuc_sunrise_centraleast_500-230kV_figB-31/revisions/r001-20261103T195903-690812/trace.md)

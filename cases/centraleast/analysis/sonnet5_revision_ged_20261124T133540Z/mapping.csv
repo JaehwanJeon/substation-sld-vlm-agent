@@ -1,0 +1,61 @@
+cand_id,cand_kind,ref_id,ref_kind,status,region,basis
+n1,terminal,t_iv,terminal,matched,500kV IV line entrance,terminal label IMPERIAL VALLEY
+n2,junction,j_lnL,junction,matched,500kV IV line entrance,drawing position + same neighbours/chain order
+n3,disconnect,d21,disconnect,matched,500kV IV line entrance,drawing position + same neighbours/chain order
+n4,breaker,n1,breaker,matched,500kV IV line entrance,"upper ring breaker, drawing position + same neighbours/chain order"
+n5,disconnect,d22,disconnect,matched,500kV IV line entrance,drawing position + same neighbours/chain order
+n6,junction,j_lnR,junction,matched,500kV IV line entrance,drawing position + same neighbours/chain order
+n7,disconnect,d23,disconnect,matched,500kV IV line entrance,drawing position + same neighbours/chain order
+n8,breaker,n2,breaker,matched,500kV IV line entrance,"lower ring breaker, xy (383,1422)~(383,1427)"
+n9,disconnect,d24,disconnect,matched,500kV IV line entrance,drawing position + same neighbours/chain order
+n10,bus,b500n,bus,matched,500kV bus,label 500kV North Bus
+n11,bus,b500s,bus,matched,500kV bus,label 500kV South Bus
+n12,disconnect,d7,disconnect,matched,500kV Bay 2,"label Bay 2, N-bus side"
+n13,junction,j_t1h,junction,matched,500kV Bay 2,Bay 2 mid tap to AT1
+n14,disconnect,d8,disconnect,matched,500kV Bay 2,S-bus side
+n15,disconnect,,,cand_only,AT1 HV lead,"disconnect labelled H1 between Bay 2 tap and AT1; reference connects j_t1h-tr1 directly (H1 bushing marker, no device node)"
+n16,transformer,tr1,transformer,matched,AT1,label Auto Transformer #1
+n17,disconnect,,,cand_only,AT1 LV lead,disconnect labelled X1 between AT1 and 230kV tap; reference connects tr1-j_t1x directly
+n18,disconnect,d1,disconnect,matched,500kV Bay 1,"label Bay 1, N-bus side"
+n19,breaker,cb1,breaker,matched,500kV Bay 1,drawing position + same neighbours/chain order
+n20,disconnect,d2,disconnect,matched,500kV Bay 1,drawing position + same neighbours/chain order
+n21,junction,j_iv,junction,matched,500kV Bay 1,"Bay 1 first mid tap (to IV ring), x=750"
+n22,disconnect,d3,disconnect,matched,500kV Bay 1,drawing position + same neighbours/chain order
+n23,breaker,cb2,breaker,matched,500kV Bay 1,drawing position + same neighbours/chain order
+n24,disconnect,,,cand_only,AT2 HV lead,disconnect labelled H1 between Bay 1 tap and AT2; reference connects j_t2h-tr2 directly
+n25,transformer,tr2,transformer,matched,AT2,label Auto Transformer #2
+n26,disconnect,,,cand_only,AT2 LV lead,disconnect labelled X1 between AT2 and 230kV tap; reference connects tr2-j_t2x directly
+n27,bus,b230n,bus,matched,230kV bus,label 230kV North Bus
+n28,bus,b230s,bus,matched,230kV bus,label 230kV South Bus
+n29,disconnect,d9,disconnect,matched,230kV upper bay (AT1/SC2),drawing position + same neighbours/chain order
+n30,breaker,cb4,breaker,matched,230kV upper bay (AT1/SC2),drawing position + same neighbours/chain order
+n31,disconnect,d10,disconnect,matched,230kV upper bay (AT1/SC2),drawing position + same neighbours/chain order
+n32,junction,j_t1x,junction,matched,230kV upper bay (AT1/SC2),drawing position + same neighbours/chain order
+n33,disconnect,d11,disconnect,matched,230kV upper bay (AT1/SC2),drawing position + same neighbours/chain order
+n34,breaker,cb5,breaker,matched,230kV upper bay (AT1/SC2),drawing position + same neighbours/chain order
+n35,disconnect,d12,disconnect,matched,230kV upper bay (AT1/SC2),drawing position + same neighbours/chain order
+n36,junction,j_sc2,junction,matched,230kV upper bay (AT1/SC2),drawing position + same neighbours/chain order
+n37,disconnect,d13,disconnect,matched,230kV upper bay (AT1/SC2),drawing position + same neighbours/chain order
+n38,breaker,cb6,breaker,matched,230kV upper bay (AT1/SC2),drawing position + same neighbours/chain order
+n39,disconnect,d14,disconnect,matched,230kV upper bay (AT1/SC2),drawing position + same neighbours/chain order
+n40,terminal,t_sc2,terminal,matched,230kV upper bay,label SYCAMORE CANYON #2
+n41,disconnect,d15,disconnect,matched,230kV lower bay (AT2/SC1),drawing position + same neighbours/chain order
+n42,breaker,cb7,breaker,matched,230kV lower bay (AT2/SC1),drawing position + same neighbours/chain order
+n43,disconnect,d16,disconnect,matched,230kV lower bay (AT2/SC1),drawing position + same neighbours/chain order
+n44,junction,j_t2x,junction,matched,230kV lower bay (AT2/SC1),drawing position + same neighbours/chain order
+n45,disconnect,d17,disconnect,matched,230kV lower bay (AT2/SC1),drawing position + same neighbours/chain order
+n46,breaker,cb8,breaker,matched,230kV lower bay (AT2/SC1),drawing position + same neighbours/chain order
+n47,disconnect,d18,disconnect,matched,230kV lower bay (AT2/SC1),drawing position + same neighbours/chain order
+n48,junction,j_sc1,junction,matched,230kV lower bay (AT2/SC1),drawing position + same neighbours/chain order
+n49,disconnect,d19,disconnect,matched,230kV lower bay (AT2/SC1),drawing position + same neighbours/chain order
+n50,breaker,cb9,breaker,matched,230kV lower bay (AT2/SC1),drawing position + same neighbours/chain order
+n51,disconnect,d20,disconnect,matched,230kV lower bay (AT2/SC1),drawing position + same neighbours/chain order
+n52,terminal,t_sc1,terminal,matched,230kV lower bay,label SYCAMORE CANYON #1
+n53,junction,n3,junction,matched,500kV IV line entrance,"lower-left junction, same xy (355,1394)"
+n54,junction,n4,junction,matched,500kV IV line entrance,"lower-right junction, xy (412,1394)~(412,1395)"
+n55,disconnect,,,cand_only,500kV IV line entrance,element on lower-ring bypass between n53/n54; reference models this bypass as a plain edge n3-n4 (PROVISIONAL: candidate itself flags one-vs-two devices; reference convention = no device node)
+n56,disconnect,d4,disconnect,matched,500kV Bay 1,drawing position + same neighbours/chain order
+n57,junction,j_t2h,junction,matched,500kV Bay 1,"Bay 1 second mid tap (to AT2), x~1022-1027"
+n58,disconnect,d5,disconnect,matched,500kV Bay 1,drawing position + same neighbours/chain order
+n59,breaker,cb3,breaker,matched,500kV Bay 1,drawing position + same neighbours/chain order
+n60,disconnect,d6,disconnect,matched,500kV Bay 1,S-bus side

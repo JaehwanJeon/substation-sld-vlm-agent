@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nf"
+version = "0.1.0"
+description = "Substation topology extraction from single-line diagrams with vision-language models, and ice and wind fragility of the extracted networks"
+requires-python = ">=3.10"
+# Installed in the container from requirements.txt; `pip install -e . --no-deps` only
+# makes the package importable and leaves the environment as it is.
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "pillow",
+    "networkx",
+    "pydantic",
+    "anthropic",
+    "openai",
+    "fastapi",
+    "uvicorn",
+    "python-multipart",
+]
+
+[tool.setuptools.packages.find]
+include = ["nf*"]
+
+[tool.setuptools.package-data]
+"nf.review" = ["index.html", "static/*"]

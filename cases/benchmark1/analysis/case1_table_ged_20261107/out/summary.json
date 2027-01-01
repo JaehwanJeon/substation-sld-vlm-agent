@@ -1,0 +1,345 @@
+{
+ "reference": {
+  "path": "runs/SLD_benchmark1/network.json",
+  "sha256": "23e8b42ccad1404ef8a6ac1a1b2d14fb944494e1727230b8d1a2b956ba8c026b",
+  "nodes": 161,
+  "edges": 180
+ },
+ "cost_model": "Undirected simple graphs, every declared node and edge, unit cost, edit path candidate -> reference:\n  V+  reference node with no candidate node (inserted)    V-  candidate node with no reference node (deleted)\n  E+  reference edge absent between the mapped endpoints  E-  candidate edge with no reference edge (deleted)\nEdges at an inserted or deleted node are counted separately. No label, kind, voltage or coordinate cost; no contraction.\nThe mapping is read, never searched. After counting, the edits are applied to the candidate and the result must equal\nthe reference exactly.",
+ "cells": {
+  "opus_tools": {
+   "run_id": "factorial_benchmark1_opus5_tools_grid_20261105",
+   "network": "runs/factorial_benchmark1_opus5_tools_grid_20261105/network.json",
+   "network_sha256": "bce354c5eb1b00934f7636862a98e10f53f5fadd134140208cf7d013e5e762d0",
+   "candidate_nodes": 119,
+   "candidate_edges": 138,
+   "mapping": "cases/benchmark1/analysis/case1_table_ged_20261107/mapping/opus_tools.csv",
+   "V+": 42,
+   "V-": 0,
+   "E+": 84,
+   "E-": 42,
+   "GED": 168,
+   "nodes_matched": 119,
+   "edges_matched": 96,
+   "E+_at_inserted_node": 84,
+   "E+_between_matched": 0,
+   "E-_at_deleted_node": 0,
+   "E-_between_matched": 42,
+   "alternatives": [],
+   "wall_seconds": 651.5,
+   "wall_source": "cases/benchmark1/analysis/factorial_grid_tools_20261105/execution.json runs[name=factorial_benchmark1_opus5_tools_grid_20261105] finished - started (no stored wall_seconds)",
+   "controller_started_unix": 1793910731.36554,
+   "controller_finished_unix": 1793911382.8772683,
+   "api_seconds_total": 624.1,
+   "api_seconds_source": "runs/factorial_benchmark1_opus5_tools_grid_20261105/usage.json seconds_total",
+   "api_seconds_recomputed_from_requests": 645.6,
+   "run_json_started_at": "2026-11-05T20:32:12+00:00",
+   "run_json_finished_at": "2026-11-05T20:43:02+00:00",
+   "run_json_span_seconds": 650.0,
+   "calls": 42,
+   "status": "deliverable",
+   "outcome": "submitted",
+   "models_requested": [
+    "claude-opus-5"
+   ],
+   "models_served": [
+    "claude-opus-5"
+   ],
+   "run_json_model": "claude-opus-5",
+   "run_json_model_served": [
+    "claude-opus-5"
+   ],
+   "grid": true,
+   "tools": 8,
+   "arm": "tools_grid"
+  },
+  "opus_none": {
+   "run_id": "factorial_benchmark1_opus5_notools_nogrid_20261105",
+   "network": "runs/factorial_benchmark1_opus5_notools_nogrid_20261105/network.json",
+   "network_sha256": "a9da113466d9b60d6373d7e8de3c25385d549d1c4becfac24b2644aa1635f284",
+   "candidate_nodes": 111,
+   "candidate_edges": 130,
+   "mapping": "cases/benchmark1/analysis/case1_table_ged_20261107/mapping/opus_none.csv",
+   "V+": 50,
+   "V-": 0,
+   "E+": 104,
+   "E-": 54,
+   "GED": 208,
+   "nodes_matched": 111,
+   "edges_matched": 76,
+   "E+_at_inserted_node": 100,
+   "E+_between_matched": 4,
+   "E-_at_deleted_node": 0,
+   "E-_between_matched": 54,
+   "alternatives": [
+    {
+     "name": "ds202_201_by_drawn_x",
+     "swap": {
+      "d202l": "d202a",
+      "d202u": "d202b",
+      "d201l": "d201a",
+      "d201u": "d201b"
+     },
+     "GED": 216,
+     "delta": 8,
+     "V+": 50,
+     "V-": 0,
+     "E+": 108,
+     "E-": 58,
+     "why": "drawn x order instead of bus served; REPORT item 3 says the selector glyphs were not legible and the legs were posited as (upper bus, lower bus), so the primary reading follows the bus each leg reaches"
+    },
+    {
+     "name": "string292_by_tap",
+     "swap": {
+      "t_L4": "L5e",
+      "t_L5": "L5d"
+     },
+     "GED": 204,
+     "delta": -4,
+     "V+": 50,
+     "V-": 0,
+     "E+": 102,
+     "E-": 52,
+     "why": "arrow read from the tap joined instead of x order and REPORT; would hide the stated tap swap"
+    }
+   ],
+   "wall_seconds": 535.2,
+   "wall_source": "cases/benchmark1/analysis/factorial_grid_tools_20261105/execution.json runs[name=factorial_benchmark1_opus5_notools_nogrid_20261105] finished - started (no stored wall_seconds)",
+   "controller_started_unix": 1793910196.158567,
+   "controller_finished_unix": 1793910731.3460436,
+   "api_seconds_total": 534.2,
+   "api_seconds_source": "runs/factorial_benchmark1_opus5_notools_nogrid_20261105/usage.json seconds_total",
+   "api_seconds_recomputed_from_requests": 534.2,
+   "run_json_started_at": "2026-11-05T20:23:17+00:00",
+   "run_json_finished_at": "2026-11-05T20:32:11+00:00",
+   "run_json_span_seconds": 534.0,
+   "calls": 1,
+   "status": "deliverable",
+   "outcome": "network read",
+   "models_requested": [
+    "claude-opus-5"
+   ],
+   "models_served": [
+    "claude-opus-5"
+   ],
+   "run_json_model": "claude-opus-5",
+   "run_json_model_served": [
+    "claude-opus-5"
+   ],
+   "grid": false,
+   "tools": 0,
+   "arm": "notools_nogrid"
+  },
+  "gpt_tools": {
+   "run_id": "factorial_benchmark1_gpt61sol_tools_grid_20261106",
+   "network": "runs/factorial_benchmark1_gpt61sol_tools_grid_20261106/network.json",
+   "network_sha256": "f38b96ca2936485568aebc94a01821704491b5937307540d78ca1f75ad24b524",
+   "candidate_nodes": 155,
+   "candidate_edges": 174,
+   "mapping": "cases/benchmark1/analysis/case1_table_ged_20261107/mapping/gpt_tools.csv",
+   "V+": 6,
+   "V-": 0,
+   "E+": 6,
+   "E-": 0,
+   "GED": 12,
+   "nodes_matched": 155,
+   "edges_matched": 174,
+   "E+_at_inserted_node": 6,
+   "E+_between_matched": 0,
+   "E-_at_deleted_node": 0,
+   "E-_between_matched": 0,
+   "alternatives": [],
+   "wall_seconds": 271.4,
+   "wall_source": "cases/benchmark1/analysis/factorial_grid_tools_gpt61sol_20261106/execution.json runs[name=factorial_benchmark1_gpt61sol_tools_grid_20261106] finished - started (= stored wall_seconds)",
+   "controller_started_unix": 1793997501.8731005,
+   "controller_finished_unix": 1793997773.236623,
+   "api_seconds_total": 247.5,
+   "api_seconds_source": "runs/factorial_benchmark1_gpt61sol_tools_grid_20261106/usage.json seconds_total",
+   "api_seconds_recomputed_from_requests": 264.6,
+   "run_json_started_at": "2026-11-06T20:38:23+00:00",
+   "run_json_finished_at": "2026-11-06T20:42:52+00:00",
+   "run_json_span_seconds": 269.0,
+   "calls": 32,
+   "status": "deliverable",
+   "outcome": "submitted",
+   "models_requested": [
+    "gpt-6.1-sol"
+   ],
+   "models_served": [
+    "gpt-6.1-sol"
+   ],
+   "run_json_model": "gpt-6.1-sol",
+   "run_json_model_served": [
+    "gpt-6.1-sol"
+   ],
+   "grid": true,
+   "tools": 8,
+   "arm": "tools_grid"
+  },
+  "gpt_none": {
+   "run_id": "factorial_benchmark1_gpt61sol_notools_nogrid_20261106",
+   "network": "runs/factorial_benchmark1_gpt61sol_notools_nogrid_20261106/network.json",
+   "network_sha256": "8ac8bdfcf6ebdc2a896e854e5fb520cf4482aafff6533c337e9c9f9a9e1be903",
+   "candidate_nodes": 107,
+   "candidate_edges": 126,
+   "mapping": "cases/benchmark1/analysis/case1_table_ged_20261107/mapping/gpt_none.csv",
+   "V+": 54,
+   "V-": 0,
+   "E+": 102,
+   "E-": 48,
+   "GED": 204,
+   "nodes_matched": 107,
+   "edges_matched": 78,
+   "E+_at_inserted_node": 102,
+   "E+_between_matched": 0,
+   "E-_at_deleted_node": 0,
+   "E-_between_matched": 48,
+   "alternatives": [],
+   "wall_seconds": 164.5,
+   "wall_source": "cases/benchmark1/analysis/factorial_grid_tools_gpt61sol_20261106/execution.json runs[name=factorial_benchmark1_gpt61sol_notools_nogrid_20261106] finished - started (= stored wall_seconds)",
+   "controller_started_unix": 1793997337.3889263,
+   "controller_finished_unix": 1793997501.8441088,
+   "api_seconds_total": 162.9,
+   "api_seconds_source": "runs/factorial_benchmark1_gpt61sol_notools_nogrid_20261106/usage.json seconds_total",
+   "api_seconds_recomputed_from_requests": 162.9,
+   "run_json_started_at": "2026-11-06T20:35:38+00:00",
+   "run_json_finished_at": "2026-11-06T20:38:21+00:00",
+   "run_json_span_seconds": 163.0,
+   "calls": 1,
+   "status": "deliverable",
+   "outcome": "network read",
+   "models_requested": [
+    "gpt-6.1-sol"
+   ],
+   "models_served": [
+    "gpt-6.1-sol"
+   ],
+   "run_json_model": "gpt-6.1-sol",
+   "run_json_model_served": [
+    "gpt-6.1-sol"
+   ],
+   "grid": false,
+   "tools": 0,
+   "arm": "notools_nogrid"
+  },
+  "sonnet_tools": {
+   "run_id": "factorial_benchmark1_sonnet5_tools_grid_20261106",
+   "network": "runs/factorial_benchmark1_sonnet5_tools_grid_20261106/network.json",
+   "network_sha256": "6bae1e161758357362329b0bb0b33b0cb1953f5c5ade3a374b2f07ea1b32a869",
+   "candidate_nodes": 111,
+   "candidate_edges": 130,
+   "mapping": "cases/benchmark1/analysis/case1_table_ged_20261107/mapping/sonnet_tools.csv",
+   "V+": 50,
+   "V-": 0,
+   "E+": 100,
+   "E-": 50,
+   "GED": 200,
+   "nodes_matched": 111,
+   "edges_matched": 80,
+   "E+_at_inserted_node": 100,
+   "E+_between_matched": 0,
+   "E-_at_deleted_node": 0,
+   "E-_between_matched": 50,
+   "alternatives": [],
+   "wall_seconds": 1196.5,
+   "wall_source": "cases/benchmark1/analysis/factorial_grid_tools_sonnet5_20261106/execution.json runs[name=factorial_benchmark1_sonnet5_tools_grid_20261106] finished - started (= stored wall_seconds)",
+   "controller_started_unix": 1794002386.3657606,
+   "controller_finished_unix": 1794003582.9128041,
+   "api_seconds_total": 1175.8,
+   "api_seconds_source": "runs/factorial_benchmark1_sonnet5_tools_grid_20261106/usage.json seconds_total",
+   "api_seconds_recomputed_from_requests": 1190.3,
+   "run_json_started_at": "2026-11-06T21:59:47+00:00",
+   "run_json_finished_at": "2026-11-06T22:19:42+00:00",
+   "run_json_span_seconds": 1195.0,
+   "calls": 53,
+   "status": "deliverable",
+   "outcome": "submitted",
+   "models_requested": [
+    "claude-sonnet-5"
+   ],
+   "models_served": [
+    "claude-sonnet-5"
+   ],
+   "run_json_model": "claude-sonnet-5",
+   "run_json_model_served": [
+    "claude-sonnet-5"
+   ],
+   "grid": true,
+   "tools": 8,
+   "arm": "tools_grid"
+  },
+  "sonnet_none": {
+   "run_id": "factorial_benchmark1_sonnet5_notools_nogrid_20261106",
+   "network": "runs/factorial_benchmark1_sonnet5_notools_nogrid_20261106/network.json",
+   "network_sha256": "fafe91579d59e88691070f5a3106f4f312213d1b3b21459d59f42b00ebaa04ab",
+   "candidate_nodes": 74,
+   "candidate_edges": 78,
+   "mapping": "cases/benchmark1/analysis/case1_table_ged_20261107/mapping/sonnet_none.csv",
+   "V+": 97,
+   "V-": 10,
+   "E+": 174,
+   "E-": 72,
+   "GED": 353,
+   "nodes_matched": 64,
+   "edges_matched": 6,
+   "E+_at_inserted_node": 173,
+   "E+_between_matched": 1,
+   "E-_at_deleted_node": 10,
+   "E-_between_matched": 62,
+   "alternatives": [
+    {
+     "name": "t4_is_L5d",
+     "swap": {
+      "t4": "L5d"
+     },
+     "GED": 355,
+     "delta": 2,
+     "V+": 97,
+     "V-": 10,
+     "E+": 175,
+     "E-": 73,
+     "why": "the dropped string-292 line could be L5e instead of L5d"
+    },
+    {
+     "name": "f234_is_cb2691",
+     "swap": {
+      "f234": "cb2691"
+     },
+     "GED": 353,
+     "delta": 0,
+     "V+": 97,
+     "V-": 10,
+     "E+": 174,
+     "E-": 72,
+     "why": "node labelled 234 sits in the line-bay row with a terminal; it could be the bay-269 breaker misread"
+    }
+   ],
+   "wall_seconds": 578.9,
+   "wall_source": "cases/benchmark1/analysis/factorial_grid_tools_sonnet5_20261106/execution.json runs[name=factorial_benchmark1_sonnet5_notools_nogrid_20261106] finished - started (= stored wall_seconds)",
+   "controller_started_unix": 1794001807.470439,
+   "controller_finished_unix": 1794002386.3344755,
+   "api_seconds_total": 577.9,
+   "api_seconds_source": "runs/factorial_benchmark1_sonnet5_notools_nogrid_20261106/usage.json seconds_total",
+   "api_seconds_recomputed_from_requests": 577.9,
+   "run_json_started_at": "2026-11-06T21:50:08+00:00",
+   "run_json_finished_at": "2026-11-06T21:59:46+00:00",
+   "run_json_span_seconds": 578.0,
+   "calls": 1,
+   "status": "deliverable",
+   "outcome": "network read",
+   "models_requested": [
+    "claude-sonnet-5"
+   ],
+   "models_served": [
+    "claude-sonnet-5"
+   ],
+   "run_json_model": "claude-sonnet-5",
+   "run_json_model_served": [
+    "claude-sonnet-5"
+   ],
+   "grid": false,
+   "tools": 0,
+   "arm": "notools_nogrid"
+  }
+ }
+}

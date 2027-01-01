@@ -1,0 +1,162 @@
+status,cand_id,ref_id,basis,cand_kind,ref_kind,cand_label,ref_label,cand_x,cand_y,ref_x,ref_y,reason
+matched,t261,L261,term220,terminal,terminal,,,1061,80,1060,80,ends bay of cb2611
+matched,t262,L262,term220,terminal,terminal,,,969,80,968,80,ends bay of cb2621
+matched,t263,L263,term220,terminal,terminal,,,1154,80,1152,80,ends bay of cb2631
+matched,t264,L264,term220,terminal,terminal,,,1200,80,1198,80,ends bay of cb2641
+matched,t265,L265,term220,terminal,terminal,,,1015,80,1014,80,ends bay of cb2651
+matched,t266,L266,term220,terminal,terminal,,,1107,80,1106,80,ends bay of cb2661
+matched,t268,L268,term220,terminal,terminal,,,700,80,699,80,ends bay of cb2681
+matched,t269,L269,term220,terminal,terminal,,,565,80,564,80,ends bay of cb2691
+matched,t270,L270,term220,terminal,terminal,,,610,80,609,80,ends bay of cb2701
+matched,t271,L271,term220,terminal,terminal,,,745,80,744,80,ends bay of cb2711
+matched,t272,L272,term220,terminal,terminal,,,790,80,790,80,ends bay of cb2721
+matched,t273,L273,term220,terminal,terminal,,,655,80,654,80,ends bay of cb2731
+matched,th27,L5a,term500,terminal,terminal,,,27,42,27,41,x27; wired to j506
+matched,th108,L5b,term500,terminal,terminal,,,108,42,107,41,x108; wired to j504l
+matched,th179,L5c,term500,terminal,terminal,,,179,42,180,41,x179; wired to j503
+matched,th270,L5d,term500,terminal,terminal,,,270,42,269,41,x270; wired to j505l
+matched,th309,L5e,term500,terminal,terminal,,,309,42,309,41,x309; wired to j505u
+matched,th390,L5f,term500,terminal,terminal,,,390,42,389,41,x390; wired to j502u
+matched,b1,b2I,bus,bus,bus,,I,1068,171,952,170,cand label ''; labelled bays reached 9/9 shared with b2I (9 in reference)
+matched,b3,b2II,bus,bus,bus,,II,1068,156,952,155,cand label ''; labelled bays reached 9/9 shared with b2II (9 in reference)
+matched,b2,b2III,bus,bus,bus,II,III,670,171,500,170,cand label 'II'; labelled bays reached 9/9 shared with b2III (9 in reference)
+matched,b4,b2IV,bus,bus,bus,IV,IV,670,156,500,155,cand label 'IV'; labelled bays reached 9/9 shared with b2IV (9 in reference)
+matched,bh1,b5I,bus,bus,bus,I,I,218,232,220,230,cand label 'I'; labelled bays reached 5/5 shared with b5I (5 in reference)
+matched,bh2,b5II,bus,bus,bus,II,II,218,81,220,81,cand label 'II'; labelled bays reached 5/5 shared with b5II (5 in reference)
+matched,m201,cb201,label,breaker,breaker,201,201,1088,215,1089,214,breaker label 201
+matched,m202,cb202,label,breaker,breaker,202,202,681,215,681,213,breaker label 202
+matched,m212,cb212,label,breaker,breaker,212,212,929,133,929,132,breaker label 212
+matched,m213,cb213,label,breaker,breaker,213,213,872,196,872,196,breaker label 213
+matched,m224,cb224,label,breaker,breaker,224,224,872,133,872,131,breaker label 224
+matched,m234,cb234,label,breaker,breaker,234,234,526,133,526,131,breaker label 234
+matched,m261,cb2611,label,breaker,breaker,261,2611,1061,113,1060,112,breaker label 261
+matched,m262,cb2621,label,breaker,breaker,262,2621,969,113,968,112,breaker label 262
+matched,m263,cb2631,label,breaker,breaker,263,2631,1154,113,1152,112,breaker label 263
+matched,m264,cb2641,label,breaker,breaker,264,2641,1200,113,1198,112,breaker label 264
+matched,m265,cb2651,label,breaker,breaker,265,2651,1015,113,1014,112,breaker label 265
+matched,m266,cb2661,label,breaker,breaker,266,2661,1107,113,1106,112,breaker label 266
+matched,m268,cb2681,label,breaker,breaker,268,2681,700,113,699,112,breaker label 268
+matched,m269,cb2691,label,breaker,breaker,269,2691,565,113,564,112,breaker label 269
+matched,m270,cb2701,label,breaker,breaker,270,2701,610,113,609,112,breaker label 270
+matched,m271,cb2711,label,breaker,breaker,271,2711,745,113,744,112,breaker label 271
+matched,m272,cb2721,label,breaker,breaker,272,2721,790,113,790,112,breaker label 272
+matched,m273,cb2731,label,breaker,breaker,273,2731,655,113,654,112,breaker label 273
+matched,h5021,cb5021,label,breaker,breaker,5021,5021,373,201,373,200,breaker label 5021
+matched,h5022,cb5022,label,breaker,breaker,5022,5022,373,151,373,151,breaker label 5022
+matched,h5023,cb5023,label,breaker,breaker,5023,5023,373,101,373,101,breaker label 5023
+matched,h5032,cb5032,label,breaker,breaker,5032,5032,211,201,211,200,breaker label 5032
+matched,h5033,cb5033,label,breaker,breaker,5033,5033,211,151,211,151,breaker label 5033
+matched,h5041,cb5041,label,breaker,breaker,5041,5041,131,201,130,201,breaker label 5041
+matched,h5042,cb5042,label,breaker,breaker,5042,5042,131,151,130,152,breaker label 5042
+matched,h5043,cb5043,label,breaker,breaker,5043,5043,131,101,130,101,breaker label 5043
+matched,h5051,cb5051,label,breaker,breaker,5051,5051,292,201,292,200,breaker label 5051
+matched,h5052,cb5052,label,breaker,breaker,5052,5052,292,151,292,151,breaker label 5052
+matched,h5053,cb5053,label,breaker,breaker,5053,5053,292,101,292,101,breaker label 5053
+matched,h5061,cb5061,label,breaker,breaker,5061,5061,49,201,50,201,breaker label 5061
+matched,h5062,cb5062,label,breaker,breaker,5062,5062,49,151,50,152,breaker label 5062
+matched,dt1u,d201a,ds,disconnect,disconnect,,,1082,188,1082,188,between b2II and j201
+matched,dt1l,d201b,ds,disconnect,disconnect,,,1094,188,1094,187,between b2I and j201
+matched,dt2u,d202a,ds,disconnect,disconnect,,,675,188,675,188,between b2IV and j202
+matched,dt2l,d202b,ds,disconnect,disconnect,,,687,188,687,187,between b2III and j202
+matched,d261u,d261a,ds,disconnect,disconnect,,,1054,140,1053,144,between b2II and j261
+matched,d261l,d261b,ds,disconnect,disconnect,,,1067,140,1067,139,between b2I and j261
+matched,d262u,d262a,ds,disconnect,disconnect,,,962,140,961,144,between b2II and j262
+matched,d262l,d262b,ds,disconnect,disconnect,,,975,140,975,139,between b2I and j262
+matched,d263u,d263a,ds,disconnect,disconnect,,,1147,140,1145,144,between b2II and j263
+matched,d263l,d263b,ds,disconnect,disconnect,,,1160,140,1159,139,between b2I and j263
+matched,d264u,d264a,ds,disconnect,disconnect,,,1193,140,1191,144,between b2II and j264
+matched,d264l,d264b,ds,disconnect,disconnect,,,1206,140,1205,139,between b2I and j264
+matched,d265u,d265a,ds,disconnect,disconnect,,,1008,140,1007,144,between b2II and j265
+matched,d265l,d265b,ds,disconnect,disconnect,,,1021,140,1021,139,between b2I and j265
+matched,d266u,d266a,ds,disconnect,disconnect,,,1100,140,1099,144,between b2II and j266
+matched,d266l,d266b,ds,disconnect,disconnect,,,1113,140,1113,139,between b2I and j266
+matched,d268u,d268a,ds,disconnect,disconnect,,,693,140,692,144,between b2IV and j268
+matched,d268l,d268b,ds,disconnect,disconnect,,,706,140,706,139,between b2III and j268
+matched,d269u,d269a,ds,disconnect,disconnect,,,558,140,557,144,between b2IV and j269
+matched,d269l,d269b,ds,disconnect,disconnect,,,571,140,571,139,between b2III and j269
+matched,d270u,d270a,ds,disconnect,disconnect,,,603,140,602,144,between b2IV and j270
+matched,d270l,d270b,ds,disconnect,disconnect,,,616,140,616,139,between b2III and j270
+matched,d271u,d271a,ds,disconnect,disconnect,,,738,140,737,144,between b2IV and j271
+matched,d271l,d271b,ds,disconnect,disconnect,,,751,140,751,139,between b2III and j271
+matched,d272u,d272a,ds,disconnect,disconnect,,,783,140,783,144,between b2IV and j272
+matched,d272l,d272b,ds,disconnect,disconnect,,,796,140,797,139,between b2III and j272
+matched,d273u,d273a,ds,disconnect,disconnect,,,648,140,647,144,between b2IV and j273
+matched,d273l,d273b,ds,disconnect,disconnect,,,661,140,661,139,between b2III and j273
+matched,jt1,j201,junction,junction,junction,,,1088,195,1089,196,joins cb201
+matched,jt2,j202,junction,junction,junction,,,681,195,681,195,joins cb202
+matched,j261,j261,junction,junction,junction,,,1061,132,1060,132,joins cb2611
+matched,j262,j262,junction,junction,junction,,,969,132,968,132,joins cb2621
+matched,j263,j263,junction,junction,junction,,,1154,132,1152,132,joins cb2631
+matched,j264,j264,junction,junction,junction,,,1200,132,1198,132,joins cb2641
+matched,j265,j265,junction,junction,junction,,,1015,132,1014,132,joins cb2651
+matched,j266,j266,junction,junction,junction,,,1107,132,1106,132,joins cb2661
+matched,j268,j268,junction,junction,junction,,,700,132,699,132,joins cb2681
+matched,j269,j269,junction,junction,junction,,,565,132,564,132,joins cb2691
+matched,j270,j270,junction,junction,junction,,,610,132,609,132,joins cb2701
+matched,j271,j271,junction,junction,junction,,,745,132,744,132,joins cb2711
+matched,j272,j272,junction,junction,junction,,,790,132,790,132,joins cb2721
+matched,j273,j273,junction,junction,junction,,,655,132,654,132,joins cb2731
+matched,j506,jA,junction,junction,junction,,,49,183,50,183,joins cb5061+cb5062
+matched,j504u,jB1,junction,junction,junction,,,131,133,130,127,joins cb5042+cb5043
+matched,j504l,jB2,junction,junction,junction,,,131,183,130,181,joins cb5041+cb5042
+matched,j503,jC,junction,junction,junction,,,211,183,211,182,joins cb5032+cb5033
+matched,j505u,jD1,junction,junction,junction,,,292,133,292,132,joins cb5052+cb5053
+matched,j505l,jD2,junction,junction,junction,,,292,183,292,182,joins cb5051+cb5052
+matched,j502u,jE1,junction,junction,junction,,,373,133,373,132,joins cb5022+cb5023
+matched,j502l,jE2,junction,junction,junction,,,373,183,373,182,joins cb5021+cb5022
+matched,tx1,tr1,label,transformer,transformer,1#,1#,332,334,334,334,transformer 1#
+matched,tx2,tr2,label,transformer,transformer,2#,2#,147,297,150,297,transformer 2#
+ref_only,,b35I,,,bus,,I,,,370,447,not in candidate (inserted)
+ref_only,,b35II,,,bus,,II,,,110,447,not in candidate (inserted)
+ref_only,,cb301,,,breaker,,301,,,331,428,not in candidate (inserted)
+ref_only,,cb302,,,breaker,,302,,,147,428,not in candidate (inserted)
+ref_only,,d212a,,,disconnect,,,,,917,144,not in candidate (inserted)
+ref_only,,d212b,,,disconnect,,,,,941,144,not in candidate (inserted)
+ref_only,,d213a,,,disconnect,,,,,848,183,not in candidate (inserted)
+ref_only,,d213b,,,disconnect,,,,,896,183,not in candidate (inserted)
+ref_only,,d224a,,,disconnect,,,,,848,142,not in candidate (inserted)
+ref_only,,d224b,,,disconnect,,,,,896,142,not in candidate (inserted)
+ref_only,,d234a,,,disconnect,,,,,512,143,not in candidate (inserted)
+ref_only,,d234b,,,disconnect,,,,,539,143,not in candidate (inserted)
+ref_only,,ds201t,,,disconnect,,,,,1089,222,not in candidate (inserted)
+ref_only,,ds202t,,,disconnect,,,,,681,222,not in candidate (inserted)
+ref_only,,ds261L,,,disconnect,,,,,1060,105,not in candidate (inserted)
+ref_only,,ds262L,,,disconnect,,,,,968,105,not in candidate (inserted)
+ref_only,,ds263L,,,disconnect,,,,,1152,105,not in candidate (inserted)
+ref_only,,ds264L,,,disconnect,,,,,1198,105,not in candidate (inserted)
+ref_only,,ds265L,,,disconnect,,,,,1014,105,not in candidate (inserted)
+ref_only,,ds266L,,,disconnect,,,,,1106,105,not in candidate (inserted)
+ref_only,,ds268L,,,disconnect,,,,,699,105,not in candidate (inserted)
+ref_only,,ds269L,,,disconnect,,,,,564,105,not in candidate (inserted)
+ref_only,,ds270L,,,disconnect,,,,,609,105,not in candidate (inserted)
+ref_only,,ds271L,,,disconnect,,,,,744,105,not in candidate (inserted)
+ref_only,,ds272L,,,disconnect,,,,,790,105,not in candidate (inserted)
+ref_only,,ds273L,,,disconnect,,,,,654,105,not in candidate (inserted)
+ref_only,,ds301t,,,disconnect,,,,,331,418,not in candidate (inserted)
+ref_only,,ds302t,,,disconnect,,,,,147,418,not in candidate (inserted)
+ref_only,,ds5021a,,,disconnect,,,,,373,192,not in candidate (inserted)
+ref_only,,ds5021b,,,disconnect,,,,,373,209,not in candidate (inserted)
+ref_only,,ds5022a,,,disconnect,,,,,373,142,not in candidate (inserted)
+ref_only,,ds5022b,,,disconnect,,,,,373,160,not in candidate (inserted)
+ref_only,,ds5023a,,,disconnect,,,,,373,92,not in candidate (inserted)
+ref_only,,ds5023b,,,disconnect,,,,,373,110,not in candidate (inserted)
+ref_only,,ds5032a,,,disconnect,,,,,211,192,not in candidate (inserted)
+ref_only,,ds5032b,,,disconnect,,,,,211,209,not in candidate (inserted)
+ref_only,,ds5033a,,,disconnect,,,,,211,142,not in candidate (inserted)
+ref_only,,ds5033b,,,disconnect,,,,,211,160,not in candidate (inserted)
+ref_only,,ds5041a,,,disconnect,,,,,130,192,not in candidate (inserted)
+ref_only,,ds5041b,,,disconnect,,,,,130,209,not in candidate (inserted)
+ref_only,,ds5042a,,,disconnect,,,,,130,142,not in candidate (inserted)
+ref_only,,ds5042b,,,disconnect,,,,,130,160,not in candidate (inserted)
+ref_only,,ds5043a,,,disconnect,,,,,130,92,not in candidate (inserted)
+ref_only,,ds5043b,,,disconnect,,,,,130,110,not in candidate (inserted)
+ref_only,,ds5051a,,,disconnect,,,,,292,192,not in candidate (inserted)
+ref_only,,ds5051b,,,disconnect,,,,,292,209,not in candidate (inserted)
+ref_only,,ds5052a,,,disconnect,,,,,292,142,not in candidate (inserted)
+ref_only,,ds5052b,,,disconnect,,,,,292,160,not in candidate (inserted)
+ref_only,,ds5053a,,,disconnect,,,,,292,92,not in candidate (inserted)
+ref_only,,ds5053b,,,disconnect,,,,,292,110,not in candidate (inserted)
+ref_only,,ds5061a,,,disconnect,,,,,50,192,not in candidate (inserted)
+ref_only,,ds5061b,,,disconnect,,,,,50,209,not in candidate (inserted)
+ref_only,,ds5062a,,,disconnect,,,,,50,142,not in candidate (inserted)
+ref_only,,ds5062b,,,disconnect,,,,,50,160,not in candidate (inserted)

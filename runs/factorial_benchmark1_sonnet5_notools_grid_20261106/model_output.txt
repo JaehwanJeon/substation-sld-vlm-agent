@@ -1,0 +1,131 @@
+```json
+{
+  "nodes": [
+    {"id":"busII500","kind":"bus","x":20,"y":80,"voltage_kv":500},
+    {"id":"busI500","kind":"bus","x":20,"y":231,"voltage_kv":500},
+
+    {"id":"d5061","kind":"disconnect","label":"5061","x":43,"y":204,"voltage_kv":500},
+    {"id":"b5062","kind":"breaker","label":"5062","x":43,"y":129,"voltage_kv":500},
+    {"id":"term_r1","kind":"terminal","x":43,"y":0},
+
+    {"id":"d5043","kind":"disconnect","label":"5043","x":118,"y":102,"voltage_kv":500},
+    {"id":"b5042","kind":"breaker","label":"5042","x":118,"y":129,"voltage_kv":500},
+    {"id":"j504","kind":"junction","x":118,"y":165},
+    {"id":"d5041","kind":"disconnect","label":"5041","x":118,"y":204,"voltage_kv":500},
+
+    {"id":"d5032","kind":"disconnect","label":"5032","x":213,"y":204,"voltage_kv":500},
+    {"id":"b5033","kind":"breaker","label":"5033","x":213,"y":129,"voltage_kv":500},
+    {"id":"term_r2","kind":"terminal","x":213,"y":0},
+
+    {"id":"d5053","kind":"disconnect","label":"5053","x":285,"y":102,"voltage_kv":500},
+    {"id":"b5052","kind":"breaker","label":"5052","x":285,"y":129,"voltage_kv":500},
+    {"id":"j505","kind":"junction","x":285,"y":165},
+    {"id":"d5051","kind":"disconnect","label":"5051","x":285,"y":204,"voltage_kv":500},
+
+    {"id":"d5023","kind":"disconnect","label":"5023","x":355,"y":102,"voltage_kv":500},
+    {"id":"b5022","kind":"breaker","label":"5022","x":355,"y":129,"voltage_kv":500},
+    {"id":"j502","kind":"junction","x":355,"y":165},
+    {"id":"d5021","kind":"disconnect","label":"5021","x":355,"y":204,"voltage_kv":500},
+    {"id":"term_r3","kind":"terminal","x":355,"y":0},
+
+    {"id":"xfmr2","kind":"transformer","label":"2#","x":148,"y":300},
+    {"id":"xfmr1","kind":"transformer","label":"1#","x":330,"y":328},
+
+    {"id":"d302","kind":"disconnect","label":"302","x":148,"y":427},
+    {"id":"d301","kind":"disconnect","label":"301","x":330,"y":427},
+    {"id":"d202","kind":"disconnect","label":"202","x":678,"y":213},
+    {"id":"d201","kind":"disconnect","label":"201","x":1083,"y":213},
+
+    {"id":"busIV220","kind":"bus","x":495,"y":157,"voltage_kv":220},
+    {"id":"busIII220","kind":"bus","x":495,"y":171,"voltage_kv":220},
+
+    {"id":"d224","kind":"disconnect","label":"224","x":885,"y":140,"voltage_kv":220},
+    {"id":"b213","kind":"breaker","label":"213","x":880,"y":189,"voltage_kv":220},
+    {"id":"d212","kind":"disconnect","label":"212","x":930,"y":140,"voltage_kv":220},
+
+    {"id":"b234","kind":"breaker","label":"234","x":524,"y":140,"voltage_kv":220},
+    {"id":"term_m234","kind":"terminal","x":524,"y":0},
+    {"id":"b269","kind":"breaker","label":"269","x":569,"y":140,"voltage_kv":220},
+    {"id":"term_m269","kind":"terminal","x":569,"y":0},
+    {"id":"b270","kind":"breaker","label":"270","x":614,"y":140,"voltage_kv":220},
+    {"id":"term_m270","kind":"terminal","x":614,"y":0},
+    {"id":"b273","kind":"breaker","label":"273","x":659,"y":140,"voltage_kv":220},
+    {"id":"term_m273","kind":"terminal","x":659,"y":0},
+    {"id":"b268","kind":"breaker","label":"268","x":704,"y":140,"voltage_kv":220},
+    {"id":"term_m268","kind":"terminal","x":704,"y":0},
+    {"id":"b271","kind":"breaker","label":"271","x":749,"y":140,"voltage_kv":220},
+    {"id":"term_m271","kind":"terminal","x":749,"y":0},
+    {"id":"b272","kind":"breaker","label":"272","x":794,"y":140,"voltage_kv":220},
+    {"id":"term_m272","kind":"terminal","x":794,"y":0},
+    {"id":"b262","kind":"breaker","label":"262","x":975,"y":140,"voltage_kv":220},
+    {"id":"term_m262","kind":"terminal","x":975,"y":0},
+    {"id":"b265","kind":"breaker","label":"265","x":1020,"y":140,"voltage_kv":220},
+    {"id":"term_m265","kind":"terminal","x":1020,"y":0},
+    {"id":"b261","kind":"breaker","label":"261","x":1065,"y":140,"voltage_kv":220},
+    {"id":"term_m261","kind":"terminal","x":1065,"y":0},
+    {"id":"b266","kind":"breaker","label":"266","x":1110,"y":140,"voltage_kv":220},
+    {"id":"term_m266","kind":"terminal","x":1110,"y":0},
+    {"id":"b263","kind":"breaker","label":"263","x":1155,"y":140,"voltage_kv":220},
+    {"id":"term_m263","kind":"terminal","x":1155,"y":0},
+    {"id":"b264","kind":"breaker","label":"264","x":1200,"y":140,"voltage_kv":220},
+    {"id":"term_m264","kind":"terminal","x":1200,"y":0},
+
+    {"id":"bus35II","kind":"bus","x":65,"y":427,"voltage_kv":35},
+    {"id":"bus35I","kind":"bus","x":65,"y":441,"voltage_kv":35},
+
+    {"id":"d325","kind":"disconnect","label":"325","x":63,"y":479,"voltage_kv":35},
+    {"id":"term_325","kind":"terminal","x":63,"y":500},
+    {"id":"d321","kind":"disconnect","label":"321","x":133,"y":479,"voltage_kv":35},
+    {"id":"term_321","kind":"terminal","x":133,"y":500},
+    {"id":"d326","kind":"disconnect","label":"326","x":188,"y":479,"voltage_kv":35},
+    {"id":"term_326","kind":"terminal","x":188,"y":500},
+    {"id":"d310","kind":"disconnect","label":"310","x":310,"y":479,"voltage_kv":35},
+    {"id":"term_310","kind":"terminal","x":310,"y":500},
+    {"id":"d311","kind":"disconnect","label":"311","x":385,"y":479,"voltage_kv":35},
+    {"id":"term_311","kind":"terminal","x":385,"y":500}
+  ],
+  "edges": [
+    {"a":"busI500","b":"d5061"},{"a":"d5061","b":"b5062"},{"a":"b5062","b":"term_r1"},
+
+    {"a":"busII500","b":"d5043"},{"a":"d5043","b":"b5042"},{"a":"b5042","b":"j504"},
+    {"a":"j504","b":"d5041"},{"a":"d5041","b":"busI500"},{"a":"j504","b":"xfmr2"},
+
+    {"a":"busI500","b":"d5032"},{"a":"d5032","b":"b5033"},{"a":"b5033","b":"term_r2"},
+
+    {"a":"busII500","b":"d5053"},{"a":"d5053","b":"b5052"},{"a":"b5052","b":"j505"},
+    {"a":"j505","b":"d5051"},{"a":"d5051","b":"busI500"},{"a":"j505","b":"xfmr1"},
+
+    {"a":"busII500","b":"d5023"},{"a":"d5023","b":"b5022"},{"a":"b5022","b":"j502"},
+    {"a":"j502","b":"d5021"},{"a":"d5021","b":"busI500"},{"a":"j502","b":"term_r3"},
+
+    {"a":"xfmr2","b":"d302"},{"a":"d302","b":"bus35II"},
+    {"a":"xfmr2","b":"d202"},{"a":"d202","b":"busIII220"},
+
+    {"a":"xfmr1","b":"d301"},{"a":"d301","b":"bus35I"},
+    {"a":"xfmr1","b":"d201"},{"a":"d201","b":"busIII220"},
+
+    {"a":"busIV220","b":"d224"},{"a":"d224","b":"b213"},{"a":"b213","b":"d212"},{"a":"d212","b":"busIII220"},
+
+    {"a":"busIV220","b":"b234"},{"a":"b234","b":"term_m234"},
+    {"a":"busIV220","b":"b269"},{"a":"b269","b":"term_m269"},
+    {"a":"busIV220","b":"b270"},{"a":"b270","b":"term_m270"},
+    {"a":"busIV220","b":"b273"},{"a":"b273","b":"term_m273"},
+    {"a":"busIV220","b":"b268"},{"a":"b268","b":"term_m268"},
+    {"a":"busIV220","b":"b271"},{"a":"b271","b":"term_m271"},
+    {"a":"busIV220","b":"b272"},{"a":"b272","b":"term_m272"},
+    {"a":"busIV220","b":"b262"},{"a":"b262","b":"term_m262"},
+    {"a":"busIV220","b":"b265"},{"a":"b265","b":"term_m265"},
+    {"a":"busIV220","b":"b261"},{"a":"b261","b":"term_m261"},
+    {"a":"busIV220","b":"b266"},{"a":"b266","b":"term_m266"},
+    {"a":"busIV220","b":"b263"},{"a":"b263","b":"term_m263"},
+    {"a":"busIV220","b":"b264"},{"a":"b264","b":"term_m264"},
+
+    {"a":"bus35II","b":"d325"},{"a":"d325","b":"term_325"},
+    {"a":"bus35II","b":"d321"},{"a":"d321","b":"term_321"},
+    {"a":"bus35II","b":"d326"},{"a":"d326","b":"term_326"},
+    {"a":"bus35I","b":"d310"},{"a":"d310","b":"term_310"},
+    {"a":"bus35I","b":"d311"},{"a":"d311","b":"term_311"}
+  ],
+  "report": "Three voltage levels identified by bus voltage telemetry: ~500kV (red, buses II/I), ~220kV (magenta, buses IV/III), ~35kV (blue, buses II/I), linked by two three-winding (auto)transformers '2#' and '1#'. Counts: 6 bus-segment nodes, 19 breakers, 19 disconnects, 3 junctions, 2 transformers, 21 terminals (3 on the 500kV section top, 13 on the 220kV section top, 5 on the 35kV section bottom).\n\nEASY: the three 500kV double-bus bays (504x/5042, 505x/5052, 502x/5022) read cleanly as Bus II–disconnect–breaker–junction–disconnect–Bus I, each with a mid-bay tap; the 13 single-breaker 220kV line bays off Bus IV match the 12-13 top telemetry readouts; the stacked double-bus pattern (II over I) repeats consistently across all three voltage levels.\n\nHARD / UNCERTAIN (flagged, not collapsed):\n1) Two 500kV bays (labelled 5061/5062 and 5032/5033) show only two devices, not three; I modelled them as fed solely from Bus I with the feeder line passing near, but not connecting to, Bus II on its way to a top terminal. This is a guess - they could instead tie Bus II to Bus I directly (no external terminal) or have an unread third disconnect.\n2) Six top-of-sheet telemetry clusters appear over the 500kV section (x≈18,98,178,233,288,355) but only 5 bays were found; x≈98 and x≈288 were assumed to be transformer-tap flow readings (co-located with bays 504/505) rather than separate terminals, and the x≈233 reading is unexplained - possibly an unread 6th bay. I did not invent a node for it.\n3) The 220kV coupler (disconnects 224/212, breaker 213) was interpreted as a Bus IV–Bus III tie based on the absence of matching top-edge telemetry at its position (unlike the 13 genuine line bays); this is a reasonable but not certain reading.\n4) The two transformer tertiary taps (202, 201) were connected to Bus III rather than Bus IV purely on proximity (202/201 sit nearer the lower bus line); could instead land on Bus IV.\n5) Breaker '234' (x=524) lacks a clearly matching top telemetry pair; included as a terminal feeder with lower confidence.\n6) The 35kV section: assumed stacked Bus II (top)/Bus I (bottom) mirroring the other levels, with transformer 2# landing on Bus II (via 302) and transformer 1# on Bus I (via 301); the five downstream feeders (325,321,326,310,311) were assigned to the nearer bus by x-position only - this split is uncertain.\n7) Small ground-fork symbols seen near the 500kV bays (x≈178, x≈393) are treated as earthing switches outside the connectivity scope and omitted entirely; by contrast the similar ground-fork symbols under the 35kV feeders were kept and terminated as external terminals because their stubs reach the sheet's bottom edge - this inconsistency reflects genuine ambiguity about whether those stubs are spare/grounded bays or real feeders leaving the sheet.\n8) Each 3-winding transformer is modelled as one 'transformer' node with three edges (HV junction, LV bus, tertiary bus) rather than a strict 2-terminal device, a deliberate simplification to avoid inventing extra winding nodes not visibly distinguished in the drawing.\n\nNo bus segment was merged with another in spite of these uncertainties; every doubtful case above is preserved as its own node."
+}
+```

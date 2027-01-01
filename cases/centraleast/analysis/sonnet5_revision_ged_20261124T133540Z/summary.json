@@ -1,0 +1,188 @@
+{
+ "scope": "CURRENT post-revision Sonnet5 Case II candidate vs CURRENT reference; fixed drawing-object mapping; not minimum GED",
+ "cost_model": "Undirected simple graphs, every declared node and edge, unit cost, edit path candidate -> reference:\n  V+  reference node with no candidate node (inserted)    V-  candidate node with no reference node (deleted)\n  E+  reference edge absent between the mapped endpoints  E-  candidate edge with no reference edge (deleted)\nEdges at an inserted or deleted node are counted separately. No label, kind, voltage or coordinate cost; no contraction.\nThe mapping is read, never searched. After counting, the edits are applied to the candidate and the result must equal\nthe reference exactly.",
+ "counter": "cases/benchmark1/analysis/case1_table_ged_20261107/count_ged.py score() (check_count.py checks passed)",
+ "candidate": {
+  "path": "runs/factorial_case2_sonnet5_tools_grid_20261107/network.json",
+  "sha256": "b8344c9978ed9071928f1066ceafbda27374773c9618012b0ca5a03136688a0f",
+  "nodes": 60,
+  "edges": 64,
+  "equals_revision_output": true,
+  "revision": "r001-20261124T124334-bd202c"
+ },
+ "reference": {
+  "path": "runs/cpuc_sunrise_centraleast_500-230kV_figB-31/network.json",
+  "sha256": "f606c548218cc922e398a91e5d706efb3b73fe1672f35d3d0a33174188c456ac",
+  "nodes": 55,
+  "edges": 59
+ },
+ "pre_revision_hash_only": {
+  "path": "runs/factorial_case2_sonnet5_tools_grid_20261107/revisions/r001-20261124T124334-bd202c/pre/network.json",
+  "sha256": "690bffcd6d6b3ffd31258972df4aa37871ce91d8c9b189b225d597d0eb0e663c",
+  "scored": false
+ },
+ "result": {
+  "V+": 0,
+  "V-": 5,
+  "E+": 5,
+  "E-": 10,
+  "GED": 20,
+  "nodes_matched": 55,
+  "edges_matched": 54,
+  "E+_at_inserted_node": 0,
+  "E+_between_matched": 5,
+  "E-_at_deleted_node": 10,
+  "E-_between_matched": 0
+ },
+ "independent_recount": {
+  "V+": 0,
+  "V-": 5,
+  "E+": 5,
+  "E-": 10,
+  "GED": 20
+ },
+ "edits": {
+  "V+": [],
+  "V-": [
+   "n15",
+   "n17",
+   "n24",
+   "n26",
+   "n55"
+  ],
+  "E+": [
+   [
+    "j_t1h",
+    "tr1"
+   ],
+   [
+    "j_t1x",
+    "tr1"
+   ],
+   [
+    "j_t2h",
+    "tr2"
+   ],
+   [
+    "j_t2x",
+    "tr2"
+   ],
+   [
+    "n3",
+    "n4"
+   ]
+  ],
+  "E-": [
+   [
+    "n13",
+    "n15"
+   ],
+   [
+    "n15",
+    "n16"
+   ],
+   [
+    "n16",
+    "n17"
+   ],
+   [
+    "n17",
+    "n32"
+   ],
+   [
+    "n24",
+    "n25"
+   ],
+   [
+    "n24",
+    "n57"
+   ],
+   [
+    "n25",
+    "n26"
+   ],
+   [
+    "n26",
+    "n44"
+   ],
+   [
+    "n53",
+    "n55"
+   ],
+   [
+    "n54",
+    "n55"
+   ]
+  ]
+ },
+ "candidate_only_nodes": {
+  "n15": {
+   "kind": "disconnect",
+   "label": "H1",
+   "xy": [
+    1385,
+    625
+   ],
+   "region": "AT1 HV lead",
+   "note": "disconnect labelled H1 between Bay 2 tap and AT1; reference connects j_t1h-tr1 directly (H1 bushing marker, no device node)"
+  },
+  "n17": {
+   "kind": "disconnect",
+   "label": "X1",
+   "xy": [
+    2080,
+    645
+   ],
+   "region": "AT1 LV lead",
+   "note": "disconnect labelled X1 between AT1 and 230kV tap; reference connects tr1-j_t1x directly"
+  },
+  "n24": {
+   "kind": "disconnect",
+   "label": "H1",
+   "xy": [
+    1386,
+    1310
+   ],
+   "region": "AT2 HV lead",
+   "note": "disconnect labelled H1 between Bay 1 tap and AT2; reference connects j_t2h-tr2 directly"
+  },
+  "n26": {
+   "kind": "disconnect",
+   "label": "X1",
+   "xy": [
+    2060,
+    1328
+   ],
+   "region": "AT2 LV lead",
+   "note": "disconnect labelled X1 between AT2 and 230kV tap; reference connects tr2-j_t2x directly"
+  },
+  "n55": {
+   "kind": "disconnect",
+   "label": "",
+   "xy": [
+    384,
+    1394
+   ],
+   "region": "500kV IV line entrance",
+   "note": "element on lower-ring bypass between n53/n54; reference models this bypass as a plain edge n3-n4 (PROVISIONAL: candidate itself flags one-vs-two devices; reference convention = no device node)"
+  }
+ },
+ "provisional": "n55 bypass element (one vs two devices / reference plain-edge convention) and the four H1/X1 nodes (reference has no device between transformer and its bay tap) were not physically re-audited; GED is exact for this mapping and reference, the physical-error reading is provisional.",
+ "source_hashes_before": {
+  "runs/factorial_case2_sonnet5_tools_grid_20261107/network.json": "b8344c9978ed9071928f1066ceafbda27374773c9618012b0ca5a03136688a0f",
+  "runs/factorial_case2_sonnet5_tools_grid_20261107/revisions/r001-20261124T124334-bd202c/network.json": "b8344c9978ed9071928f1066ceafbda27374773c9618012b0ca5a03136688a0f",
+  "runs/factorial_case2_sonnet5_tools_grid_20261107/revisions/r001-20261124T124334-bd202c/pre/network.json": "690bffcd6d6b3ffd31258972df4aa37871ce91d8c9b189b225d597d0eb0e663c",
+  "runs/cpuc_sunrise_centraleast_500-230kV_figB-31/network.json": "f606c548218cc922e398a91e5d706efb3b73fe1672f35d3d0a33174188c456ac",
+  "cases/benchmark1/analysis/case1_table_ged_20261107/count_ged.py": "5443d0cfa1e8359a640d06e2afbfcd445eb7116cabd026e2794d9cda78efb1e3",
+  "cases/benchmark1/analysis/case1_table_ged_20261107/check_count.py": "1c6fd5299d5bef3f26ce82612b3647fa25c5c0c78a682c1daf4c955f908009a5"
+ },
+ "source_hashes_after": {
+  "runs/factorial_case2_sonnet5_tools_grid_20261107/network.json": "b8344c9978ed9071928f1066ceafbda27374773c9618012b0ca5a03136688a0f",
+  "runs/factorial_case2_sonnet5_tools_grid_20261107/revisions/r001-20261124T124334-bd202c/network.json": "b8344c9978ed9071928f1066ceafbda27374773c9618012b0ca5a03136688a0f",
+  "runs/factorial_case2_sonnet5_tools_grid_20261107/revisions/r001-20261124T124334-bd202c/pre/network.json": "690bffcd6d6b3ffd31258972df4aa37871ce91d8c9b189b225d597d0eb0e663c",
+  "runs/cpuc_sunrise_centraleast_500-230kV_figB-31/network.json": "f606c548218cc922e398a91e5d706efb3b73fe1672f35d3d0a33174188c456ac",
+  "cases/benchmark1/analysis/case1_table_ged_20261107/count_ged.py": "5443d0cfa1e8359a640d06e2afbfcd445eb7116cabd026e2794d9cda78efb1e3",
+  "cases/benchmark1/analysis/case1_table_ged_20261107/check_count.py": "1c6fd5299d5bef3f26ce82612b3647fa25c5c0c78a682c1daf4c955f908009a5"
+ },
+ "unchanged": true
+}

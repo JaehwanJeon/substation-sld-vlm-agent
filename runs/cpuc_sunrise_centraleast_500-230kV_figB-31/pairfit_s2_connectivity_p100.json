@@ -1,0 +1,280 @@
+{
+  "schema": "nf.pairwise_fit/1",
+  "method": {
+    "model": "P_loss(IM) = Phi(ln(IM / lambda) / beta) (nf.scenarios.fragility_model)",
+    "solver": "scipy.optimize.curve_fit, least squares, bounds lambda > 0, beta > 0",
+    "thresholds": {
+      "flat_range": 0.05,
+      "rmse_max": 0.03,
+      "maxerr_max": 0.1,
+      "beta_min": 0.005,
+      "cover": [
+        0.1,
+        0.9
+      ]
+    },
+    "note": "display rules, not statistical confidence"
+  },
+  "scenario": "s2",
+  "deadends": true,
+  "im": "ice_in",
+  "unit": "in",
+  "label": "Ice thickness (in)",
+  "grid": [
+    1.0,
+    1.030303,
+    1.060606,
+    1.090909,
+    1.121212,
+    1.151515,
+    1.181818,
+    1.212121,
+    1.242424,
+    1.272727,
+    1.30303,
+    1.333333,
+    1.363636,
+    1.393939,
+    1.424242,
+    1.454545,
+    1.484848,
+    1.515152,
+    1.545455,
+    1.575758,
+    1.606061,
+    1.636364,
+    1.666667,
+    1.69697,
+    1.727273,
+    1.757576,
+    1.787879,
+    1.818182,
+    1.848485,
+    1.878788,
+    1.909091,
+    1.939394,
+    1.969697,
+    2.0,
+    2.030303,
+    2.060606,
+    2.090909,
+    2.121212,
+    2.151515,
+    2.181818,
+    2.212121,
+    2.242424,
+    2.272727,
+    2.30303,
+    2.333333,
+    2.363636,
+    2.393939,
+    2.424242,
+    2.454545,
+    2.484848,
+    2.515152,
+    2.545455,
+    2.575758,
+    2.606061,
+    2.636364,
+    2.666667,
+    2.69697,
+    2.727273,
+    2.757576,
+    2.787879,
+    2.818182,
+    2.848485,
+    2.878788,
+    2.909091,
+    2.939394,
+    2.969697,
+    3.0,
+    3.030303,
+    3.060606,
+    3.090909,
+    3.121212,
+    3.151515,
+    3.181818,
+    3.212121,
+    3.242424,
+    3.272727,
+    3.30303,
+    3.333333,
+    3.363636,
+    3.393939,
+    3.424242,
+    3.454545,
+    3.484848,
+    3.515152,
+    3.545455,
+    3.575758,
+    3.606061,
+    3.636364,
+    3.666667,
+    3.69697,
+    3.727273,
+    3.757576,
+    3.787879,
+    3.818182,
+    3.848485,
+    3.878788,
+    3.909091,
+    3.939394,
+    3.969697,
+    4.0
+  ],
+  "grid_rule": {
+    "kind": "fixed_points",
+    "points": 100,
+    "from": 1.0,
+    "to": 4.0,
+    "spacing": "linear, both ends included"
+  },
+  "im_range": [
+    1.0,
+    4.0
+  ],
+  "n_mc": 1000000,
+  "seed": 0,
+  "terminals": [
+    {
+      "id": "t_iv",
+      "label": "500KV T/L TO IMPERIAL VALLEY",
+      "voltage_kv": 500,
+      "intact_group": 0
+    },
+    {
+      "id": "t_sc1",
+      "label": "230KV T/L TO SYCAMORE CANYON #1",
+      "voltage_kv": 230,
+      "intact_group": 0
+    },
+    {
+      "id": "t_sc2",
+      "label": "230KV T/L TO SYCAMORE CANYON #2",
+      "voltage_kv": 230,
+      "intact_group": 0
+    }
+  ],
+  "baseline_pair_mask": [
+    [
+      false,
+      true,
+      true
+    ],
+    [
+      true,
+      false,
+      true
+    ],
+    [
+      true,
+      true,
+      false
+    ]
+  ],
+  "fits": [
+    [
+      null,
+      {
+        "lambda": 2.6212298074148883,
+        "beta": 0.03878047518351694,
+        "rmse": 0.000667504942450673,
+        "max_abs_err": 0.002884539828862609,
+        "y_min": 0.00019,
+        "y_max": 1.0,
+        "dynamic_range": 0.99981,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [],
+        "solver": "converged"
+      },
+      {
+        "lambda": 2.621223692764022,
+        "beta": 0.038801905095077645,
+        "rmse": 0.0006460723411316412,
+        "max_abs_err": 0.0024619311546693057,
+        "y_min": 0.00019,
+        "y_max": 1.0,
+        "dynamic_range": 0.99981,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [],
+        "solver": "converged"
+      }
+    ],
+    [
+      {
+        "lambda": 2.6212298074148883,
+        "beta": 0.03878047518351694,
+        "rmse": 0.000667504942450673,
+        "max_abs_err": 0.002884539828862609,
+        "y_min": 0.00019,
+        "y_max": 1.0,
+        "dynamic_range": 0.99981,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [],
+        "solver": "converged"
+      },
+      null,
+      {
+        "lambda": 2.5667665239379915,
+        "beta": 0.03257158030491028,
+        "rmse": 0.0014661333574871192,
+        "max_abs_err": 0.005863156426242466,
+        "y_min": 0.0,
+        "y_max": 1.0,
+        "dynamic_range": 1.0,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [],
+        "solver": "converged"
+      }
+    ],
+    [
+      {
+        "lambda": 2.621223692764022,
+        "beta": 0.038801905095077645,
+        "rmse": 0.0006460723411316412,
+        "max_abs_err": 0.0024619311546693057,
+        "y_min": 0.00019,
+        "y_max": 1.0,
+        "dynamic_range": 0.99981,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [],
+        "solver": "converged"
+      },
+      {
+        "lambda": 2.5667665239379915,
+        "beta": 0.03257158030491028,
+        "rmse": 0.0014661333574871192,
+        "max_abs_err": 0.005863156426242466,
+        "y_min": 0.0,
+        "y_max": 1.0,
+        "dynamic_range": 1.0,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [],
+        "solver": "converged"
+      },
+      null
+    ]
+  ],
+  "counts": {
+    "pairs": 3,
+    "accepted": 3,
+    "by_status": {
+      "accepted": 3
+    }
+  },
+  "run": "cpuc_sunrise_centraleast_500-230kV_figB-31",
+  "source": {
+    "pairwise_file": "pairwise_s2_connectivity_p100.json",
+    "pairwise_sha256": "70cbb03f0768516f0ad4af0d811106a1f416a059eba5df3561080d8070fee632",
+    "curve_file": "curve_s2_connectivity_p100.json",
+    "curve_sha256": "208a6522f7c14f2f19c72b85c452e5bdb0d827f162ad4bf4730c474886cad51d"
+  },
+  "review_stamp": "f03e633a90733bbb",
+  "fitted_at": "2026-10-29T20:36:30+00:00"
+}

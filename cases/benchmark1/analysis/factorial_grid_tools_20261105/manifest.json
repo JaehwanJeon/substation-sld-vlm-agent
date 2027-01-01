@@ -1,0 +1,283 @@
+{
+  "status": "prepared_offline",
+  "prepared_at": 1793909467.9302146,
+  "design": "Case 1, claude-opus-5, tools yes/no x grid yes/no, one run each; all four give x/y per node",
+  "order": [
+    "notools_grid",
+    "notools_nogrid",
+    "tools_grid",
+    "tools_nogrid"
+  ],
+  "model": "claude-opus-5",
+  "scope": "Extract the substation model for assessing electrical connectivity\nbetween the external line terminals shown in the drawing.",
+  "max_calls_each": 80,
+  "max_output_tokens_each": 64000,
+  "thinking": {
+    "type": "adaptive",
+    "display": "summarized"
+  },
+  "request_timeout_seconds": 3600,
+  "sdk_max_retries": 0,
+  "sdk_retry_policy": "arms.make_client() builds anthropic.Anthropic(max_retries=0) for all four arms; a timeout or 5xx is one HTTP attempt and ends the run (exit 2, series stops). Production default is 2; run_arm refuses a client with retries.",
+  "dollar_cap": "none specified",
+  "coordinate_frame": "drawing pixels of the 1280x506 base render, origin top-left; overview sent at one image pixel per drawing pixel in all four arms",
+  "drawing": "uploads/SLD_benchmark1.png",
+  "drawing_sha256": "3910b8bb1835a3f3e228b737a6b77653f539598fca2e41e3ca83c2a2e33cd5ae",
+  "drawing_px": [
+    1280,
+    506
+  ],
+  "source_hashes": {
+    "nf/__init__.py": "23578d33413920060d011bdbdb98249d084559ea17d7450fc8be95ecd5765d21",
+    "nf/components/__init__.py": "7fe2f9a38bcfc96643b6fb03cf371228800bfd0e17fef1cd31d86d73a947ccc9",
+    "nf/components/digitizer/digitize_plot.py": "95852c115511a78b571ba503e9d8e3be50de097924ef9cdb8446bb244df7d8b8",
+    "nf/components/longwood_fragility.py": "1731a4d81106bbd160f23a03f86524ff6ce2e1cc0e77bbd7a04df0ffb6fefefe",
+    "nf/compute/__init__.py": "ea128a76a3ddca736738094f016fdde9fe025e77ae732d0484421387ca08ee0d",
+    "nf/compute/__main__.py": "4917663b960c0be1d4c010d9ba5a106661c57672ff23ad1597fceed7e56eed41",
+    "nf/compute/pairfit.py": "3c84ff34c73a8daf60cb2342ee912b3396364457e83fec0c55e9865a074bdcea",
+    "nf/compute/pairwise.py": "be0d8dd98929997ab5ff549e6e84d3cc49e96ef8e940111a3c045fbd61228333",
+    "nf/compute/substation.py": "d64e980ffbba075e2721607e3a3d6ef5c613e98c0416dd7be2d06086cdbec973",
+    "nf/compute/sweep.py": "6d02e8806d912741408465d03c413f0915d71442c49c7194a489b399fe85c16f",
+    "nf/extract/__init__.py": "fe87299d41ff5695455597eaf5c845912555268bbae8180692d9daa592fef561",
+    "nf/extract/__main__.py": "9cf46ec0bedb4b05d34921bf8593b9f6adc18635434bd169f69d9eea00ba5fd6",
+    "nf/extract/baseline.py": "19e951cc415264babb8b05a44a103cc5824f1742e39fc96e0aefaf3a73cc6ba1",
+    "nf/extract/config.py": "eadda85a246259def54b953cbc9d0be16970d9520505aefca1af82336b1222a6",
+    "nf/extract/drivers.py": "2f4cb976b9a54c1364e9eacb940730722e7a8583033b11f8918b440b600b3299",
+    "nf/extract/feedback.py": "349803b20db3c8a86251fba35338239ee88232ab39da4e733a755ad1e92b828d",
+    "nf/extract/graph.py": "7d200d2ee6d4d87fdd76e8be55132450a9dc4f9a77452873d01be907b3bbcbe5",
+    "nf/extract/imaging.py": "ee5e6f4c4ccfd05bab6a86ad4f41d340006b7f1d9aa6e26d1d6e68fb058ebd02",
+    "nf/extract/launch.py": "d0af655f85051c1af62da34db0e615420be924327588de80e16219d37963b90c",
+    "nf/extract/models.py": "c539c59030dafcb67640cd8d4271eb305e4bca3c7420fb9dd5dd2f365b077450",
+    "nf/extract/overlay.py": "f17c62a9a9fdc57d445eaca25726d2ad6530ad2465ab88b0e4ce4e2a8807423a",
+    "nf/extract/promptfile.py": "8e555429457f48339a4ddf1d1d5ba96ff19d6785359cd25c499386324e61012a",
+    "nf/extract/replay.py": "c737755fca2c13ac084595fd07991dd08e9314cc05189c2e8e2141b582552fa6",
+    "nf/extract/revise.py": "303b183d7df144ca495503f13c12ab5601a51103bb956c884ed0e49e0fccb96f",
+    "nf/extract/tools.py": "d2ab757252cf737b992cd4be650aa3d9b35408fb05e9b4f282270a92512abefe",
+    "nf/figures/__init__.py": "1f9ff5524708e0e445f90bef4918a679ddf2f6e18df4169f6f5806f7e9787390",
+    "nf/figures/plotconfig.py": "ea3f6fb21d8b88b7d65de4ad1a2476539cde654b49b6532c36c23c339c2e8a65",
+    "nf/figures/style.py": "29c9fad8f8efd376e965fdee5788beb81f9a8436a3d32ea7060e8d5357319ccb",
+    "nf/link/__init__.py": "3754e051ff7267c7f17490e497694a39c1a573e65252c969653da5475a08da78",
+    "nf/link/link.py": "c0ddb3aa9ef2cb97a7fdb9263ccf6577efbed5a37b11770218616fd34dd289e1",
+    "nf/link/tables.py": "b242229a98c1c0f91d2ab24f862e87232e552d24f858cc3e4a178ea69c35aac1",
+    "nf/review/__init__.py": "cae0728576d1cdf0178ddb87e2a6410c28f8f561728d41bb28cb96b957994668",
+    "nf/review/live.py": "dd35d7b85a53a4aefbfc39e13b10b417408eaf447e76705632ab4ac8dcd194b4",
+    "nf/review/record.py": "f993f735ec42f9d8953d1a390ca3019dd8f9cc0768db67cb45b0be913aadef92",
+    "nf/review/revision.py": "d08222aac509b331f834000e9b747802f1796cab4411297bc0752229c7205a30",
+    "nf/review/server.py": "a4fc727443214f8f00375e2ea4e5a14b5461f85178bef54c44ccc0a790d7bcbf",
+    "nf/runs.py": "7eac8316d6e189507e7cc6926528275a60b274f1eddb936feddbdc8298ecfe5f",
+    "nf/scenarios.py": "bb20feecc73d14e6907bd67e3dd3ea907fcc1a2771bbf9e4d90be4d3dd2781c8",
+    "prompts/extract_topology_v5_canvas.md": "9656d3939f70a5f8b3cce3e70aa8cc33b7f0b88b38e2478ffd041506f904f1be",
+    "prompts/extract_topology_v6_baseline.md": "08b1498797b6deafc876a1e228fb896ecdd0f64aa5dd2eb4bbba34c5f9f93482",
+    "prompts/extract_topology_v6_canvas.md": "c1c3585d50f7209a6dd02e312a713eaf03539d270244136b571d80f1faeb0bc5",
+    "pyproject.toml": "b3f75073ba456b0bc6460ad90fccc43e6396b2817f0ab9f61cb7d3207818fcae"
+  },
+  "same_source_as_scoped64k_20261104": true,
+  "tools_grid_prompt_equals_scoped64k_tools_prompt": true,
+  "experiment_code": {
+    "arms.py": "1e7a40ffdeecdad934e6c46420cfc246e032095211dbfad71ef79d3bcebb7de5",
+    "controller.py": "553e449abc5426aa6cb69a890b1b3faaa0dfc42db74f729671226a97e429f413"
+  },
+  "protected": {
+    "runs/SLD_benchmark1/network.json": "23e8b42ccad1404ef8a6ac1a1b2d14fb944494e1727230b8d1a2b956ba8c026b",
+    "runs/SLD_benchmark1/run.json": "10654de5615a357167e7f39cdaa32c97e9aff154eb8f71de562182233f862f33",
+    "runs/pilot64k_benchmark1_opus5_no_tools_20261103/network.json": "3dc68e42be16da74e3d7e1e839d662e6667f41589e18ee565ae04d68cc05fc21",
+    "runs/pilot64k_benchmark1_opus5_tools_20261103/network.json": "e680ab2015d6c985ad60991296a60e701f950d92daeb73e66dafd7638e1c6629",
+    "runs/pilot64k_benchmark1_opus5_no_tools_20261103/run.json": "7a51fcdb84e60d9a52e65b6488d9144fa494f191063ca4b6d27d94f299fd43da",
+    "runs/pilot64k_benchmark1_opus5_tools_20261103/run.json": "79fdbceed7b53b9966cd2310000d6d2ff37ec408b30b80cfef6886b856573d0d",
+    "runs/pilot80_benchmark1_opus5_no_tools_20261103/network.json": "1ddf1d31190da6e68449f240aefa5e9b87896f675196008d26c8ea7431ec8b4c",
+    "runs/pilot80_benchmark1_opus5_tools_20261103/network.json": "9b8a7d302b60594626d2b078983baeb44d2f5e8fd4768ad52c9ac1aa82afb1b2",
+    "runs/pilot80_benchmark1_opus5_no_tools_20261103/run.json": "7916b5dd27bbcb7b37e09d75eff99ec6907fc3aef1a8601a9c50805046817502",
+    "runs/pilot80_benchmark1_opus5_tools_20261103/run.json": "bddbb4099d2322381fe8955787fa7343c2833a51e94a816012626d2db601612e",
+    "runs/scoped64k_benchmark1_opus5_no_tools_20261104/network.json": "a190d966235b1ae4bbf47fe1e7b60e1b7173e7165ebba9f1366e6595143360a6",
+    "runs/scoped64k_benchmark1_opus5_tools_20261104/network.json": "ed357a2751040bdf9b347cb17e2f20ccfe40d483f8f8671c512d3496770617af",
+    "runs/scoped64k_benchmark1_opus5_no_tools_20261104/run.json": "8c5da9e810c6981dd421cd06b58590f7ce7d9960c2fbc29d027d394b3e329b8a",
+    "runs/scoped64k_benchmark1_opus5_tools_20261104/run.json": "d113e41615c83db28671ae76380cd04039b91494375aa01952c6acefb38b6b0a",
+    "cases/benchmark1/analysis/pilot64k_20261103/execution.json": "2b1bf58739816e7e4cd14c862cad0bf10ca53ee5dff5734e5041fd219409cec7",
+    "cases/benchmark1/analysis/scoped64k_20261104/execution.json": "89b220e7bca7e3867c36919e237d296b68e32f9aa89639ddc291d594df410036",
+    "cases/benchmark1/analysis/scoped64k_20261104/prepared.json": "43105d031effe7b66a76fd50876d1e3b9d6dcceffde6c80e1a4668f0e592412a"
+  },
+  "historical_runs_not_reused": [
+    "SLD_benchmark1",
+    "cpuc_sunrise_centraleast_500-230kV_figB-31",
+    "gpt-sol_cpuc_sunrise_centraleast_500-230kV_figB-31",
+    "pilot64k_benchmark1_opus5_no_tools_20261103",
+    "pilot64k_benchmark1_opus5_tools_20261103",
+    "pilot80_benchmark1_opus5_no_tools_20261103",
+    "pilot80_benchmark1_opus5_tools_20261103",
+    "scoped64k_benchmark1_opus5_no_tools_20261104",
+    "scoped64k_benchmark1_opus5_tools_20261104",
+    "wo_tools_cpuc_sunrise_centraleast_500-230kV_figB-31"
+  ],
+  "previous_revisions": {
+    "revisions/r1_prelaunch_sdk_retries_default": "2c76da094da82a30aa436c7749c13c7fad367b07e06aebd050c3db5e6ba2db53"
+  },
+  "model_evidence": {
+    "scoped64k_benchmark1_opus5_tools_20261104": {
+      "model": "claude-opus-5",
+      "model_served": [
+        "claude-opus-5"
+      ],
+      "ANTHROPIC_MAX_TOKENS": 64000,
+      "outcome": "submitted",
+      "calls": 47,
+      "output_tokens": 76223
+    },
+    "scoped64k_benchmark1_opus5_no_tools_20261104": {
+      "model": "claude-opus-5",
+      "model_served": [
+        "claude-opus-5"
+      ],
+      "ANTHROPIC_MAX_TOKENS": 64000,
+      "outcome": "network read",
+      "calls": 1,
+      "output_tokens": 29300
+    }
+  },
+  "commands": {
+    "launch": "docker exec -d -u 1004:1004 -e HOME=/tmp -w /workspaces/network-fragility reverent_cray sh -c 'set -C; python cases/benchmark1/analysis/factorial_grid_tools_20261105/controller.py launch > cases/benchmark1/analysis/factorial_grid_tools_20261105/logs/controller.log 2>&1'",
+    "status": "docker exec -u 1004:1004 -e HOME=/tmp -w /workspaces/network-fragility reverent_cray python cases/benchmark1/analysis/factorial_grid_tools_20261105/controller.py status",
+    "cancel": "docker exec -u 1004:1004 -e HOME=/tmp -w /workspaces/network-fragility reverent_cray python cases/benchmark1/analysis/factorial_grid_tools_20261105/controller.py cancel"
+  },
+  "runs": {
+    "notools_grid": {
+      "name": "factorial_benchmark1_opus5_notools_grid_20261105",
+      "run_path": "/workspaces/network-fragility/runs/factorial_benchmark1_opus5_notools_grid_20261105",
+      "tools": false,
+      "grid": true,
+      "entry": "arms.run_notools (baseline.ask)",
+      "argv": [
+        "python",
+        "/workspaces/network-fragility/cases/benchmark1/analysis/factorial_grid_tools_20261105/arms.py",
+        "run",
+        "--arm",
+        "notools_grid",
+        "--out",
+        "/workspaces/network-fragility/runs/factorial_benchmark1_opus5_notools_grid_20261105"
+      ],
+      "calls_max": 80,
+      "max_continues": 79,
+      "prompt_path": "/workspaces/network-fragility/cases/benchmark1/analysis/factorial_grid_tools_20261105/prompts/notools_grid.md",
+      "base_prompt": "prompts/extract_topology_v6_baseline.md",
+      "system_sha256": "4c1b8926ae12bcef54440ec7ecca1470448b3a462fe4c3184187680d660539c4",
+      "kickoff": "Below is the whole SLD. The drawing is 1280x506 pixels, and the blue grid on it is labelled in those pixels. Write out its network as the instructions describe.",
+      "kickoff_sha256": "1c12a6649f37ad1522e1f9776de2be383d6d79cc8eed5ed938e3a5e6629a7383",
+      "overview_sha256": "254a6bd120756570c9a71cb533ec56c2912796eaa1e3150600866d5b8be94cc2",
+      "overview_px": [
+        1280,
+        506
+      ],
+      "tools_sha256": null,
+      "tool_names": []
+    },
+    "notools_nogrid": {
+      "name": "factorial_benchmark1_opus5_notools_nogrid_20261105",
+      "run_path": "/workspaces/network-fragility/runs/factorial_benchmark1_opus5_notools_nogrid_20261105",
+      "tools": false,
+      "grid": false,
+      "entry": "arms.run_notools (baseline.ask)",
+      "argv": [
+        "python",
+        "/workspaces/network-fragility/cases/benchmark1/analysis/factorial_grid_tools_20261105/arms.py",
+        "run",
+        "--arm",
+        "notools_nogrid",
+        "--out",
+        "/workspaces/network-fragility/runs/factorial_benchmark1_opus5_notools_nogrid_20261105"
+      ],
+      "calls_max": 80,
+      "max_continues": 79,
+      "prompt_path": "/workspaces/network-fragility/cases/benchmark1/analysis/factorial_grid_tools_20261105/prompts/notools_nogrid.md",
+      "base_prompt": "prompts/extract_topology_v6_baseline.md",
+      "system_sha256": "b34881dd331827542093ef06c6b2745c1588437e9f617be26ae49eec245e5ea4",
+      "kickoff": "Below is the whole SLD. The drawing is 1280x506 pixels, origin top-left, shown here at one image pixel per drawing pixel with no grid on it. Write out its network as the instructions describe.",
+      "kickoff_sha256": "76e5e60d4d54f85314cd1e04a322f8f0f643d8a51cf8352db4801f09f61aeab2",
+      "overview_sha256": "6e4b118881c94c74e03c928119b505fa722d10e97db94df41f0294c52809c504",
+      "overview_px": [
+        1280,
+        506
+      ],
+      "tools_sha256": null,
+      "tool_names": []
+    },
+    "tools_grid": {
+      "name": "factorial_benchmark1_opus5_tools_grid_20261105",
+      "run_path": "/workspaces/network-fragility/runs/factorial_benchmark1_opus5_tools_grid_20261105",
+      "tools": true,
+      "grid": true,
+      "entry": "nf.extract.drivers.run_anthropic",
+      "argv": [
+        "python",
+        "/workspaces/network-fragility/cases/benchmark1/analysis/factorial_grid_tools_20261105/arms.py",
+        "run",
+        "--arm",
+        "tools_grid",
+        "--out",
+        "/workspaces/network-fragility/runs/factorial_benchmark1_opus5_tools_grid_20261105"
+      ],
+      "calls_max": 80,
+      "max_steps": 80,
+      "max_nudges": 3,
+      "prompt_path": "/workspaces/network-fragility/cases/benchmark1/analysis/factorial_grid_tools_20261105/prompts/tools_grid.md",
+      "base_prompt": "prompts/extract_topology_v6_canvas.md",
+      "system_sha256": "09dde29e404102678c4d5af6407943c0da67b8b03a5abdd5508f12e6ba1f749f",
+      "kickoff": "Below is the whole SLD. The drawing is 1280x506 pixels, and the blue grid on it is labelled in those pixels.\nEvery coordinate you ever give — crop boxes, place_node, move — is in these drawing pixels, and every image you are shown carries the same grid, so a position read from a magnified crop is the same pair of numbers as on the whole sheet. Read positions off the grid; never estimate them and never convert.\nYou do not write out a topology: you DRAW the network onto the drawing. place_node each element where you see it and connect what is joined by a conductor. Call view_network to see your own work drawn over the drawing — check each glyph against the symbol under it, and fix any that missed with edit_network(op='move').\nCrop when something is too small to read; when the whole drawing is covered, hand it over with submit_network.",
+      "kickoff_sha256": "85cc4eb49ea07c2f26dfa1faa5dc68829a5b646315a136527388932dd1b4024e",
+      "overview_sha256": "254a6bd120756570c9a71cb533ec56c2912796eaa1e3150600866d5b8be94cc2",
+      "overview_px": [
+        1280,
+        506
+      ],
+      "tools_sha256": "44c4830ad1167ed033ab14dabc1044b34b7840ce7fb135c4cf953df6403c4cf3",
+      "tool_names": [
+        "crop",
+        "place_node",
+        "connect",
+        "start_wiring",
+        "edit_network",
+        "view_network",
+        "review_network",
+        "submit_network"
+      ]
+    },
+    "tools_nogrid": {
+      "name": "factorial_benchmark1_opus5_tools_nogrid_20261105",
+      "run_path": "/workspaces/network-fragility/runs/factorial_benchmark1_opus5_tools_nogrid_20261105",
+      "tools": true,
+      "grid": false,
+      "entry": "nf.extract.drivers.run_anthropic",
+      "argv": [
+        "python",
+        "/workspaces/network-fragility/cases/benchmark1/analysis/factorial_grid_tools_20261105/arms.py",
+        "run",
+        "--arm",
+        "tools_nogrid",
+        "--out",
+        "/workspaces/network-fragility/runs/factorial_benchmark1_opus5_tools_nogrid_20261105"
+      ],
+      "calls_max": 80,
+      "max_steps": 80,
+      "max_nudges": 3,
+      "prompt_path": "/workspaces/network-fragility/cases/benchmark1/analysis/factorial_grid_tools_20261105/prompts/tools_nogrid.md",
+      "base_prompt": "prompts/extract_topology_v6_canvas.md",
+      "system_sha256": "efff4f26eed7eaa6e55aa77fbda1d7e4bf123c9a58d4cda227a0e93c82d8df50",
+      "kickoff": "Below is the whole SLD. The drawing is 1280x506 pixels, origin top-left, shown here at one image pixel per drawing pixel with no grid on it.\nEvery coordinate you ever give — crop boxes, place_node, move — is in these drawing pixels. The images you are shown carry no grid: each crop and each picture of your own work is reported with the box it covers in drawing pixels and its scale, so a position seen in a magnified image is located in the same drawing pixels as on the whole sheet.\nYou do not write out a topology: you DRAW the network onto the drawing. place_node each element where you see it and connect what is joined by a conductor. Call view_network to see your own work drawn over the drawing — check each glyph against the symbol under it, and fix any that missed with edit_network(op='move').\nCrop when something is too small to read; when the whole drawing is covered, hand it over with submit_network.",
+      "kickoff_sha256": "2f0ab4b87b001cc2b45c0d2f4a21cba3b982af3dabffbc1dcea040661c274135",
+      "overview_sha256": "6e4b118881c94c74e03c928119b505fa722d10e97db94df41f0294c52809c504",
+      "overview_px": [
+        1280,
+        506
+      ],
+      "tools_sha256": "68fc61381b6dc488c2ce807dd7111282440740ba5a4bfb6ae4ac9d290d784285",
+      "tool_names": [
+        "crop",
+        "place_node",
+        "connect",
+        "start_wiring",
+        "edit_network",
+        "view_network",
+        "review_network",
+        "submit_network"
+      ]
+    }
+  }
+}

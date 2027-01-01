@@ -1,0 +1,996 @@
+{
+  "nodes": [
+    {
+      "id": "busII500",
+      "kind": "bus",
+      "label": "",
+      "x": 20,
+      "y": 80,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "busI500",
+      "kind": "bus",
+      "label": "",
+      "x": 20,
+      "y": 231,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "d5061",
+      "kind": "disconnect",
+      "label": "5061",
+      "x": 43,
+      "y": 204,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "b5062",
+      "kind": "breaker",
+      "label": "5062",
+      "x": 43,
+      "y": 129,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "term_r1",
+      "kind": "terminal",
+      "label": "",
+      "x": 43,
+      "y": 0,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "d5043",
+      "kind": "disconnect",
+      "label": "5043",
+      "x": 118,
+      "y": 102,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "b5042",
+      "kind": "breaker",
+      "label": "5042",
+      "x": 118,
+      "y": 129,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "j504",
+      "kind": "junction",
+      "label": "",
+      "x": 118,
+      "y": 165,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "d5041",
+      "kind": "disconnect",
+      "label": "5041",
+      "x": 118,
+      "y": 204,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "d5032",
+      "kind": "disconnect",
+      "label": "5032",
+      "x": 213,
+      "y": 204,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "b5033",
+      "kind": "breaker",
+      "label": "5033",
+      "x": 213,
+      "y": 129,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "term_r2",
+      "kind": "terminal",
+      "label": "",
+      "x": 213,
+      "y": 0,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "d5053",
+      "kind": "disconnect",
+      "label": "5053",
+      "x": 285,
+      "y": 102,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "b5052",
+      "kind": "breaker",
+      "label": "5052",
+      "x": 285,
+      "y": 129,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "j505",
+      "kind": "junction",
+      "label": "",
+      "x": 285,
+      "y": 165,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "d5051",
+      "kind": "disconnect",
+      "label": "5051",
+      "x": 285,
+      "y": 204,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "d5023",
+      "kind": "disconnect",
+      "label": "5023",
+      "x": 355,
+      "y": 102,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "b5022",
+      "kind": "breaker",
+      "label": "5022",
+      "x": 355,
+      "y": 129,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "j502",
+      "kind": "junction",
+      "label": "",
+      "x": 355,
+      "y": 165,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "d5021",
+      "kind": "disconnect",
+      "label": "5021",
+      "x": 355,
+      "y": 204,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "term_r3",
+      "kind": "terminal",
+      "label": "",
+      "x": 355,
+      "y": 0,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "xfmr2",
+      "kind": "transformer",
+      "label": "2#",
+      "x": 148,
+      "y": 300,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "xfmr1",
+      "kind": "transformer",
+      "label": "1#",
+      "x": 330,
+      "y": 328,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "d302",
+      "kind": "disconnect",
+      "label": "302",
+      "x": 148,
+      "y": 427,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "d301",
+      "kind": "disconnect",
+      "label": "301",
+      "x": 330,
+      "y": 427,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "d202",
+      "kind": "disconnect",
+      "label": "202",
+      "x": 678,
+      "y": 213,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "d201",
+      "kind": "disconnect",
+      "label": "201",
+      "x": 1083,
+      "y": 213,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "busIV220",
+      "kind": "bus",
+      "label": "",
+      "x": 495,
+      "y": 157,
+      "voltage_kv": 220,
+      "by": "model"
+    },
+    {
+      "id": "busIII220",
+      "kind": "bus",
+      "label": "",
+      "x": 495,
+      "y": 171,
+      "voltage_kv": 220,
+      "by": "model"
+    },
+    {
+      "id": "d224",
+      "kind": "disconnect",
+      "label": "224",
+      "x": 885,
+      "y": 140,
+      "voltage_kv": 220,
+      "by": "model"
+    },
+    {
+      "id": "b213",
+      "kind": "breaker",
+      "label": "213",
+      "x": 880,
+      "y": 189,
+      "voltage_kv": 220,
+      "by": "model"
+    },
+    {
+      "id": "d212",
+      "kind": "disconnect",
+      "label": "212",
+      "x": 930,
+      "y": 140,
+      "voltage_kv": 220,
+      "by": "model"
+    },
+    {
+      "id": "b234",
+      "kind": "breaker",
+      "label": "234",
+      "x": 524,
+      "y": 140,
+      "voltage_kv": 220,
+      "by": "model"
+    },
+    {
+      "id": "term_m234",
+      "kind": "terminal",
+      "label": "",
+      "x": 524,
+      "y": 0,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "b269",
+      "kind": "breaker",
+      "label": "269",
+      "x": 569,
+      "y": 140,
+      "voltage_kv": 220,
+      "by": "model"
+    },
+    {
+      "id": "term_m269",
+      "kind": "terminal",
+      "label": "",
+      "x": 569,
+      "y": 0,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "b270",
+      "kind": "breaker",
+      "label": "270",
+      "x": 614,
+      "y": 140,
+      "voltage_kv": 220,
+      "by": "model"
+    },
+    {
+      "id": "term_m270",
+      "kind": "terminal",
+      "label": "",
+      "x": 614,
+      "y": 0,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "b273",
+      "kind": "breaker",
+      "label": "273",
+      "x": 659,
+      "y": 140,
+      "voltage_kv": 220,
+      "by": "model"
+    },
+    {
+      "id": "term_m273",
+      "kind": "terminal",
+      "label": "",
+      "x": 659,
+      "y": 0,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "b268",
+      "kind": "breaker",
+      "label": "268",
+      "x": 704,
+      "y": 140,
+      "voltage_kv": 220,
+      "by": "model"
+    },
+    {
+      "id": "term_m268",
+      "kind": "terminal",
+      "label": "",
+      "x": 704,
+      "y": 0,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "b271",
+      "kind": "breaker",
+      "label": "271",
+      "x": 749,
+      "y": 140,
+      "voltage_kv": 220,
+      "by": "model"
+    },
+    {
+      "id": "term_m271",
+      "kind": "terminal",
+      "label": "",
+      "x": 749,
+      "y": 0,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "b272",
+      "kind": "breaker",
+      "label": "272",
+      "x": 794,
+      "y": 140,
+      "voltage_kv": 220,
+      "by": "model"
+    },
+    {
+      "id": "term_m272",
+      "kind": "terminal",
+      "label": "",
+      "x": 794,
+      "y": 0,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "b262",
+      "kind": "breaker",
+      "label": "262",
+      "x": 975,
+      "y": 140,
+      "voltage_kv": 220,
+      "by": "model"
+    },
+    {
+      "id": "term_m262",
+      "kind": "terminal",
+      "label": "",
+      "x": 975,
+      "y": 0,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "b265",
+      "kind": "breaker",
+      "label": "265",
+      "x": 1020,
+      "y": 140,
+      "voltage_kv": 220,
+      "by": "model"
+    },
+    {
+      "id": "term_m265",
+      "kind": "terminal",
+      "label": "",
+      "x": 1020,
+      "y": 0,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "b261",
+      "kind": "breaker",
+      "label": "261",
+      "x": 1065,
+      "y": 140,
+      "voltage_kv": 220,
+      "by": "model"
+    },
+    {
+      "id": "term_m261",
+      "kind": "terminal",
+      "label": "",
+      "x": 1065,
+      "y": 0,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "b266",
+      "kind": "breaker",
+      "label": "266",
+      "x": 1110,
+      "y": 140,
+      "voltage_kv": 220,
+      "by": "model"
+    },
+    {
+      "id": "term_m266",
+      "kind": "terminal",
+      "label": "",
+      "x": 1110,
+      "y": 0,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "b263",
+      "kind": "breaker",
+      "label": "263",
+      "x": 1155,
+      "y": 140,
+      "voltage_kv": 220,
+      "by": "model"
+    },
+    {
+      "id": "term_m263",
+      "kind": "terminal",
+      "label": "",
+      "x": 1155,
+      "y": 0,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "b264",
+      "kind": "breaker",
+      "label": "264",
+      "x": 1200,
+      "y": 140,
+      "voltage_kv": 220,
+      "by": "model"
+    },
+    {
+      "id": "term_m264",
+      "kind": "terminal",
+      "label": "",
+      "x": 1200,
+      "y": 0,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "bus35II",
+      "kind": "bus",
+      "label": "",
+      "x": 65,
+      "y": 427,
+      "voltage_kv": 35,
+      "by": "model"
+    },
+    {
+      "id": "bus35I",
+      "kind": "bus",
+      "label": "",
+      "x": 65,
+      "y": 441,
+      "voltage_kv": 35,
+      "by": "model"
+    },
+    {
+      "id": "d325",
+      "kind": "disconnect",
+      "label": "325",
+      "x": 63,
+      "y": 479,
+      "voltage_kv": 35,
+      "by": "model"
+    },
+    {
+      "id": "term_325",
+      "kind": "terminal",
+      "label": "",
+      "x": 63,
+      "y": 500,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "d321",
+      "kind": "disconnect",
+      "label": "321",
+      "x": 133,
+      "y": 479,
+      "voltage_kv": 35,
+      "by": "model"
+    },
+    {
+      "id": "term_321",
+      "kind": "terminal",
+      "label": "",
+      "x": 133,
+      "y": 500,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "d326",
+      "kind": "disconnect",
+      "label": "326",
+      "x": 188,
+      "y": 479,
+      "voltage_kv": 35,
+      "by": "model"
+    },
+    {
+      "id": "term_326",
+      "kind": "terminal",
+      "label": "",
+      "x": 188,
+      "y": 500,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "d310",
+      "kind": "disconnect",
+      "label": "310",
+      "x": 310,
+      "y": 479,
+      "voltage_kv": 35,
+      "by": "model"
+    },
+    {
+      "id": "term_310",
+      "kind": "terminal",
+      "label": "",
+      "x": 310,
+      "y": 500,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "d311",
+      "kind": "disconnect",
+      "label": "311",
+      "x": 385,
+      "y": 479,
+      "voltage_kv": 35,
+      "by": "model"
+    },
+    {
+      "id": "term_311",
+      "kind": "terminal",
+      "label": "",
+      "x": 385,
+      "y": 500,
+      "voltage_kv": null,
+      "by": "model"
+    }
+  ],
+  "edges": [
+    {
+      "a": "busI500",
+      "b": "d5061",
+      "by": "model"
+    },
+    {
+      "a": "d5061",
+      "b": "b5062",
+      "by": "model"
+    },
+    {
+      "a": "b5062",
+      "b": "term_r1",
+      "by": "model"
+    },
+    {
+      "a": "busII500",
+      "b": "d5043",
+      "by": "model"
+    },
+    {
+      "a": "d5043",
+      "b": "b5042",
+      "by": "model"
+    },
+    {
+      "a": "b5042",
+      "b": "j504",
+      "by": "model"
+    },
+    {
+      "a": "j504",
+      "b": "d5041",
+      "by": "model"
+    },
+    {
+      "a": "d5041",
+      "b": "busI500",
+      "by": "model"
+    },
+    {
+      "a": "j504",
+      "b": "xfmr2",
+      "by": "model"
+    },
+    {
+      "a": "busI500",
+      "b": "d5032",
+      "by": "model"
+    },
+    {
+      "a": "d5032",
+      "b": "b5033",
+      "by": "model"
+    },
+    {
+      "a": "b5033",
+      "b": "term_r2",
+      "by": "model"
+    },
+    {
+      "a": "busII500",
+      "b": "d5053",
+      "by": "model"
+    },
+    {
+      "a": "d5053",
+      "b": "b5052",
+      "by": "model"
+    },
+    {
+      "a": "b5052",
+      "b": "j505",
+      "by": "model"
+    },
+    {
+      "a": "j505",
+      "b": "d5051",
+      "by": "model"
+    },
+    {
+      "a": "d5051",
+      "b": "busI500",
+      "by": "model"
+    },
+    {
+      "a": "j505",
+      "b": "xfmr1",
+      "by": "model"
+    },
+    {
+      "a": "busII500",
+      "b": "d5023",
+      "by": "model"
+    },
+    {
+      "a": "d5023",
+      "b": "b5022",
+      "by": "model"
+    },
+    {
+      "a": "b5022",
+      "b": "j502",
+      "by": "model"
+    },
+    {
+      "a": "j502",
+      "b": "d5021",
+      "by": "model"
+    },
+    {
+      "a": "d5021",
+      "b": "busI500",
+      "by": "model"
+    },
+    {
+      "a": "j502",
+      "b": "term_r3",
+      "by": "model"
+    },
+    {
+      "a": "xfmr2",
+      "b": "d302",
+      "by": "model"
+    },
+    {
+      "a": "d302",
+      "b": "bus35II",
+      "by": "model"
+    },
+    {
+      "a": "xfmr2",
+      "b": "d202",
+      "by": "model"
+    },
+    {
+      "a": "d202",
+      "b": "busIII220",
+      "by": "model"
+    },
+    {
+      "a": "xfmr1",
+      "b": "d301",
+      "by": "model"
+    },
+    {
+      "a": "d301",
+      "b": "bus35I",
+      "by": "model"
+    },
+    {
+      "a": "xfmr1",
+      "b": "d201",
+      "by": "model"
+    },
+    {
+      "a": "d201",
+      "b": "busIII220",
+      "by": "model"
+    },
+    {
+      "a": "busIV220",
+      "b": "d224",
+      "by": "model"
+    },
+    {
+      "a": "d224",
+      "b": "b213",
+      "by": "model"
+    },
+    {
+      "a": "b213",
+      "b": "d212",
+      "by": "model"
+    },
+    {
+      "a": "d212",
+      "b": "busIII220",
+      "by": "model"
+    },
+    {
+      "a": "busIV220",
+      "b": "b234",
+      "by": "model"
+    },
+    {
+      "a": "b234",
+      "b": "term_m234",
+      "by": "model"
+    },
+    {
+      "a": "busIV220",
+      "b": "b269",
+      "by": "model"
+    },
+    {
+      "a": "b269",
+      "b": "term_m269",
+      "by": "model"
+    },
+    {
+      "a": "busIV220",
+      "b": "b270",
+      "by": "model"
+    },
+    {
+      "a": "b270",
+      "b": "term_m270",
+      "by": "model"
+    },
+    {
+      "a": "busIV220",
+      "b": "b273",
+      "by": "model"
+    },
+    {
+      "a": "b273",
+      "b": "term_m273",
+      "by": "model"
+    },
+    {
+      "a": "busIV220",
+      "b": "b268",
+      "by": "model"
+    },
+    {
+      "a": "b268",
+      "b": "term_m268",
+      "by": "model"
+    },
+    {
+      "a": "busIV220",
+      "b": "b271",
+      "by": "model"
+    },
+    {
+      "a": "b271",
+      "b": "term_m271",
+      "by": "model"
+    },
+    {
+      "a": "busIV220",
+      "b": "b272",
+      "by": "model"
+    },
+    {
+      "a": "b272",
+      "b": "term_m272",
+      "by": "model"
+    },
+    {
+      "a": "busIV220",
+      "b": "b262",
+      "by": "model"
+    },
+    {
+      "a": "b262",
+      "b": "term_m262",
+      "by": "model"
+    },
+    {
+      "a": "busIV220",
+      "b": "b265",
+      "by": "model"
+    },
+    {
+      "a": "b265",
+      "b": "term_m265",
+      "by": "model"
+    },
+    {
+      "a": "busIV220",
+      "b": "b261",
+      "by": "model"
+    },
+    {
+      "a": "b261",
+      "b": "term_m261",
+      "by": "model"
+    },
+    {
+      "a": "busIV220",
+      "b": "b266",
+      "by": "model"
+    },
+    {
+      "a": "b266",
+      "b": "term_m266",
+      "by": "model"
+    },
+    {
+      "a": "busIV220",
+      "b": "b263",
+      "by": "model"
+    },
+    {
+      "a": "b263",
+      "b": "term_m263",
+      "by": "model"
+    },
+    {
+      "a": "busIV220",
+      "b": "b264",
+      "by": "model"
+    },
+    {
+      "a": "b264",
+      "b": "term_m264",
+      "by": "model"
+    },
+    {
+      "a": "bus35II",
+      "b": "d325",
+      "by": "model"
+    },
+    {
+      "a": "d325",
+      "b": "term_325",
+      "by": "model"
+    },
+    {
+      "a": "bus35II",
+      "b": "d321",
+      "by": "model"
+    },
+    {
+      "a": "d321",
+      "b": "term_321",
+      "by": "model"
+    },
+    {
+      "a": "bus35II",
+      "b": "d326",
+      "by": "model"
+    },
+    {
+      "a": "d326",
+      "b": "term_326",
+      "by": "model"
+    },
+    {
+      "a": "bus35I",
+      "b": "d310",
+      "by": "model"
+    },
+    {
+      "a": "d310",
+      "b": "term_310",
+      "by": "model"
+    },
+    {
+      "a": "bus35I",
+      "b": "d311",
+      "by": "model"
+    },
+    {
+      "a": "d311",
+      "b": "term_311",
+      "by": "model"
+    }
+  ]
+}

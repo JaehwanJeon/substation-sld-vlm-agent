@@ -1,0 +1,38 @@
+{
+ "opus_none": [
+  {
+   "name": "ds202_201_by_drawn_x",
+   "swap": {
+    "d202l": "d202a",
+    "d202u": "d202b",
+    "d201l": "d201a",
+    "d201u": "d201b"
+   },
+   "why": "drawn x order instead of bus served; REPORT item 3 says the selector glyphs were not legible and the legs were posited as (upper bus, lower bus), so the primary reading follows the bus each leg reaches"
+  },
+  {
+   "name": "string292_by_tap",
+   "swap": {
+    "t_L4": "L5e",
+    "t_L5": "L5d"
+   },
+   "why": "arrow read from the tap joined instead of x order and REPORT; would hide the stated tap swap"
+  }
+ ],
+ "sonnet_none": [
+  {
+   "name": "t4_is_L5d",
+   "swap": {
+    "t4": "L5d"
+   },
+   "why": "the dropped string-292 line could be L5e instead of L5d"
+  },
+  {
+   "name": "f234_is_cb2691",
+   "swap": {
+    "f234": "cb2691"
+   },
+   "why": "node labelled 234 sits in the line-bay row with a terminal; it could be the bay-269 breaker misread"
+  }
+ ]
+}

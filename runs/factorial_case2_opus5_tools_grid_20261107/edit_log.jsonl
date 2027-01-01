@@ -1,0 +1,5 @@
+{"action": "edit", "op": "place", "x": 352.13917703090067, "y": 1393.0003589374985, "kind": "junction", "ok": true, "msg": "placed n1 (junction)"}
+{"action": "undo", "ok": true, "msg": "undone (0 left)"}
+{"action": "edit", "op": "split", "a": "dl1", "b": "cbl", "x": 368.0, "y": 1387.0, "kind": "junction", "ok": true, "msg": "inserted n1 (junction) between dl1 and cbl"}
+{"action": "edit", "op": "split", "a": "cbl", "b": "dl2", "x": 398.0, "y": 1386.0, "kind": "junction", "ok": true, "msg": "inserted n2 (junction) between cbl and dl2"}
+{"action": "edit", "op": "connect", "a": "n1", "b": "n2", "ok": true, "msg": "connected n1 — n2"}

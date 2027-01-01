@@ -1,0 +1,8 @@
+__pycache__/
+*.egg-info/
+/build/
+.env
+runs/_*
+runs/*/replay.gif
+runs/*/replay.mp4
+/uploads/

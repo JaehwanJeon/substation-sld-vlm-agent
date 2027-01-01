@@ -1,0 +1,280 @@
+{
+  "schema": "nf.pairwise_fit/1",
+  "method": {
+    "model": "P_loss(IM) = Phi(ln(IM / lambda) / beta) (nf.scenarios.fragility_model)",
+    "solver": "scipy.optimize.curve_fit, least squares, bounds lambda > 0, beta > 0",
+    "thresholds": {
+      "flat_range": 0.05,
+      "rmse_max": 0.03,
+      "maxerr_max": 0.1,
+      "beta_min": 0.005,
+      "cover": [
+        0.1,
+        0.9
+      ]
+    },
+    "note": "display rules, not statistical confidence"
+  },
+  "scenario": "s4",
+  "deadends": true,
+  "im": "wind_mph",
+  "unit": "mph",
+  "label": "Wind speed (mph)",
+  "grid": [
+    60.0,
+    60.606061,
+    61.212121,
+    61.818182,
+    62.424242,
+    63.030303,
+    63.636364,
+    64.242424,
+    64.848485,
+    65.454545,
+    66.060606,
+    66.666667,
+    67.272727,
+    67.878788,
+    68.484848,
+    69.090909,
+    69.69697,
+    70.30303,
+    70.909091,
+    71.515152,
+    72.121212,
+    72.727273,
+    73.333333,
+    73.939394,
+    74.545455,
+    75.151515,
+    75.757576,
+    76.363636,
+    76.969697,
+    77.575758,
+    78.181818,
+    78.787879,
+    79.393939,
+    80.0,
+    80.606061,
+    81.212121,
+    81.818182,
+    82.424242,
+    83.030303,
+    83.636364,
+    84.242424,
+    84.848485,
+    85.454545,
+    86.060606,
+    86.666667,
+    87.272727,
+    87.878788,
+    88.484848,
+    89.090909,
+    89.69697,
+    90.30303,
+    90.909091,
+    91.515152,
+    92.121212,
+    92.727273,
+    93.333333,
+    93.939394,
+    94.545455,
+    95.151515,
+    95.757576,
+    96.363636,
+    96.969697,
+    97.575758,
+    98.181818,
+    98.787879,
+    99.393939,
+    100.0,
+    100.606061,
+    101.212121,
+    101.818182,
+    102.424242,
+    103.030303,
+    103.636364,
+    104.242424,
+    104.848485,
+    105.454545,
+    106.060606,
+    106.666667,
+    107.272727,
+    107.878788,
+    108.484848,
+    109.090909,
+    109.69697,
+    110.30303,
+    110.909091,
+    111.515152,
+    112.121212,
+    112.727273,
+    113.333333,
+    113.939394,
+    114.545455,
+    115.151515,
+    115.757576,
+    116.363636,
+    116.969697,
+    117.575758,
+    118.181818,
+    118.787879,
+    119.393939,
+    120.0
+  ],
+  "grid_rule": {
+    "kind": "fixed_points",
+    "points": 100,
+    "from": 60.0,
+    "to": 120.0,
+    "spacing": "linear, both ends included"
+  },
+  "im_range": [
+    60.0,
+    120.0
+  ],
+  "n_mc": 1000000,
+  "seed": 0,
+  "terminals": [
+    {
+      "id": "t_iv",
+      "label": "500KV T/L TO IMPERIAL VALLEY",
+      "voltage_kv": 500,
+      "intact_group": 0
+    },
+    {
+      "id": "t_sc1",
+      "label": "230KV T/L TO SYCAMORE CANYON #1",
+      "voltage_kv": 230,
+      "intact_group": 0
+    },
+    {
+      "id": "t_sc2",
+      "label": "230KV T/L TO SYCAMORE CANYON #2",
+      "voltage_kv": 230,
+      "intact_group": 0
+    }
+  ],
+  "baseline_pair_mask": [
+    [
+      false,
+      true,
+      true
+    ],
+    [
+      true,
+      false,
+      true
+    ],
+    [
+      true,
+      true,
+      false
+    ]
+  ],
+  "fits": [
+    [
+      null,
+      {
+        "lambda": 90.1319322272315,
+        "beta": 0.032403592773871025,
+        "rmse": 0.00021977713657824206,
+        "max_abs_err": 0.000763474005225584,
+        "y_min": 0.000182,
+        "y_max": 1.0,
+        "dynamic_range": 0.999818,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [],
+        "solver": "converged"
+      },
+      {
+        "lambda": 90.13116769076251,
+        "beta": 0.03241831937627592,
+        "rmse": 0.00021769184049265467,
+        "max_abs_err": 0.0008935764295625592,
+        "y_min": 0.000182,
+        "y_max": 1.0,
+        "dynamic_range": 0.999818,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [],
+        "solver": "converged"
+      }
+    ],
+    [
+      {
+        "lambda": 90.1319322272315,
+        "beta": 0.032403592773871025,
+        "rmse": 0.00021977713657824206,
+        "max_abs_err": 0.000763474005225584,
+        "y_min": 0.000182,
+        "y_max": 1.0,
+        "dynamic_range": 0.999818,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [],
+        "solver": "converged"
+      },
+      null,
+      {
+        "lambda": 88.52734071001672,
+        "beta": 0.02662402946251175,
+        "rmse": 0.001714883050316904,
+        "max_abs_err": 0.005623166444348942,
+        "y_min": 0.0,
+        "y_max": 1.0,
+        "dynamic_range": 1.0,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [],
+        "solver": "converged"
+      }
+    ],
+    [
+      {
+        "lambda": 90.13116769076251,
+        "beta": 0.03241831937627592,
+        "rmse": 0.00021769184049265467,
+        "max_abs_err": 0.0008935764295625592,
+        "y_min": 0.000182,
+        "y_max": 1.0,
+        "dynamic_range": 0.999818,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [],
+        "solver": "converged"
+      },
+      {
+        "lambda": 88.52734071001672,
+        "beta": 0.02662402946251175,
+        "rmse": 0.001714883050316904,
+        "max_abs_err": 0.005623166444348942,
+        "y_min": 0.0,
+        "y_max": 1.0,
+        "dynamic_range": 1.0,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [],
+        "solver": "converged"
+      },
+      null
+    ]
+  ],
+  "counts": {
+    "pairs": 3,
+    "accepted": 3,
+    "by_status": {
+      "accepted": 3
+    }
+  },
+  "run": "cpuc_sunrise_centraleast_500-230kV_figB-31",
+  "source": {
+    "pairwise_file": "pairwise_s4_connectivity_p100.json",
+    "pairwise_sha256": "ed396582a64dd3d2ec3a835f23653542d505ca08d55e2ef02f0af8e51295846d",
+    "curve_file": "curve_s4_connectivity_p100.json",
+    "curve_sha256": "c82a556fde9db1f3677f7c2e861d9b9dc64b081b5dcfcfcabeaa505da223112a"
+  },
+  "review_stamp": "f04e5895e577f20b",
+  "fitted_at": "2026-11-09T00:12:08+00:00"
+}

@@ -1,0 +1,12 @@
+Three voltage levels: red (~500kV, buses I/II, 5 feeder bays), magenta (~220kV, buses III/IV, 12 feeder bays + tie breakers), blue (~35kV, buses I/II, 5 feeders). Two 3-winding transformers (1#, 2#) link red HV, magenta MV (via breakers 202/201) and blue LV (via 302/301). Counts: 8 buses, 2 transformers, ~37 breaker/disconnect devices, 5 junctions, 22 terminals.
+
+EASY: overall three-tier structure, bus identification, transformer role as the HV/MV/LV hub, blue-section feeders (clean, few devices), magenta feeder count (matches 6+6 telemetry readouts exactly).
+
+UNCERTAIN/HARD:
+(1) Red section: 5 distinct bay columns were identified (506x,504x,503x,505x,502x families) but 6 telemetry readout pairs appear above the red bus, so a 6th external line may exist that I could not resolve into a device column — flagged as a possible missing terminal.
+(2) Device typing (breaker vs disconnect) within each red bay string is inferred from stacking order only, not from symbol shape, so individual kind assignments (e.g. 5043 vs 5042) are low-confidence; likewise the exact point where the external line taps into each string (assumed between the bus-II-side device and the rest) is an assumption.
+(3) The two transformers' HV windings are modeled as connecting directly to bus I (the lower red bus) rather than through one of the 5 bay strings — this placement is inferred from proximity in the drawing, not fully certain.
+(4) Magenta bus is modeled as segmented left/right (justified by differing telemetry values 232.218/232.089 and 232.282/232.475) with breakers 224/212 as the segment-tie devices and 213 as the IV–III coupler; this reading is plausible but not fully certain — these three devices could alternatively be ordinary feeders. If so, the segmentation would be wrong (though the identified terminals connect to the same overall bus mass through the given ties either way).
+(5) Assignment of each ordinary magenta feeder to bus IV vs bus III is largely uniform (all IV) except feeder 268, which a visible jumper suggested ties to bus III instead — low confidence on this and on the general left/right-only segmentation.
+(6) Small ground symbols near a few red-section bays were treated as grounding disconnects out of scope (dead-end to earth) and omitted, per the connectivity-between-terminals scope.
+(7) Blue-section line-end symbols at the bottom edge were assumed to be external terminals rather than grounding switches, based on their position at the sheet edge.

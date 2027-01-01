@@ -1,0 +1,33 @@
+{"action": "submit", "ok": false, "msg": "not linked yet"}
+{"action": "link", "ok": true}
+{"action": "submit", "ok": true}
+{"action": "review_revoked", "ok": true, "by": "revision", "revision": "r001-20261103T195903-690812", "event": "applied"}
+{"action": "revision", "ok": true, "revision": "r001-20261103T195903-690812", "status": "applied"}
+{"action": "link", "ok": true}
+{"action": "edit", "op": "place", "x": 382.60786894044014, "y": 1278.582999393273, "kind": "breaker", "ok": true, "msg": "placed n1 (breaker)"}
+{"action": "edit", "op": "place", "x": 383.44876535569387, "y": 1427.0012166855536, "kind": "breaker", "ok": true, "msg": "placed n2 (breaker)"}
+{"action": "edit", "op": "place", "x": 355.2787354446944, "y": 1394.2062564906587, "kind": "junction", "ok": true, "msg": "placed n3 (junction)"}
+{"action": "edit", "op": "place", "x": 412.03924347432013, "y": 1395.4676011135393, "kind": "junction", "ok": true, "msg": "placed n4 (junction)"}
+{"action": "edit", "op": "connect", "a": "d24", "b": "n4", "ok": true, "msg": "connected d24 — n4"}
+{"action": "edit", "op": "connect", "a": "d23", "b": "n3", "ok": true, "msg": "connected d23 — n3"}
+{"action": "edit", "op": "connect", "a": "n3", "b": "n4", "ok": true, "msg": "connected n3 — n4"}
+{"action": "edit", "op": "connect", "a": "n3", "b": "n2", "ok": true, "msg": "connected n3 — n2"}
+{"action": "edit", "op": "connect", "a": "n2", "b": "n4", "ok": true, "msg": "connected n2 — n4"}
+{"action": "edit", "op": "connect", "a": "d21", "b": "n1", "ok": true, "msg": "connected d21 — n1"}
+{"action": "edit", "op": "connect", "a": "n1", "b": "d22", "ok": true, "msg": "connected n1 — d22"}
+{"action": "edit", "op": "disconnect", "a": "d21", "b": "d22", "ok": true, "msg": "disconnected d21 — d22"}
+{"action": "edit", "op": "disconnect", "a": "n3", "b": "n4", "ok": true, "msg": "disconnected n3 — n4"}
+{"action": "edit", "op": "disconnect", "a": "d23", "b": "d24", "ok": true, "msg": "disconnected d23 — d24"}
+{"action": "edit", "op": "connect", "a": "n3", "b": "n4", "ok": true, "msg": "connected n3 — n4"}
+{"action": "link", "ok": true}
+{"action": "edit", "op": "update", "id": "n1", "kind": "breaker", "label": "", "voltage_kv": 500.0, "ok": true, "msg": "updated n1"}
+{"action": "class_set", "kind": "breaker", "voltage_kv": 500.0, "ok": true, "msg": "breaker 500kV set to (blank) (3 element(s))"}
+{"action": "undo", "ok": true, "msg": "undone (15 left)"}
+{"action": "undo", "ok": true, "msg": "undone (14 left)"}
+{"action": "undo", "ok": true, "msg": "undone (13 left)"}
+{"action": "undo", "ok": true, "msg": "undone (12 left)"}
+{"action": "class_set", "kind": "breaker", "class_key": "breaker@500", "ok": true, "msg": "breaker set to breaker@500 (2 element(s))"}
+{"action": "class_set", "kind": "breaker", "voltage_kv": 500.0, "class_key": "breaker@500", "ok": true, "msg": "breaker 500kV set to breaker@500 (3 element(s))"}
+{"action": "submit", "ok": true}
+{"action": "edit", "op": "disconnect", "a": "d23", "b": "d24", "ok": true, "msg": "disconnected d23 — d24"}
+{"action": "submit", "ok": true}

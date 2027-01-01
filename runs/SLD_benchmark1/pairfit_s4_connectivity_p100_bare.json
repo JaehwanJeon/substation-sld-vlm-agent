@@ -1,0 +1,5213 @@
+{
+  "schema": "nf.pairwise_fit/1",
+  "method": {
+    "model": "P_loss(IM) = Phi(ln(IM / lambda) / beta) (nf.scenarios.fragility_model)",
+    "solver": "scipy.optimize.curve_fit, least squares, bounds lambda > 0, beta > 0",
+    "thresholds": {
+      "flat_range": 0.05,
+      "rmse_max": 0.03,
+      "maxerr_max": 0.1,
+      "beta_min": 0.005,
+      "cover": [
+        0.1,
+        0.9
+      ]
+    },
+    "note": "display rules, not statistical confidence"
+  },
+  "scenario": "s4",
+  "deadends": false,
+  "im": "wind_mph",
+  "unit": "mph",
+  "label": "Wind speed (mph)",
+  "grid": [
+    60.0,
+    60.606061,
+    61.212121,
+    61.818182,
+    62.424242,
+    63.030303,
+    63.636364,
+    64.242424,
+    64.848485,
+    65.454545,
+    66.060606,
+    66.666667,
+    67.272727,
+    67.878788,
+    68.484848,
+    69.090909,
+    69.69697,
+    70.30303,
+    70.909091,
+    71.515152,
+    72.121212,
+    72.727273,
+    73.333333,
+    73.939394,
+    74.545455,
+    75.151515,
+    75.757576,
+    76.363636,
+    76.969697,
+    77.575758,
+    78.181818,
+    78.787879,
+    79.393939,
+    80.0,
+    80.606061,
+    81.212121,
+    81.818182,
+    82.424242,
+    83.030303,
+    83.636364,
+    84.242424,
+    84.848485,
+    85.454545,
+    86.060606,
+    86.666667,
+    87.272727,
+    87.878788,
+    88.484848,
+    89.090909,
+    89.69697,
+    90.30303,
+    90.909091,
+    91.515152,
+    92.121212,
+    92.727273,
+    93.333333,
+    93.939394,
+    94.545455,
+    95.151515,
+    95.757576,
+    96.363636,
+    96.969697,
+    97.575758,
+    98.181818,
+    98.787879,
+    99.393939,
+    100.0,
+    100.606061,
+    101.212121,
+    101.818182,
+    102.424242,
+    103.030303,
+    103.636364,
+    104.242424,
+    104.848485,
+    105.454545,
+    106.060606,
+    106.666667,
+    107.272727,
+    107.878788,
+    108.484848,
+    109.090909,
+    109.69697,
+    110.30303,
+    110.909091,
+    111.515152,
+    112.121212,
+    112.727273,
+    113.333333,
+    113.939394,
+    114.545455,
+    115.151515,
+    115.757576,
+    116.363636,
+    116.969697,
+    117.575758,
+    118.181818,
+    118.787879,
+    119.393939,
+    120.0
+  ],
+  "grid_rule": {
+    "kind": "fixed_points",
+    "points": 100,
+    "from": 60.0,
+    "to": 120.0,
+    "spacing": "linear, both ends included"
+  },
+  "im_range": [
+    60.0,
+    120.0
+  ],
+  "n_mc": 1000000,
+  "seed": 0,
+  "terminals": [
+    {
+      "id": "L261",
+      "label": "",
+      "voltage_kv": 220,
+      "intact_group": 0
+    },
+    {
+      "id": "L262",
+      "label": "",
+      "voltage_kv": 220,
+      "intact_group": 0
+    },
+    {
+      "id": "L263",
+      "label": "",
+      "voltage_kv": 220,
+      "intact_group": 0
+    },
+    {
+      "id": "L264",
+      "label": "",
+      "voltage_kv": 220,
+      "intact_group": 0
+    },
+    {
+      "id": "L265",
+      "label": "",
+      "voltage_kv": 220,
+      "intact_group": 0
+    },
+    {
+      "id": "L266",
+      "label": "",
+      "voltage_kv": 220,
+      "intact_group": 0
+    },
+    {
+      "id": "L268",
+      "label": "",
+      "voltage_kv": 220,
+      "intact_group": 0
+    },
+    {
+      "id": "L269",
+      "label": "",
+      "voltage_kv": 220,
+      "intact_group": 0
+    },
+    {
+      "id": "L270",
+      "label": "",
+      "voltage_kv": 220,
+      "intact_group": 0
+    },
+    {
+      "id": "L271",
+      "label": "",
+      "voltage_kv": 220,
+      "intact_group": 0
+    },
+    {
+      "id": "L272",
+      "label": "",
+      "voltage_kv": 220,
+      "intact_group": 0
+    },
+    {
+      "id": "L273",
+      "label": "",
+      "voltage_kv": 220,
+      "intact_group": 0
+    },
+    {
+      "id": "L5a",
+      "label": "",
+      "voltage_kv": 500,
+      "intact_group": 0
+    },
+    {
+      "id": "L5b",
+      "label": "",
+      "voltage_kv": 500,
+      "intact_group": 0
+    },
+    {
+      "id": "L5c",
+      "label": "",
+      "voltage_kv": 500,
+      "intact_group": 0
+    },
+    {
+      "id": "L5d",
+      "label": "",
+      "voltage_kv": 500,
+      "intact_group": 0
+    },
+    {
+      "id": "L5e",
+      "label": "",
+      "voltage_kv": 500,
+      "intact_group": 0
+    },
+    {
+      "id": "L5f",
+      "label": "",
+      "voltage_kv": 500,
+      "intact_group": 0
+    }
+  ],
+  "baseline_pair_mask": [
+    [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ]
+  ],
+  "fits": [
+    [
+      null,
+      {
+        "lambda": 119.23560984303384,
+        "beta": 0.02066634024242206,
+        "rmse": 0.000571504326159198,
+        "max_abs_err": 0.0027370890431974715,
+        "y_min": 9.6e-05,
+        "y_max": 0.618683,
+        "dynamic_range": 0.618587,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23565539879209,
+        "beta": 0.020666262546808888,
+        "rmse": 0.0005703650243341798,
+        "max_abs_err": 0.0027375000436737906,
+        "y_min": 9.4e-05,
+        "y_max": 0.618676,
+        "dynamic_range": 0.618582,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23563233027437,
+        "beta": 0.020666340148354643,
+        "rmse": 0.0005710416438657201,
+        "max_abs_err": 0.0027296188928475074,
+        "y_min": 9.1e-05,
+        "y_max": 0.618687,
+        "dynamic_range": 0.618596,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23559464323002,
+        "beta": 0.020666263165814283,
+        "rmse": 0.0005715665902416678,
+        "max_abs_err": 0.0027378735841524504,
+        "y_min": 8.9e-05,
+        "y_max": 0.618685,
+        "dynamic_range": 0.618596,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23562580774372,
+        "beta": 0.020666076460061557,
+        "rmse": 0.0005709040120045564,
+        "max_abs_err": 0.00273712606041121,
+        "y_min": 9.1e-05,
+        "y_max": 0.618682,
+        "dynamic_range": 0.618591,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86125451574794,
+        "beta": 0.017024863428708473,
+        "rmse": 0.0005411089825894484,
+        "max_abs_err": 0.002135644333281242,
+        "y_min": 8.5e-05,
+        "y_max": 0.856391,
+        "dynamic_range": 0.856306,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86127983193717,
+        "beta": 0.017024661372534552,
+        "rmse": 0.0005403541904099725,
+        "max_abs_err": 0.002142167710508805,
+        "y_min": 8.9e-05,
+        "y_max": 0.856394,
+        "dynamic_range": 0.856305,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86125118659574,
+        "beta": 0.017024863203044444,
+        "rmse": 0.0005413702494712736,
+        "max_abs_err": 0.0021253868681831156,
+        "y_min": 9.4e-05,
+        "y_max": 0.856387,
+        "dynamic_range": 0.856293,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86127237052915,
+        "beta": 0.017024806265434962,
+        "rmse": 0.0005407926710220577,
+        "max_abs_err": 0.0021257600852721825,
+        "y_min": 9e-05,
+        "y_max": 0.856394,
+        "dynamic_range": 0.856304,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86126696862212,
+        "beta": 0.017025273165580505,
+        "rmse": 0.0005417251404193353,
+        "max_abs_err": 0.002135459345334892,
+        "y_min": 9.5e-05,
+        "y_max": 0.856391,
+        "dynamic_range": 0.8562960000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86128302887417,
+        "beta": 0.017024514700065687,
+        "rmse": 0.000541520915141914,
+        "max_abs_err": 0.002137264305829653,
+        "y_min": 8.4e-05,
+        "y_max": 0.856393,
+        "dynamic_range": 0.856309,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20459117130522,
+        "beta": 0.020720606340937864,
+        "rmse": 0.0006281831667328869,
+        "max_abs_err": 0.0028154020123943857,
+        "y_min": 0.00022,
+        "y_max": 0.623064,
+        "dynamic_range": 0.622844,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20459163545402,
+        "beta": 0.020720592122677375,
+        "rmse": 0.0006281224176096041,
+        "max_abs_err": 0.0028154142603314947,
+        "y_min": 0.000219,
+        "y_max": 0.623064,
+        "dynamic_range": 0.622845,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2045917951072,
+        "beta": 0.020720614602090532,
+        "rmse": 0.0006280972005059362,
+        "max_abs_err": 0.002815257829450024,
+        "y_min": 0.000219,
+        "y_max": 0.623064,
+        "dynamic_range": 0.622845,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20459018864818,
+        "beta": 0.020720637119904045,
+        "rmse": 0.0006281054337955254,
+        "max_abs_err": 0.0028143721071480776,
+        "y_min": 0.00022,
+        "y_max": 0.623065,
+        "dynamic_range": 0.622845,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20458816936721,
+        "beta": 0.020720620645367963,
+        "rmse": 0.0006280128392395403,
+        "max_abs_err": 0.0028137785730710796,
+        "y_min": 0.00022,
+        "y_max": 0.623066,
+        "dynamic_range": 0.622846,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20459157668135,
+        "beta": 0.020720629507318535,
+        "rmse": 0.0006281424282399041,
+        "max_abs_err": 0.0028152038540186775,
+        "y_min": 0.000219,
+        "y_max": 0.623064,
+        "dynamic_range": 0.622845,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      }
+    ],
+    [
+      {
+        "lambda": 119.23560984303384,
+        "beta": 0.02066634024242206,
+        "rmse": 0.000571504326159198,
+        "max_abs_err": 0.0027370890431974715,
+        "y_min": 9.6e-05,
+        "y_max": 0.618683,
+        "dynamic_range": 0.618587,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      null,
+      {
+        "lambda": 119.23563281206354,
+        "beta": 0.02066707772705769,
+        "rmse": 0.0005704544109082561,
+        "max_abs_err": 0.0027413476832681694,
+        "y_min": 9.9e-05,
+        "y_max": 0.618671,
+        "dynamic_range": 0.618572,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23560974208407,
+        "beta": 0.020667155304247217,
+        "rmse": 0.0005711314938470599,
+        "max_abs_err": 0.0027334667815474,
+        "y_min": 9.9e-05,
+        "y_max": 0.618682,
+        "dynamic_range": 0.618583,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23557205355628,
+        "beta": 0.02066707829671888,
+        "rmse": 0.000571664795832279,
+        "max_abs_err": 0.002741721599939795,
+        "y_min": 9.3e-05,
+        "y_max": 0.61868,
+        "dynamic_range": 0.618587,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23560321947343,
+        "beta": 0.020666891602240528,
+        "rmse": 0.0005709997355386497,
+        "max_abs_err": 0.002740973928422763,
+        "y_min": 8.7e-05,
+        "y_max": 0.618677,
+        "dynamic_range": 0.6185900000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.8612298883476,
+        "beta": 0.01702515741780504,
+        "rmse": 0.0005423044580888568,
+        "max_abs_err": 0.0021350172748435953,
+        "y_min": 9.2e-05,
+        "y_max": 0.856393,
+        "dynamic_range": 0.856301,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86125520522133,
+        "beta": 0.017024955343768175,
+        "rmse": 0.0005415554018785511,
+        "max_abs_err": 0.0021415410076489477,
+        "y_min": 9.4e-05,
+        "y_max": 0.856396,
+        "dynamic_range": 0.856302,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86122655961233,
+        "beta": 0.017025157179965816,
+        "rmse": 0.0005425621620507235,
+        "max_abs_err": 0.0021247599873365636,
+        "y_min": 9.2e-05,
+        "y_max": 0.856389,
+        "dynamic_range": 0.856297,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86124774343932,
+        "beta": 0.01702510024788602,
+        "rmse": 0.0005419860199067611,
+        "max_abs_err": 0.0021251331833153086,
+        "y_min": 9.2e-05,
+        "y_max": 0.856396,
+        "dynamic_range": 0.8563040000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86124234123405,
+        "beta": 0.017025567156094157,
+        "rmse": 0.000542945149071087,
+        "max_abs_err": 0.002134832272859405,
+        "y_min": 8.8e-05,
+        "y_max": 0.856393,
+        "dynamic_range": 0.856305,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86125840209515,
+        "beta": 0.017024808687620446,
+        "rmse": 0.0005427135116370859,
+        "max_abs_err": 0.0021366374106471936,
+        "y_min": 8.7e-05,
+        "y_max": 0.856395,
+        "dynamic_range": 0.8563080000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20457225990764,
+        "beta": 0.02072143052092208,
+        "rmse": 0.0006285340802929983,
+        "max_abs_err": 0.002819465848069247,
+        "y_min": 0.000224,
+        "y_max": 0.623058,
+        "dynamic_range": 0.622834,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20457272408927,
+        "beta": 0.020721416302654908,
+        "rmse": 0.0006284731541203639,
+        "max_abs_err": 0.0028194780891989124,
+        "y_min": 0.000223,
+        "y_max": 0.623058,
+        "dynamic_range": 0.622835,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20457288375705,
+        "beta": 0.020721438783931657,
+        "rmse": 0.0006284472503884863,
+        "max_abs_err": 0.0028193216531883225,
+        "y_min": 0.000223,
+        "y_max": 0.623058,
+        "dynamic_range": 0.622835,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20457127728014,
+        "beta": 0.020721461304625894,
+        "rmse": 0.0006284578477975776,
+        "max_abs_err": 0.002818435914502704,
+        "y_min": 0.000224,
+        "y_max": 0.623059,
+        "dynamic_range": 0.622835,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20456925790674,
+        "beta": 0.02072144482840317,
+        "rmse": 0.0006283661530799391,
+        "max_abs_err": 0.0028178423875286907,
+        "y_min": 0.000224,
+        "y_max": 0.62306,
+        "dynamic_range": 0.622836,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20457266529337,
+        "beta": 0.020721453688816987,
+        "rmse": 0.0006284933038051943,
+        "max_abs_err": 0.002819267689033622,
+        "y_min": 0.000223,
+        "y_max": 0.623058,
+        "dynamic_range": 0.622835,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      }
+    ],
+    [
+      {
+        "lambda": 119.23565539879209,
+        "beta": 0.020666262546808888,
+        "rmse": 0.0005703650243341798,
+        "max_abs_err": 0.0027375000436737906,
+        "y_min": 9.4e-05,
+        "y_max": 0.618676,
+        "dynamic_range": 0.618582,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23563281206354,
+        "beta": 0.02066707772705769,
+        "rmse": 0.0005704544109082561,
+        "max_abs_err": 0.0027413476832681694,
+        "y_min": 9.9e-05,
+        "y_max": 0.618671,
+        "dynamic_range": 0.618572,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      null,
+      {
+        "lambda": 119.23565529974978,
+        "beta": 0.02066707763296902,
+        "rmse": 0.0005699952109508911,
+        "max_abs_err": 0.0027338775668696025,
+        "y_min": 9.2e-05,
+        "y_max": 0.618675,
+        "dynamic_range": 0.618583,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23561761139956,
+        "beta": 0.020667000636649134,
+        "rmse": 0.0005705044051744791,
+        "max_abs_err": 0.0027421323243320694,
+        "y_min": 9.7e-05,
+        "y_max": 0.618673,
+        "dynamic_range": 0.618576,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2356487765648,
+        "beta": 0.02066681392493765,
+        "rmse": 0.0005698564258469223,
+        "max_abs_err": 0.0027413847750794584,
+        "y_min": 9.4e-05,
+        "y_max": 0.61867,
+        "dynamic_range": 0.618576,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86125427896461,
+        "beta": 0.017025201399023394,
+        "rmse": 0.0005420829733704845,
+        "max_abs_err": 0.0021303706844528064,
+        "y_min": 9.3e-05,
+        "y_max": 0.856388,
+        "dynamic_range": 0.856295,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86127959574286,
+        "beta": 0.017024999324365322,
+        "rmse": 0.0005413512525093755,
+        "max_abs_err": 0.0021368943682808367,
+        "y_min": 8.6e-05,
+        "y_max": 0.856391,
+        "dynamic_range": 0.856305,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86125094992043,
+        "beta": 0.017025201172756098,
+        "rmse": 0.0005423385659708353,
+        "max_abs_err": 0.0021201132308703574,
+        "y_min": 9.6e-05,
+        "y_max": 0.856384,
+        "dynamic_range": 0.856288,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86127213401194,
+        "beta": 0.017025144228438694,
+        "rmse": 0.0005417760925378897,
+        "max_abs_err": 0.0021204865716923926,
+        "y_min": 9.3e-05,
+        "y_max": 0.856391,
+        "dynamic_range": 0.856298,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86126673174721,
+        "beta": 0.017025611147301566,
+        "rmse": 0.0005427096716256657,
+        "max_abs_err": 0.0021301855759362914,
+        "y_min": 9.3e-05,
+        "y_max": 0.856388,
+        "dynamic_range": 0.856295,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86128279252536,
+        "beta": 0.017024852663434696,
+        "rmse": 0.0005424766758584595,
+        "max_abs_err": 0.0021319908058387155,
+        "y_min": 0.0001,
+        "y_max": 0.85639,
+        "dynamic_range": 0.85629,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20461323735108,
+        "beta": 0.020721310474671188,
+        "rmse": 0.0006271739566430485,
+        "max_abs_err": 0.002819884367544545,
+        "y_min": 0.000223,
+        "y_max": 0.623052,
+        "dynamic_range": 0.6228290000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20461370149735,
+        "beta": 0.020721296255773396,
+        "rmse": 0.0006271124504029291,
+        "max_abs_err": 0.0028198966141149695,
+        "y_min": 0.000222,
+        "y_max": 0.623052,
+        "dynamic_range": 0.62283,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2046138612044,
+        "beta": 0.020721318737401448,
+        "rmse": 0.0006270887488065223,
+        "max_abs_err": 0.0028197401744591843,
+        "y_min": 0.000222,
+        "y_max": 0.623052,
+        "dynamic_range": 0.62283,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20461225476006,
+        "beta": 0.020721341258243355,
+        "rmse": 0.0006270953296504748,
+        "max_abs_err": 0.0028188544370918445,
+        "y_min": 0.000223,
+        "y_max": 0.623053,
+        "dynamic_range": 0.62283,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20461023536897,
+        "beta": 0.020721324782000845,
+        "rmse": 0.0006270030016775793,
+        "max_abs_err": 0.0028182609126709,
+        "y_min": 0.000223,
+        "y_max": 0.623054,
+        "dynamic_range": 0.622831,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20461364278157,
+        "beta": 0.020721333642989195,
+        "rmse": 0.0006271326975802289,
+        "max_abs_err": 0.0028196862033437187,
+        "y_min": 0.000222,
+        "y_max": 0.623052,
+        "dynamic_range": 0.62283,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      }
+    ],
+    [
+      {
+        "lambda": 119.23563233027437,
+        "beta": 0.020666340148354643,
+        "rmse": 0.0005710416438657201,
+        "max_abs_err": 0.0027296188928475074,
+        "y_min": 9.1e-05,
+        "y_max": 0.618687,
+        "dynamic_range": 0.618596,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23560974208407,
+        "beta": 0.020667155304247217,
+        "rmse": 0.0005711314938470599,
+        "max_abs_err": 0.0027334667815474,
+        "y_min": 9.9e-05,
+        "y_max": 0.618682,
+        "dynamic_range": 0.618583,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23565529974978,
+        "beta": 0.02066707763296902,
+        "rmse": 0.0005699952109508911,
+        "max_abs_err": 0.0027338775668696025,
+        "y_min": 9.2e-05,
+        "y_max": 0.618675,
+        "dynamic_range": 0.618583,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      null,
+      {
+        "lambda": 119.23559454143624,
+        "beta": 0.02066707821264591,
+        "rmse": 0.0005711855825394103,
+        "max_abs_err": 0.0027342514214594438,
+        "y_min": 0.000102,
+        "y_max": 0.618684,
+        "dynamic_range": 0.618582,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23562570712318,
+        "beta": 0.02066689151210057,
+        "rmse": 0.0005705067320372877,
+        "max_abs_err": 0.002733503778975299,
+        "y_min": 9.2e-05,
+        "y_max": 0.618681,
+        "dynamic_range": 0.618589,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86122658723646,
+        "beta": 0.017024996428683988,
+        "rmse": 0.0005418020345378655,
+        "max_abs_err": 0.002125786065082083,
+        "y_min": 9.3e-05,
+        "y_max": 0.856397,
+        "dynamic_range": 0.856304,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86125190388607,
+        "beta": 0.01702479436512874,
+        "rmse": 0.0005410819212192772,
+        "max_abs_err": 0.0021323096425514138,
+        "y_min": 9.2e-05,
+        "y_max": 0.8564,
+        "dynamic_range": 0.8563080000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.8612241350763,
+        "beta": 0.01702499464796756,
+        "rmse": 0.0005421159332513884,
+        "max_abs_err": 0.002115616745751475,
+        "y_min": 8.9e-05,
+        "y_max": 0.856393,
+        "dynamic_range": 0.856304,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86124444217306,
+        "beta": 0.01702493926364484,
+        "rmse": 0.000541483417630828,
+        "max_abs_err": 0.002115901893384592,
+        "y_min": 9.5e-05,
+        "y_max": 0.8564,
+        "dynamic_range": 0.8563050000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86123903959356,
+        "beta": 0.017025406169141,
+        "rmse": 0.0005424389689224635,
+        "max_abs_err": 0.0021256009767457035,
+        "y_min": 9.3e-05,
+        "y_max": 0.856397,
+        "dynamic_range": 0.856304,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86125510088075,
+        "beta": 0.01702464771044629,
+        "rmse": 0.0005422215928673125,
+        "max_abs_err": 0.002127406039326152,
+        "y_min": 9.5e-05,
+        "y_max": 0.856399,
+        "dynamic_range": 0.8563040000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20459098668931,
+        "beta": 0.02072140080195201,
+        "rmse": 0.0006282455650641726,
+        "max_abs_err": 0.0028117675516418084,
+        "y_min": 0.000229,
+        "y_max": 0.623063,
+        "dynamic_range": 0.622834,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20459145085759,
+        "beta": 0.020721386583477573,
+        "rmse": 0.0006281864904413311,
+        "max_abs_err": 0.0028117797942445177,
+        "y_min": 0.000228,
+        "y_max": 0.623063,
+        "dynamic_range": 0.622835,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20459161053779,
+        "beta": 0.020721409064753747,
+        "rmse": 0.0006281600685395525,
+        "max_abs_err": 0.0028116233586988892,
+        "y_min": 0.000228,
+        "y_max": 0.623063,
+        "dynamic_range": 0.622835,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20459000406171,
+        "beta": 0.020721431585302555,
+        "rmse": 0.0006281694135065173,
+        "max_abs_err": 0.0028107376240459336,
+        "y_min": 0.000229,
+        "y_max": 0.623064,
+        "dynamic_range": 0.6228349999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20458798468546,
+        "beta": 0.020721415109225063,
+        "rmse": 0.0006280773039202152,
+        "max_abs_err": 0.0028101440959756863,
+        "y_min": 0.000229,
+        "y_max": 0.623065,
+        "dynamic_range": 0.622836,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20459139208644,
+        "beta": 0.020721423969794543,
+        "rmse": 0.000628204827194161,
+        "max_abs_err": 0.0028115693934716024,
+        "y_min": 0.000228,
+        "y_max": 0.623063,
+        "dynamic_range": 0.622835,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      }
+    ],
+    [
+      {
+        "lambda": 119.23559464323002,
+        "beta": 0.020666263165814283,
+        "rmse": 0.0005715665902416678,
+        "max_abs_err": 0.0027378735841524504,
+        "y_min": 8.9e-05,
+        "y_max": 0.618685,
+        "dynamic_range": 0.618596,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23557205355628,
+        "beta": 0.02066707829671888,
+        "rmse": 0.000571664795832279,
+        "max_abs_err": 0.002741721599939795,
+        "y_min": 9.3e-05,
+        "y_max": 0.61868,
+        "dynamic_range": 0.618587,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23561761139956,
+        "beta": 0.020667000636649134,
+        "rmse": 0.0005705044051744791,
+        "max_abs_err": 0.0027421323243320694,
+        "y_min": 9.7e-05,
+        "y_max": 0.618673,
+        "dynamic_range": 0.618576,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23559454143624,
+        "beta": 0.02066707821264591,
+        "rmse": 0.0005711855825394103,
+        "max_abs_err": 0.0027342514214594438,
+        "y_min": 0.000102,
+        "y_max": 0.618684,
+        "dynamic_range": 0.618582,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      null,
+      {
+        "lambda": 119.23558801912066,
+        "beta": 0.020666814515309728,
+        "rmse": 0.0005710540767113755,
+        "max_abs_err": 0.002741758535576455,
+        "y_min": 9.4e-05,
+        "y_max": 0.618679,
+        "dynamic_range": 0.6185849999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86120897116561,
+        "beta": 0.017025210300105502,
+        "rmse": 0.0005415998685441835,
+        "max_abs_err": 0.0021357158883412164,
+        "y_min": 9.7e-05,
+        "y_max": 0.856393,
+        "dynamic_range": 0.856296,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86123428812984,
+        "beta": 0.01702500823424228,
+        "rmse": 0.0005408668452645556,
+        "max_abs_err": 0.0021422395749526313,
+        "y_min": 9.3e-05,
+        "y_max": 0.856396,
+        "dynamic_range": 0.856303,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86120564206826,
+        "beta": 0.017025210073697016,
+        "rmse": 0.0005418889169530049,
+        "max_abs_err": 0.0021254584241648528,
+        "y_min": 9.5e-05,
+        "y_max": 0.856389,
+        "dynamic_range": 0.856294,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.8612268262806,
+        "beta": 0.0170251531343415,
+        "rmse": 0.0005412971606330422,
+        "max_abs_err": 0.002125831774669809,
+        "y_min": 8.6e-05,
+        "y_max": 0.856396,
+        "dynamic_range": 0.85631,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86122142340058,
+        "beta": 0.017025620044456943,
+        "rmse": 0.000542251216993584,
+        "max_abs_err": 0.0021355307437822546,
+        "y_min": 9.2e-05,
+        "y_max": 0.856393,
+        "dynamic_range": 0.856301,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86123748534358,
+        "beta": 0.017024861547836348,
+        "rmse": 0.0005420384938307569,
+        "max_abs_err": 0.002137336401204601,
+        "y_min": 9e-05,
+        "y_max": 0.856395,
+        "dynamic_range": 0.856305,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20455467504341,
+        "beta": 0.02072135775375282,
+        "rmse": 0.0006286237561396392,
+        "max_abs_err": 0.0028195904653475212,
+        "y_min": 0.000222,
+        "y_max": 0.623061,
+        "dynamic_range": 0.6228389999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2045551392315,
+        "beta": 0.0207213435355925,
+        "rmse": 0.0006285631808976743,
+        "max_abs_err": 0.0028196027070138685,
+        "y_min": 0.000221,
+        "y_max": 0.623061,
+        "dynamic_range": 0.62284,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20455529887731,
+        "beta": 0.020721366016515697,
+        "rmse": 0.0006285371287612846,
+        "max_abs_err": 0.002819446272931292,
+        "y_min": 0.000221,
+        "y_max": 0.623061,
+        "dynamic_range": 0.62284,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20455369238731,
+        "beta": 0.02072138853688256,
+        "rmse": 0.0006285474354432162,
+        "max_abs_err": 0.0028185605349002607,
+        "y_min": 0.000222,
+        "y_max": 0.623062,
+        "dynamic_range": 0.62284,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20455167305067,
+        "beta": 0.020721372061068364,
+        "rmse": 0.0006284557779270186,
+        "max_abs_err": 0.0028179670027773662,
+        "y_min": 0.000222,
+        "y_max": 0.623063,
+        "dynamic_range": 0.622841,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2045550804015,
+        "beta": 0.020721380921248162,
+        "rmse": 0.0006285832386569902,
+        "max_abs_err": 0.002819392309231117,
+        "y_min": 0.000221,
+        "y_max": 0.623061,
+        "dynamic_range": 0.62284,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      }
+    ],
+    [
+      {
+        "lambda": 119.23562580774372,
+        "beta": 0.020666076460061557,
+        "rmse": 0.0005709040120045564,
+        "max_abs_err": 0.00273712606041121,
+        "y_min": 9.1e-05,
+        "y_max": 0.618682,
+        "dynamic_range": 0.618591,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23560321947343,
+        "beta": 0.020666891602240528,
+        "rmse": 0.0005709997355386497,
+        "max_abs_err": 0.002740973928422763,
+        "y_min": 8.7e-05,
+        "y_max": 0.618677,
+        "dynamic_range": 0.6185900000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2356487765648,
+        "beta": 0.02066681392493765,
+        "rmse": 0.0005698564258469223,
+        "max_abs_err": 0.0027413847750794584,
+        "y_min": 9.4e-05,
+        "y_max": 0.61867,
+        "dynamic_range": 0.618576,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23562570712318,
+        "beta": 0.02066689151210057,
+        "rmse": 0.0005705067320372877,
+        "max_abs_err": 0.002733503778975299,
+        "y_min": 9.2e-05,
+        "y_max": 0.618681,
+        "dynamic_range": 0.618589,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23558801912066,
+        "beta": 0.020666814515309728,
+        "rmse": 0.0005710540767113755,
+        "max_abs_err": 0.002741758535576455,
+        "y_min": 9.4e-05,
+        "y_max": 0.618679,
+        "dynamic_range": 0.6185849999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      null,
+      {
+        "lambda": 117.86123799742852,
+        "beta": 0.01702500310544744,
+        "rmse": 0.0005414050788427497,
+        "max_abs_err": 0.0021335941835583933,
+        "y_min": 8.8e-05,
+        "y_max": 0.856394,
+        "dynamic_range": 0.856306,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86126331399022,
+        "beta": 0.017024801043768165,
+        "rmse": 0.0005406627768659294,
+        "max_abs_err": 0.002140117706331199,
+        "y_min": 8.6e-05,
+        "y_max": 0.856397,
+        "dynamic_range": 0.8563109999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86123466832812,
+        "beta": 0.0170250028788629,
+        "rmse": 0.0005416722147691664,
+        "max_abs_err": 0.0021233367292942673,
+        "y_min": 8.9e-05,
+        "y_max": 0.85639,
+        "dynamic_range": 0.856301,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86125585235742,
+        "beta": 0.017024945939910236,
+        "rmse": 0.0005411049956473993,
+        "max_abs_err": 0.002123710004390267,
+        "y_min": 8.7e-05,
+        "y_max": 0.856397,
+        "dynamic_range": 0.85631,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86125044995255,
+        "beta": 0.017025412841532177,
+        "rmse": 0.0005420450400553429,
+        "max_abs_err": 0.00213340917486797,
+        "y_min": 9.1e-05,
+        "y_max": 0.856394,
+        "dynamic_range": 0.856303,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86126651092657,
+        "beta": 0.017024654388023985,
+        "rmse": 0.0005418156617102641,
+        "max_abs_err": 0.0021352141032766198,
+        "y_min": 9.2e-05,
+        "y_max": 0.856396,
+        "dynamic_range": 0.8563040000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20458516843645,
+        "beta": 0.020721167656848775,
+        "rmse": 0.0006277527420722284,
+        "max_abs_err": 0.0028200284104202833,
+        "y_min": 0.00022,
+        "y_max": 0.623057,
+        "dynamic_range": 0.622837,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20458563260685,
+        "beta": 0.02072115343857364,
+        "rmse": 0.0006276936676693592,
+        "max_abs_err": 0.002820040653194189,
+        "y_min": 0.000219,
+        "y_max": 0.623057,
+        "dynamic_range": 0.622838,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2045857922724,
+        "beta": 0.020721175919234208,
+        "rmse": 0.000627668944501936,
+        "max_abs_err": 0.0028198842195894525,
+        "y_min": 0.000219,
+        "y_max": 0.623057,
+        "dynamic_range": 0.622838,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2045841857958,
+        "beta": 0.02072119843887977,
+        "rmse": 0.0006276746425383748,
+        "max_abs_err": 0.002818998488944624,
+        "y_min": 0.00022,
+        "y_max": 0.623058,
+        "dynamic_range": 0.622838,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2045821664569,
+        "beta": 0.02072118196336971,
+        "rmse": 0.0006275835854408903,
+        "max_abs_err": 0.0028184049574198067,
+        "y_min": 0.00022,
+        "y_max": 0.623059,
+        "dynamic_range": 0.622839,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20458557382463,
+        "beta": 0.020721190824262232,
+        "rmse": 0.0006277140578873119,
+        "max_abs_err": 0.002819830251754807,
+        "y_min": 0.000219,
+        "y_max": 0.623057,
+        "dynamic_range": 0.622838,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      }
+    ],
+    [
+      {
+        "lambda": 117.86125451574794,
+        "beta": 0.017024863428708473,
+        "rmse": 0.0005411089825894484,
+        "max_abs_err": 0.002135644333281242,
+        "y_min": 8.5e-05,
+        "y_max": 0.856391,
+        "dynamic_range": 0.856306,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.8612298883476,
+        "beta": 0.01702515741780504,
+        "rmse": 0.0005423044580888568,
+        "max_abs_err": 0.0021350172748435953,
+        "y_min": 9.2e-05,
+        "y_max": 0.856393,
+        "dynamic_range": 0.856301,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86125427896461,
+        "beta": 0.017025201399023394,
+        "rmse": 0.0005420829733704845,
+        "max_abs_err": 0.0021303706844528064,
+        "y_min": 9.3e-05,
+        "y_max": 0.856388,
+        "dynamic_range": 0.856295,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86122658723646,
+        "beta": 0.017024996428683988,
+        "rmse": 0.0005418020345378655,
+        "max_abs_err": 0.002125786065082083,
+        "y_min": 9.3e-05,
+        "y_max": 0.856397,
+        "dynamic_range": 0.856304,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86120897116561,
+        "beta": 0.017025210300105502,
+        "rmse": 0.0005415998685441835,
+        "max_abs_err": 0.0021357158883412164,
+        "y_min": 9.7e-05,
+        "y_max": 0.856393,
+        "dynamic_range": 0.856296,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86123799742852,
+        "beta": 0.01702500310544744,
+        "rmse": 0.0005414050788427497,
+        "max_abs_err": 0.0021335941835583933,
+        "y_min": 8.8e-05,
+        "y_max": 0.856394,
+        "dynamic_range": 0.856306,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      null,
+      {
+        "lambda": 119.23567762656354,
+        "beta": 0.02069599141417269,
+        "rmse": 0.0006117353051143597,
+        "max_abs_err": 0.00319714445595054,
+        "y_min": 9e-05,
+        "y_max": 0.618044,
+        "dynamic_range": 0.617954,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23567104737543,
+        "beta": 0.020696468227230518,
+        "rmse": 0.0006110086912800249,
+        "max_abs_err": 0.003201452984158082,
+        "y_min": 9e-05,
+        "y_max": 0.618038,
+        "dynamic_range": 0.6179479999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23565315261007,
+        "beta": 0.02069598257631531,
+        "rmse": 0.0006103935302301061,
+        "max_abs_err": 0.003190967046488802,
+        "y_min": 8.7e-05,
+        "y_max": 0.618054,
+        "dynamic_range": 0.617967,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23570183567065,
+        "beta": 0.020696920943487764,
+        "rmse": 0.0006098311059588369,
+        "max_abs_err": 0.0031911386746997783,
+        "y_min": 9.4e-05,
+        "y_max": 0.618041,
+        "dynamic_range": 0.6179469999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23567939823879,
+        "beta": 0.020695995451534617,
+        "rmse": 0.0006115076662295904,
+        "max_abs_err": 0.0032008484581587116,
+        "y_min": 8.6e-05,
+        "y_max": 0.61804,
+        "dynamic_range": 0.617954,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20433522077548,
+        "beta": 0.020751528503645204,
+        "rmse": 0.0006747970397050961,
+        "max_abs_err": 0.003342377802831975,
+        "y_min": 0.000229,
+        "y_max": 0.622395,
+        "dynamic_range": 0.622166,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20433499039126,
+        "beta": 0.020751500349339345,
+        "rmse": 0.0006747332405695498,
+        "max_abs_err": 0.0033425779250002563,
+        "y_min": 0.000228,
+        "y_max": 0.622395,
+        "dynamic_range": 0.622167,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20433666219242,
+        "beta": 0.020751552909855562,
+        "rmse": 0.0006747127536130026,
+        "max_abs_err": 0.0033420140975257695,
+        "y_min": 0.000228,
+        "y_max": 0.622395,
+        "dynamic_range": 0.622167,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2043370238288,
+        "beta": 0.020751598381388164,
+        "rmse": 0.0006747593949306604,
+        "max_abs_err": 0.003341692487222714,
+        "y_min": 0.000229,
+        "y_max": 0.622395,
+        "dynamic_range": 0.622166,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20433602612376,
+        "beta": 0.0207516082772047,
+        "rmse": 0.0006747572147940702,
+        "max_abs_err": 0.0033417873983498936,
+        "y_min": 0.000229,
+        "y_max": 0.622395,
+        "dynamic_range": 0.622166,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20433522038186,
+        "beta": 0.020751568989246752,
+        "rmse": 0.0006747528624157384,
+        "max_abs_err": 0.0033421408430396315,
+        "y_min": 0.000228,
+        "y_max": 0.622395,
+        "dynamic_range": 0.622167,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      }
+    ],
+    [
+      {
+        "lambda": 117.86127983193717,
+        "beta": 0.017024661372534552,
+        "rmse": 0.0005403541904099725,
+        "max_abs_err": 0.002142167710508805,
+        "y_min": 8.9e-05,
+        "y_max": 0.856394,
+        "dynamic_range": 0.856305,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86125520522133,
+        "beta": 0.017024955343768175,
+        "rmse": 0.0005415554018785511,
+        "max_abs_err": 0.0021415410076489477,
+        "y_min": 9.4e-05,
+        "y_max": 0.856396,
+        "dynamic_range": 0.856302,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86127959574286,
+        "beta": 0.017024999324365322,
+        "rmse": 0.0005413512525093755,
+        "max_abs_err": 0.0021368943682808367,
+        "y_min": 8.6e-05,
+        "y_max": 0.856391,
+        "dynamic_range": 0.856305,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86125190388607,
+        "beta": 0.01702479436512874,
+        "rmse": 0.0005410819212192772,
+        "max_abs_err": 0.0021323096425514138,
+        "y_min": 9.2e-05,
+        "y_max": 0.8564,
+        "dynamic_range": 0.8563080000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86123428812984,
+        "beta": 0.01702500823424228,
+        "rmse": 0.0005408668452645556,
+        "max_abs_err": 0.0021422395749526313,
+        "y_min": 9.3e-05,
+        "y_max": 0.856396,
+        "dynamic_range": 0.856303,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86126331399022,
+        "beta": 0.017024801043768165,
+        "rmse": 0.0005406627768659294,
+        "max_abs_err": 0.002140117706331199,
+        "y_min": 8.6e-05,
+        "y_max": 0.856397,
+        "dynamic_range": 0.8563109999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23567762656354,
+        "beta": 0.02069599141417269,
+        "rmse": 0.0006117353051143597,
+        "max_abs_err": 0.00319714445595054,
+        "y_min": 9e-05,
+        "y_max": 0.618044,
+        "dynamic_range": 0.617954,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      null,
+      {
+        "lambda": 119.23568129824419,
+        "beta": 0.020695688610282294,
+        "rmse": 0.0006114772122359127,
+        "max_abs_err": 0.003195296748958687,
+        "y_min": 0.0001,
+        "y_max": 0.618047,
+        "dynamic_range": 0.617947,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23566340438998,
+        "beta": 0.020695202991315016,
+        "rmse": 0.0006108325462419193,
+        "max_abs_err": 0.003184810751030387,
+        "y_min": 8.8e-05,
+        "y_max": 0.618063,
+        "dynamic_range": 0.617975,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23571208541682,
+        "beta": 0.020696141286375577,
+        "rmse": 0.0006103019092553878,
+        "max_abs_err": 0.0031849825199848913,
+        "y_min": 9.3e-05,
+        "y_max": 0.61805,
+        "dynamic_range": 0.617957,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23568964920022,
+        "beta": 0.02069521586784565,
+        "rmse": 0.000611997592616967,
+        "max_abs_err": 0.0031946921343651846,
+        "y_min": 9.2e-05,
+        "y_max": 0.618049,
+        "dynamic_range": 0.617957,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434577098308,
+        "beta": 0.020750757014991406,
+        "rmse": 0.0006756282010363574,
+        "max_abs_err": 0.0033362782795035573,
+        "y_min": 0.000229,
+        "y_max": 0.622404,
+        "dynamic_range": 0.6221749999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434554686176,
+        "beta": 0.02075072936060301,
+        "rmse": 0.0006755631141319918,
+        "max_abs_err": 0.003336474526144828,
+        "y_min": 0.000228,
+        "y_max": 0.622404,
+        "dynamic_range": 0.622176,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434721547937,
+        "beta": 0.020750781668344022,
+        "rmse": 0.0006755429773882528,
+        "max_abs_err": 0.0033359126394314487,
+        "y_min": 0.000228,
+        "y_max": 0.622404,
+        "dynamic_range": 0.622176,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2043475770755,
+        "beta": 0.02075082713620613,
+        "rmse": 0.0006755894574482182,
+        "max_abs_err": 0.0033355910392818267,
+        "y_min": 0.000229,
+        "y_max": 0.622404,
+        "dynamic_range": 0.6221749999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434657944358,
+        "beta": 0.020750837033517273,
+        "rmse": 0.0006755873874501039,
+        "max_abs_err": 0.0033356859323627752,
+        "y_min": 0.000229,
+        "y_max": 0.622404,
+        "dynamic_range": 0.6221749999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434577058009,
+        "beta": 0.020750797498184825,
+        "rmse": 0.0006755834265626753,
+        "max_abs_err": 0.003336041321350236,
+        "y_min": 0.000228,
+        "y_max": 0.622404,
+        "dynamic_range": 0.622176,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      }
+    ],
+    [
+      {
+        "lambda": 117.86125118659574,
+        "beta": 0.017024863203044444,
+        "rmse": 0.0005413702494712736,
+        "max_abs_err": 0.0021253868681831156,
+        "y_min": 9.4e-05,
+        "y_max": 0.856387,
+        "dynamic_range": 0.856293,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86122655961233,
+        "beta": 0.017025157179965816,
+        "rmse": 0.0005425621620507235,
+        "max_abs_err": 0.0021247599873365636,
+        "y_min": 9.2e-05,
+        "y_max": 0.856389,
+        "dynamic_range": 0.856297,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86125094992043,
+        "beta": 0.017025201172756098,
+        "rmse": 0.0005423385659708353,
+        "max_abs_err": 0.0021201132308703574,
+        "y_min": 9.6e-05,
+        "y_max": 0.856384,
+        "dynamic_range": 0.856288,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.8612241350763,
+        "beta": 0.01702499464796756,
+        "rmse": 0.0005421159332513884,
+        "max_abs_err": 0.002115616745751475,
+        "y_min": 8.9e-05,
+        "y_max": 0.856393,
+        "dynamic_range": 0.856304,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86120564206826,
+        "beta": 0.017025210073697016,
+        "rmse": 0.0005418889169530049,
+        "max_abs_err": 0.0021254584241648528,
+        "y_min": 9.5e-05,
+        "y_max": 0.856389,
+        "dynamic_range": 0.856294,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86123466832812,
+        "beta": 0.0170250028788629,
+        "rmse": 0.0005416722147691664,
+        "max_abs_err": 0.0021233367292942673,
+        "y_min": 8.9e-05,
+        "y_max": 0.85639,
+        "dynamic_range": 0.856301,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23567104737543,
+        "beta": 0.020696468227230518,
+        "rmse": 0.0006110086912800249,
+        "max_abs_err": 0.003201452984158082,
+        "y_min": 9e-05,
+        "y_max": 0.618038,
+        "dynamic_range": 0.6179479999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23568129824419,
+        "beta": 0.020695688610282294,
+        "rmse": 0.0006114772122359127,
+        "max_abs_err": 0.003195296748958687,
+        "y_min": 0.0001,
+        "y_max": 0.618047,
+        "dynamic_range": 0.617947,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      null,
+      {
+        "lambda": 119.23565682450739,
+        "beta": 0.020695679768453743,
+        "rmse": 0.000610114977017706,
+        "max_abs_err": 0.00318911938136468,
+        "y_min": 9.4e-05,
+        "y_max": 0.618057,
+        "dynamic_range": 0.6179629999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23570550724888,
+        "beta": 0.02069661812729316,
+        "rmse": 0.0006095631533980233,
+        "max_abs_err": 0.0031892908783298646,
+        "y_min": 9.5e-05,
+        "y_max": 0.618044,
+        "dynamic_range": 0.6179490000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23568306974818,
+        "beta": 0.02069569264248667,
+        "rmse": 0.000611253456759152,
+        "max_abs_err": 0.0031990008025509775,
+        "y_min": 9.3e-05,
+        "y_max": 0.618043,
+        "dynamic_range": 0.61795,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434426532147,
+        "beta": 0.020751283980322135,
+        "rmse": 0.0006749890131389559,
+        "max_abs_err": 0.0033394237518005188,
+        "y_min": 0.000225,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622173,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434403804784,
+        "beta": 0.020751256075450808,
+        "rmse": 0.0006749247507745788,
+        "max_abs_err": 0.003339621939502768,
+        "y_min": 0.000224,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622174,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434570673649,
+        "beta": 0.02075130838627729,
+        "rmse": 0.0006749044501844055,
+        "max_abs_err": 0.003339060043954678,
+        "y_min": 0.000224,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622174,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2043460683931,
+        "beta": 0.02075135385767005,
+        "rmse": 0.0006749519963437324,
+        "max_abs_err": 0.0033387384274945475,
+        "y_min": 0.000225,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622173,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434506756547,
+        "beta": 0.020751363502937846,
+        "rmse": 0.0006749504041429759,
+        "max_abs_err": 0.003338835284914632,
+        "y_min": 0.000225,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622173,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434426179347,
+        "beta": 0.02075132421458099,
+        "rmse": 0.0006749448156540186,
+        "max_abs_err": 0.003339188740791643,
+        "y_min": 0.000224,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622174,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      }
+    ],
+    [
+      {
+        "lambda": 117.86127237052915,
+        "beta": 0.017024806265434962,
+        "rmse": 0.0005407926710220577,
+        "max_abs_err": 0.0021257600852721825,
+        "y_min": 9e-05,
+        "y_max": 0.856394,
+        "dynamic_range": 0.856304,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86124774343932,
+        "beta": 0.01702510024788602,
+        "rmse": 0.0005419860199067611,
+        "max_abs_err": 0.0021251331833153086,
+        "y_min": 9.2e-05,
+        "y_max": 0.856396,
+        "dynamic_range": 0.8563040000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86127213401194,
+        "beta": 0.017025144228438694,
+        "rmse": 0.0005417760925378897,
+        "max_abs_err": 0.0021204865716923926,
+        "y_min": 9.3e-05,
+        "y_max": 0.856391,
+        "dynamic_range": 0.856298,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86124444217306,
+        "beta": 0.01702493926364484,
+        "rmse": 0.000541483417630828,
+        "max_abs_err": 0.002115901893384592,
+        "y_min": 9.5e-05,
+        "y_max": 0.8564,
+        "dynamic_range": 0.8563050000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.8612268262806,
+        "beta": 0.0170251531343415,
+        "rmse": 0.0005412971606330422,
+        "max_abs_err": 0.002125831774669809,
+        "y_min": 8.6e-05,
+        "y_max": 0.856396,
+        "dynamic_range": 0.85631,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86125585235742,
+        "beta": 0.017024945939910236,
+        "rmse": 0.0005411049956473993,
+        "max_abs_err": 0.002123710004390267,
+        "y_min": 8.7e-05,
+        "y_max": 0.856397,
+        "dynamic_range": 0.85631,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23565315261007,
+        "beta": 0.02069598257631531,
+        "rmse": 0.0006103935302301061,
+        "max_abs_err": 0.003190967046488802,
+        "y_min": 8.7e-05,
+        "y_max": 0.618054,
+        "dynamic_range": 0.617967,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23566340438998,
+        "beta": 0.020695202991315016,
+        "rmse": 0.0006108325462419193,
+        "max_abs_err": 0.003184810751030387,
+        "y_min": 8.8e-05,
+        "y_max": 0.618063,
+        "dynamic_range": 0.617975,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23565682450739,
+        "beta": 0.020695679768453743,
+        "rmse": 0.000610114977017706,
+        "max_abs_err": 0.00318911938136468,
+        "y_min": 9.4e-05,
+        "y_max": 0.618057,
+        "dynamic_range": 0.6179629999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      null,
+      {
+        "lambda": 119.2356876113345,
+        "beta": 0.020696132453225765,
+        "rmse": 0.0006089360888416818,
+        "max_abs_err": 0.0031788050913891253,
+        "y_min": 8.8e-05,
+        "y_max": 0.61806,
+        "dynamic_range": 0.6179720000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23566517564836,
+        "beta": 0.020695207016170364,
+        "rmse": 0.0006106301612648448,
+        "max_abs_err": 0.0031885148774573047,
+        "y_min": 8.6e-05,
+        "y_max": 0.618059,
+        "dynamic_range": 0.617973,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20432144258362,
+        "beta": 0.020750751106298544,
+        "rmse": 0.000674028633995855,
+        "max_abs_err": 0.003330040040052884,
+        "y_min": 0.000217,
+        "y_max": 0.622414,
+        "dynamic_range": 0.622197,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20432121535005,
+        "beta": 0.020750723202272756,
+        "rmse": 0.0006739648854731795,
+        "max_abs_err": 0.0033302382295669064,
+        "y_min": 0.000216,
+        "y_max": 0.622414,
+        "dynamic_range": 0.622198,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20432288078702,
+        "beta": 0.02075077526101377,
+        "rmse": 0.000673944555820104,
+        "max_abs_err": 0.003329678280103665,
+        "y_min": 0.000216,
+        "y_max": 0.622414,
+        "dynamic_range": 0.622198,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20432324550205,
+        "beta": 0.02075082097969334,
+        "rmse": 0.0006739893762486598,
+        "max_abs_err": 0.00332935472628737,
+        "y_min": 0.000217,
+        "y_max": 0.622414,
+        "dynamic_range": 0.622197,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20432224786816,
+        "beta": 0.020750830877142107,
+        "rmse": 0.000673988911179898,
+        "max_abs_err": 0.0033294496168178034,
+        "y_min": 0.000217,
+        "y_max": 0.622414,
+        "dynamic_range": 0.622197,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2043214421572,
+        "beta": 0.020750791590291313,
+        "rmse": 0.0006739833692022262,
+        "max_abs_err": 0.0033298030741680806,
+        "y_min": 0.000216,
+        "y_max": 0.622414,
+        "dynamic_range": 0.622198,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      }
+    ],
+    [
+      {
+        "lambda": 117.86126696862212,
+        "beta": 0.017025273165580505,
+        "rmse": 0.0005417251404193353,
+        "max_abs_err": 0.002135459345334892,
+        "y_min": 9.5e-05,
+        "y_max": 0.856391,
+        "dynamic_range": 0.8562960000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86124234123405,
+        "beta": 0.017025567156094157,
+        "rmse": 0.000542945149071087,
+        "max_abs_err": 0.002134832272859405,
+        "y_min": 8.8e-05,
+        "y_max": 0.856393,
+        "dynamic_range": 0.856305,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86126673174721,
+        "beta": 0.017025611147301566,
+        "rmse": 0.0005427096716256657,
+        "max_abs_err": 0.0021301855759362914,
+        "y_min": 9.3e-05,
+        "y_max": 0.856388,
+        "dynamic_range": 0.856295,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86123903959356,
+        "beta": 0.017025406169141,
+        "rmse": 0.0005424389689224635,
+        "max_abs_err": 0.0021256009767457035,
+        "y_min": 9.3e-05,
+        "y_max": 0.856397,
+        "dynamic_range": 0.856304,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86122142340058,
+        "beta": 0.017025620044456943,
+        "rmse": 0.000542251216993584,
+        "max_abs_err": 0.0021355307437822546,
+        "y_min": 9.2e-05,
+        "y_max": 0.856393,
+        "dynamic_range": 0.856301,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86125044995255,
+        "beta": 0.017025412841532177,
+        "rmse": 0.0005420450400553429,
+        "max_abs_err": 0.00213340917486797,
+        "y_min": 9.1e-05,
+        "y_max": 0.856394,
+        "dynamic_range": 0.856303,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23570183567065,
+        "beta": 0.020696920943487764,
+        "rmse": 0.0006098311059588369,
+        "max_abs_err": 0.0031911386746997783,
+        "y_min": 9.4e-05,
+        "y_max": 0.618041,
+        "dynamic_range": 0.6179469999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23571208541682,
+        "beta": 0.020696141286375577,
+        "rmse": 0.0006103019092553878,
+        "max_abs_err": 0.0031849825199848913,
+        "y_min": 9.3e-05,
+        "y_max": 0.61805,
+        "dynamic_range": 0.617957,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23570550724888,
+        "beta": 0.02069661812729316,
+        "rmse": 0.0006095631533980233,
+        "max_abs_err": 0.0031892908783298646,
+        "y_min": 9.5e-05,
+        "y_max": 0.618044,
+        "dynamic_range": 0.6179490000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2356876113345,
+        "beta": 0.020696132453225765,
+        "rmse": 0.0006089360888416818,
+        "max_abs_err": 0.0031788050913891253,
+        "y_min": 8.8e-05,
+        "y_max": 0.61806,
+        "dynamic_range": 0.6179720000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      null,
+      {
+        "lambda": 119.23571385711254,
+        "beta": 0.020696145324388404,
+        "rmse": 0.0006100793392726137,
+        "max_abs_err": 0.0031886865172797707,
+        "y_min": 8.9e-05,
+        "y_max": 0.618046,
+        "dynamic_range": 0.617957,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20437432647549,
+        "beta": 0.020751751630908435,
+        "rmse": 0.0006739420508828053,
+        "max_abs_err": 0.0033320806920542623,
+        "y_min": 0.000214,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622184,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20437410232685,
+        "beta": 0.02075172397670617,
+        "rmse": 0.0006738784780865539,
+        "max_abs_err": 0.0033322769204877645,
+        "y_min": 0.000213,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622185,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20437576794572,
+        "beta": 0.020751776037968857,
+        "rmse": 0.00067385774692372,
+        "max_abs_err": 0.003331716983925981,
+        "y_min": 0.000213,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622185,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20437612967908,
+        "beta": 0.020751821511782145,
+        "rmse": 0.0006739043511673792,
+        "max_abs_err": 0.0033313953628931747,
+        "y_min": 0.000214,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622184,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2043751319906,
+        "beta": 0.020751831408260625,
+        "rmse": 0.000673902311647009,
+        "max_abs_err": 0.0033314902706114147,
+        "y_min": 0.000214,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622184,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2043743293294,
+        "beta": 0.020751792370122184,
+        "rmse": 0.0006738983342449008,
+        "max_abs_err": 0.00333184176542356,
+        "y_min": 0.000213,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622185,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      }
+    ],
+    [
+      {
+        "lambda": 117.86128302887417,
+        "beta": 0.017024514700065687,
+        "rmse": 0.000541520915141914,
+        "max_abs_err": 0.002137264305829653,
+        "y_min": 8.4e-05,
+        "y_max": 0.856393,
+        "dynamic_range": 0.856309,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86125840209515,
+        "beta": 0.017024808687620446,
+        "rmse": 0.0005427135116370859,
+        "max_abs_err": 0.0021366374106471936,
+        "y_min": 8.7e-05,
+        "y_max": 0.856395,
+        "dynamic_range": 0.8563080000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86128279252536,
+        "beta": 0.017024852663434696,
+        "rmse": 0.0005424766758584595,
+        "max_abs_err": 0.0021319908058387155,
+        "y_min": 0.0001,
+        "y_max": 0.85639,
+        "dynamic_range": 0.85629,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86125510088075,
+        "beta": 0.01702464771044629,
+        "rmse": 0.0005422215928673125,
+        "max_abs_err": 0.002127406039326152,
+        "y_min": 9.5e-05,
+        "y_max": 0.856399,
+        "dynamic_range": 0.8563040000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86123748534358,
+        "beta": 0.017024861547836348,
+        "rmse": 0.0005420384938307569,
+        "max_abs_err": 0.002137336401204601,
+        "y_min": 9e-05,
+        "y_max": 0.856395,
+        "dynamic_range": 0.856305,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 117.86126651092657,
+        "beta": 0.017024654388023985,
+        "rmse": 0.0005418156617102641,
+        "max_abs_err": 0.0021352141032766198,
+        "y_min": 9.2e-05,
+        "y_max": 0.856396,
+        "dynamic_range": 0.8563040000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23567939823879,
+        "beta": 0.020695995451534617,
+        "rmse": 0.0006115076662295904,
+        "max_abs_err": 0.0032008484581587116,
+        "y_min": 8.6e-05,
+        "y_max": 0.61804,
+        "dynamic_range": 0.617954,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23568964920022,
+        "beta": 0.02069521586784565,
+        "rmse": 0.000611997592616967,
+        "max_abs_err": 0.0031946921343651846,
+        "y_min": 9.2e-05,
+        "y_max": 0.618049,
+        "dynamic_range": 0.617957,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23568306974818,
+        "beta": 0.02069569264248667,
+        "rmse": 0.000611253456759152,
+        "max_abs_err": 0.0031990008025509775,
+        "y_min": 9.3e-05,
+        "y_max": 0.618043,
+        "dynamic_range": 0.61795,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23566517564836,
+        "beta": 0.020695207016170364,
+        "rmse": 0.0006106301612648448,
+        "max_abs_err": 0.0031885148774573047,
+        "y_min": 8.6e-05,
+        "y_max": 0.618059,
+        "dynamic_range": 0.617973,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.23571385711254,
+        "beta": 0.020696145324388404,
+        "rmse": 0.0006100793392726137,
+        "max_abs_err": 0.0031886865172797707,
+        "y_min": 8.9e-05,
+        "y_max": 0.618046,
+        "dynamic_range": 0.617957,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      null,
+      {
+        "lambda": 119.20435618992474,
+        "beta": 0.020750818022925263,
+        "rmse": 0.0006754271644125516,
+        "max_abs_err": 0.0033403248878280944,
+        "y_min": 0.000208,
+        "y_max": 0.622398,
+        "dynamic_range": 0.62219,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20435596263884,
+        "beta": 0.02075079011862382,
+        "rmse": 0.0006753631678376176,
+        "max_abs_err": 0.003340523079602642,
+        "y_min": 0.000207,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622191,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20435763130466,
+        "beta": 0.02075084242733051,
+        "rmse": 0.0006753421916509491,
+        "max_abs_err": 0.003339961185524598,
+        "y_min": 0.000207,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622191,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20435799293928,
+        "beta": 0.020750887896159854,
+        "rmse": 0.0006753889090880527,
+        "max_abs_err": 0.003339639578494591,
+        "y_min": 0.000208,
+        "y_max": 0.622398,
+        "dynamic_range": 0.62219,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20435699531774,
+        "beta": 0.020750897793696266,
+        "rmse": 0.0006753864124456905,
+        "max_abs_err": 0.0033397344694604536,
+        "y_min": 0.000208,
+        "y_max": 0.622398,
+        "dynamic_range": 0.62219,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20435618955236,
+        "beta": 0.02075085850692211,
+        "rmse": 0.0006753821611625692,
+        "max_abs_err": 0.0033400879244156467,
+        "y_min": 0.000207,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622191,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      }
+    ],
+    [
+      {
+        "lambda": 119.20459117130522,
+        "beta": 0.020720606340937864,
+        "rmse": 0.0006281831667328869,
+        "max_abs_err": 0.0028154020123943857,
+        "y_min": 0.00022,
+        "y_max": 0.623064,
+        "dynamic_range": 0.622844,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20457225990764,
+        "beta": 0.02072143052092208,
+        "rmse": 0.0006285340802929983,
+        "max_abs_err": 0.002819465848069247,
+        "y_min": 0.000224,
+        "y_max": 0.623058,
+        "dynamic_range": 0.622834,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20461323735108,
+        "beta": 0.020721310474671188,
+        "rmse": 0.0006271739566430485,
+        "max_abs_err": 0.002819884367544545,
+        "y_min": 0.000223,
+        "y_max": 0.623052,
+        "dynamic_range": 0.6228290000000001,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20459098668931,
+        "beta": 0.02072140080195201,
+        "rmse": 0.0006282455650641726,
+        "max_abs_err": 0.0028117675516418084,
+        "y_min": 0.000229,
+        "y_max": 0.623063,
+        "dynamic_range": 0.622834,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20455467504341,
+        "beta": 0.02072135775375282,
+        "rmse": 0.0006286237561396392,
+        "max_abs_err": 0.0028195904653475212,
+        "y_min": 0.000222,
+        "y_max": 0.623061,
+        "dynamic_range": 0.6228389999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20458516843645,
+        "beta": 0.020721167656848775,
+        "rmse": 0.0006277527420722284,
+        "max_abs_err": 0.0028200284104202833,
+        "y_min": 0.00022,
+        "y_max": 0.623057,
+        "dynamic_range": 0.622837,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20433522077548,
+        "beta": 0.020751528503645204,
+        "rmse": 0.0006747970397050961,
+        "max_abs_err": 0.003342377802831975,
+        "y_min": 0.000229,
+        "y_max": 0.622395,
+        "dynamic_range": 0.622166,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434577098308,
+        "beta": 0.020750757014991406,
+        "rmse": 0.0006756282010363574,
+        "max_abs_err": 0.0033362782795035573,
+        "y_min": 0.000229,
+        "y_max": 0.622404,
+        "dynamic_range": 0.6221749999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434426532147,
+        "beta": 0.020751283980322135,
+        "rmse": 0.0006749890131389559,
+        "max_abs_err": 0.0033394237518005188,
+        "y_min": 0.000225,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622173,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20432144258362,
+        "beta": 0.020750751106298544,
+        "rmse": 0.000674028633995855,
+        "max_abs_err": 0.003330040040052884,
+        "y_min": 0.000217,
+        "y_max": 0.622414,
+        "dynamic_range": 0.622197,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20437432647549,
+        "beta": 0.020751751630908435,
+        "rmse": 0.0006739420508828053,
+        "max_abs_err": 0.0033320806920542623,
+        "y_min": 0.000214,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622184,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20435618992474,
+        "beta": 0.020750818022925263,
+        "rmse": 0.0006754271644125516,
+        "max_abs_err": 0.0033403248878280944,
+        "y_min": 0.000208,
+        "y_max": 0.622398,
+        "dynamic_range": 0.62219,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      null,
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 3e-06,
+        "dynamic_range": 3e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 3e-06,
+        "dynamic_range": 3e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 4e-06,
+        "dynamic_range": 4e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 3e-06,
+        "dynamic_range": 3e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 2e-06,
+        "dynamic_range": 2e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      }
+    ],
+    [
+      {
+        "lambda": 119.20459163545402,
+        "beta": 0.020720592122677375,
+        "rmse": 0.0006281224176096041,
+        "max_abs_err": 0.0028154142603314947,
+        "y_min": 0.000219,
+        "y_max": 0.623064,
+        "dynamic_range": 0.622845,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20457272408927,
+        "beta": 0.020721416302654908,
+        "rmse": 0.0006284731541203639,
+        "max_abs_err": 0.0028194780891989124,
+        "y_min": 0.000223,
+        "y_max": 0.623058,
+        "dynamic_range": 0.622835,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20461370149735,
+        "beta": 0.020721296255773396,
+        "rmse": 0.0006271124504029291,
+        "max_abs_err": 0.0028198966141149695,
+        "y_min": 0.000222,
+        "y_max": 0.623052,
+        "dynamic_range": 0.62283,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20459145085759,
+        "beta": 0.020721386583477573,
+        "rmse": 0.0006281864904413311,
+        "max_abs_err": 0.0028117797942445177,
+        "y_min": 0.000228,
+        "y_max": 0.623063,
+        "dynamic_range": 0.622835,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2045551392315,
+        "beta": 0.0207213435355925,
+        "rmse": 0.0006285631808976743,
+        "max_abs_err": 0.0028196027070138685,
+        "y_min": 0.000221,
+        "y_max": 0.623061,
+        "dynamic_range": 0.62284,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20458563260685,
+        "beta": 0.02072115343857364,
+        "rmse": 0.0006276936676693592,
+        "max_abs_err": 0.002820040653194189,
+        "y_min": 0.000219,
+        "y_max": 0.623057,
+        "dynamic_range": 0.622838,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20433499039126,
+        "beta": 0.020751500349339345,
+        "rmse": 0.0006747332405695498,
+        "max_abs_err": 0.0033425779250002563,
+        "y_min": 0.000228,
+        "y_max": 0.622395,
+        "dynamic_range": 0.622167,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434554686176,
+        "beta": 0.02075072936060301,
+        "rmse": 0.0006755631141319918,
+        "max_abs_err": 0.003336474526144828,
+        "y_min": 0.000228,
+        "y_max": 0.622404,
+        "dynamic_range": 0.622176,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434403804784,
+        "beta": 0.020751256075450808,
+        "rmse": 0.0006749247507745788,
+        "max_abs_err": 0.003339621939502768,
+        "y_min": 0.000224,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622174,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20432121535005,
+        "beta": 0.020750723202272756,
+        "rmse": 0.0006739648854731795,
+        "max_abs_err": 0.0033302382295669064,
+        "y_min": 0.000216,
+        "y_max": 0.622414,
+        "dynamic_range": 0.622198,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20437410232685,
+        "beta": 0.02075172397670617,
+        "rmse": 0.0006738784780865539,
+        "max_abs_err": 0.0033322769204877645,
+        "y_min": 0.000213,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622185,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20435596263884,
+        "beta": 0.02075079011862382,
+        "rmse": 0.0006753631678376176,
+        "max_abs_err": 0.003340523079602642,
+        "y_min": 0.000207,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622191,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 3e-06,
+        "dynamic_range": 3e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      null,
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 2e-06,
+        "dynamic_range": 2e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 4e-06,
+        "dynamic_range": 4e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 4e-06,
+        "dynamic_range": 4e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 3e-06,
+        "dynamic_range": 3e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      }
+    ],
+    [
+      {
+        "lambda": 119.2045917951072,
+        "beta": 0.020720614602090532,
+        "rmse": 0.0006280972005059362,
+        "max_abs_err": 0.002815257829450024,
+        "y_min": 0.000219,
+        "y_max": 0.623064,
+        "dynamic_range": 0.622845,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20457288375705,
+        "beta": 0.020721438783931657,
+        "rmse": 0.0006284472503884863,
+        "max_abs_err": 0.0028193216531883225,
+        "y_min": 0.000223,
+        "y_max": 0.623058,
+        "dynamic_range": 0.622835,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2046138612044,
+        "beta": 0.020721318737401448,
+        "rmse": 0.0006270887488065223,
+        "max_abs_err": 0.0028197401744591843,
+        "y_min": 0.000222,
+        "y_max": 0.623052,
+        "dynamic_range": 0.62283,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20459161053779,
+        "beta": 0.020721409064753747,
+        "rmse": 0.0006281600685395525,
+        "max_abs_err": 0.0028116233586988892,
+        "y_min": 0.000228,
+        "y_max": 0.623063,
+        "dynamic_range": 0.622835,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20455529887731,
+        "beta": 0.020721366016515697,
+        "rmse": 0.0006285371287612846,
+        "max_abs_err": 0.002819446272931292,
+        "y_min": 0.000221,
+        "y_max": 0.623061,
+        "dynamic_range": 0.62284,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2045857922724,
+        "beta": 0.020721175919234208,
+        "rmse": 0.000627668944501936,
+        "max_abs_err": 0.0028198842195894525,
+        "y_min": 0.000219,
+        "y_max": 0.623057,
+        "dynamic_range": 0.622838,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20433666219242,
+        "beta": 0.020751552909855562,
+        "rmse": 0.0006747127536130026,
+        "max_abs_err": 0.0033420140975257695,
+        "y_min": 0.000228,
+        "y_max": 0.622395,
+        "dynamic_range": 0.622167,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434721547937,
+        "beta": 0.020750781668344022,
+        "rmse": 0.0006755429773882528,
+        "max_abs_err": 0.0033359126394314487,
+        "y_min": 0.000228,
+        "y_max": 0.622404,
+        "dynamic_range": 0.622176,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434570673649,
+        "beta": 0.02075130838627729,
+        "rmse": 0.0006749044501844055,
+        "max_abs_err": 0.003339060043954678,
+        "y_min": 0.000224,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622174,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20432288078702,
+        "beta": 0.02075077526101377,
+        "rmse": 0.000673944555820104,
+        "max_abs_err": 0.003329678280103665,
+        "y_min": 0.000216,
+        "y_max": 0.622414,
+        "dynamic_range": 0.622198,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20437576794572,
+        "beta": 0.020751776037968857,
+        "rmse": 0.00067385774692372,
+        "max_abs_err": 0.003331716983925981,
+        "y_min": 0.000213,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622185,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20435763130466,
+        "beta": 0.02075084242733051,
+        "rmse": 0.0006753421916509491,
+        "max_abs_err": 0.003339961185524598,
+        "y_min": 0.000207,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622191,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 3e-06,
+        "dynamic_range": 3e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 2e-06,
+        "dynamic_range": 2e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      null,
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 4e-06,
+        "dynamic_range": 4e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 3e-06,
+        "dynamic_range": 3e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 2e-06,
+        "dynamic_range": 2e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      }
+    ],
+    [
+      {
+        "lambda": 119.20459018864818,
+        "beta": 0.020720637119904045,
+        "rmse": 0.0006281054337955254,
+        "max_abs_err": 0.0028143721071480776,
+        "y_min": 0.00022,
+        "y_max": 0.623065,
+        "dynamic_range": 0.622845,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20457127728014,
+        "beta": 0.020721461304625894,
+        "rmse": 0.0006284578477975776,
+        "max_abs_err": 0.002818435914502704,
+        "y_min": 0.000224,
+        "y_max": 0.623059,
+        "dynamic_range": 0.622835,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20461225476006,
+        "beta": 0.020721341258243355,
+        "rmse": 0.0006270953296504748,
+        "max_abs_err": 0.0028188544370918445,
+        "y_min": 0.000223,
+        "y_max": 0.623053,
+        "dynamic_range": 0.62283,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20459000406171,
+        "beta": 0.020721431585302555,
+        "rmse": 0.0006281694135065173,
+        "max_abs_err": 0.0028107376240459336,
+        "y_min": 0.000229,
+        "y_max": 0.623064,
+        "dynamic_range": 0.6228349999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20455369238731,
+        "beta": 0.02072138853688256,
+        "rmse": 0.0006285474354432162,
+        "max_abs_err": 0.0028185605349002607,
+        "y_min": 0.000222,
+        "y_max": 0.623062,
+        "dynamic_range": 0.62284,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2045841857958,
+        "beta": 0.02072119843887977,
+        "rmse": 0.0006276746425383748,
+        "max_abs_err": 0.002818998488944624,
+        "y_min": 0.00022,
+        "y_max": 0.623058,
+        "dynamic_range": 0.622838,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2043370238288,
+        "beta": 0.020751598381388164,
+        "rmse": 0.0006747593949306604,
+        "max_abs_err": 0.003341692487222714,
+        "y_min": 0.000229,
+        "y_max": 0.622395,
+        "dynamic_range": 0.622166,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2043475770755,
+        "beta": 0.02075082713620613,
+        "rmse": 0.0006755894574482182,
+        "max_abs_err": 0.0033355910392818267,
+        "y_min": 0.000229,
+        "y_max": 0.622404,
+        "dynamic_range": 0.6221749999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2043460683931,
+        "beta": 0.02075135385767005,
+        "rmse": 0.0006749519963437324,
+        "max_abs_err": 0.0033387384274945475,
+        "y_min": 0.000225,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622173,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20432324550205,
+        "beta": 0.02075082097969334,
+        "rmse": 0.0006739893762486598,
+        "max_abs_err": 0.00332935472628737,
+        "y_min": 0.000217,
+        "y_max": 0.622414,
+        "dynamic_range": 0.622197,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20437612967908,
+        "beta": 0.020751821511782145,
+        "rmse": 0.0006739043511673792,
+        "max_abs_err": 0.0033313953628931747,
+        "y_min": 0.000214,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622184,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20435799293928,
+        "beta": 0.020750887896159854,
+        "rmse": 0.0006753889090880527,
+        "max_abs_err": 0.003339639578494591,
+        "y_min": 0.000208,
+        "y_max": 0.622398,
+        "dynamic_range": 0.62219,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 4e-06,
+        "dynamic_range": 4e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 4e-06,
+        "dynamic_range": 4e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 4e-06,
+        "dynamic_range": 4e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      null,
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 4e-06,
+        "dynamic_range": 4e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 6e-06,
+        "dynamic_range": 6e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      }
+    ],
+    [
+      {
+        "lambda": 119.20458816936721,
+        "beta": 0.020720620645367963,
+        "rmse": 0.0006280128392395403,
+        "max_abs_err": 0.0028137785730710796,
+        "y_min": 0.00022,
+        "y_max": 0.623066,
+        "dynamic_range": 0.622846,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20456925790674,
+        "beta": 0.02072144482840317,
+        "rmse": 0.0006283661530799391,
+        "max_abs_err": 0.0028178423875286907,
+        "y_min": 0.000224,
+        "y_max": 0.62306,
+        "dynamic_range": 0.622836,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20461023536897,
+        "beta": 0.020721324782000845,
+        "rmse": 0.0006270030016775793,
+        "max_abs_err": 0.0028182609126709,
+        "y_min": 0.000223,
+        "y_max": 0.623054,
+        "dynamic_range": 0.622831,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20458798468546,
+        "beta": 0.020721415109225063,
+        "rmse": 0.0006280773039202152,
+        "max_abs_err": 0.0028101440959756863,
+        "y_min": 0.000229,
+        "y_max": 0.623065,
+        "dynamic_range": 0.622836,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20455167305067,
+        "beta": 0.020721372061068364,
+        "rmse": 0.0006284557779270186,
+        "max_abs_err": 0.0028179670027773662,
+        "y_min": 0.000222,
+        "y_max": 0.623063,
+        "dynamic_range": 0.622841,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2045821664569,
+        "beta": 0.02072118196336971,
+        "rmse": 0.0006275835854408903,
+        "max_abs_err": 0.0028184049574198067,
+        "y_min": 0.00022,
+        "y_max": 0.623059,
+        "dynamic_range": 0.622839,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20433602612376,
+        "beta": 0.0207516082772047,
+        "rmse": 0.0006747572147940702,
+        "max_abs_err": 0.0033417873983498936,
+        "y_min": 0.000229,
+        "y_max": 0.622395,
+        "dynamic_range": 0.622166,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434657944358,
+        "beta": 0.020750837033517273,
+        "rmse": 0.0006755873874501039,
+        "max_abs_err": 0.0033356859323627752,
+        "y_min": 0.000229,
+        "y_max": 0.622404,
+        "dynamic_range": 0.6221749999999999,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434506756547,
+        "beta": 0.020751363502937846,
+        "rmse": 0.0006749504041429759,
+        "max_abs_err": 0.003338835284914632,
+        "y_min": 0.000225,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622173,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20432224786816,
+        "beta": 0.020750830877142107,
+        "rmse": 0.000673988911179898,
+        "max_abs_err": 0.0033294496168178034,
+        "y_min": 0.000217,
+        "y_max": 0.622414,
+        "dynamic_range": 0.622197,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2043751319906,
+        "beta": 0.020751831408260625,
+        "rmse": 0.000673902311647009,
+        "max_abs_err": 0.0033314902706114147,
+        "y_min": 0.000214,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622184,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20435699531774,
+        "beta": 0.020750897793696266,
+        "rmse": 0.0006753864124456905,
+        "max_abs_err": 0.0033397344694604536,
+        "y_min": 0.000208,
+        "y_max": 0.622398,
+        "dynamic_range": 0.62219,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 3e-06,
+        "dynamic_range": 3e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 4e-06,
+        "dynamic_range": 4e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 3e-06,
+        "dynamic_range": 3e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 4e-06,
+        "dynamic_range": 4e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      null,
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 5e-06,
+        "dynamic_range": 5e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      }
+    ],
+    [
+      {
+        "lambda": 119.20459157668135,
+        "beta": 0.020720629507318535,
+        "rmse": 0.0006281424282399041,
+        "max_abs_err": 0.0028152038540186775,
+        "y_min": 0.000219,
+        "y_max": 0.623064,
+        "dynamic_range": 0.622845,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20457266529337,
+        "beta": 0.020721453688816987,
+        "rmse": 0.0006284933038051943,
+        "max_abs_err": 0.002819267689033622,
+        "y_min": 0.000223,
+        "y_max": 0.623058,
+        "dynamic_range": 0.622835,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20461364278157,
+        "beta": 0.020721333642989195,
+        "rmse": 0.0006271326975802289,
+        "max_abs_err": 0.0028196862033437187,
+        "y_min": 0.000222,
+        "y_max": 0.623052,
+        "dynamic_range": 0.62283,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20459139208644,
+        "beta": 0.020721423969794543,
+        "rmse": 0.000628204827194161,
+        "max_abs_err": 0.0028115693934716024,
+        "y_min": 0.000228,
+        "y_max": 0.623063,
+        "dynamic_range": 0.622835,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2045550804015,
+        "beta": 0.020721380921248162,
+        "rmse": 0.0006285832386569902,
+        "max_abs_err": 0.002819392309231117,
+        "y_min": 0.000221,
+        "y_max": 0.623061,
+        "dynamic_range": 0.62284,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20458557382463,
+        "beta": 0.020721190824262232,
+        "rmse": 0.0006277140578873119,
+        "max_abs_err": 0.002819830251754807,
+        "y_min": 0.000219,
+        "y_max": 0.623057,
+        "dynamic_range": 0.622838,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20433522038186,
+        "beta": 0.020751568989246752,
+        "rmse": 0.0006747528624157384,
+        "max_abs_err": 0.0033421408430396315,
+        "y_min": 0.000228,
+        "y_max": 0.622395,
+        "dynamic_range": 0.622167,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434577058009,
+        "beta": 0.020750797498184825,
+        "rmse": 0.0006755834265626753,
+        "max_abs_err": 0.003336041321350236,
+        "y_min": 0.000228,
+        "y_max": 0.622404,
+        "dynamic_range": 0.622176,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20434426179347,
+        "beta": 0.02075132421458099,
+        "rmse": 0.0006749448156540186,
+        "max_abs_err": 0.003339188740791643,
+        "y_min": 0.000224,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622174,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2043214421572,
+        "beta": 0.020750791590291313,
+        "rmse": 0.0006739833692022262,
+        "max_abs_err": 0.0033298030741680806,
+        "y_min": 0.000216,
+        "y_max": 0.622414,
+        "dynamic_range": 0.622198,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.2043743293294,
+        "beta": 0.020751792370122184,
+        "rmse": 0.0006738983342449008,
+        "max_abs_err": 0.00333184176542356,
+        "y_min": 0.000213,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622185,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": 119.20435618955236,
+        "beta": 0.02075085850692211,
+        "rmse": 0.0006753821611625692,
+        "max_abs_err": 0.0033400879244156467,
+        "y_min": 0.000207,
+        "y_max": 0.622398,
+        "dynamic_range": 0.622191,
+        "status": "accepted",
+        "accepted": true,
+        "flags": [
+          "limited_range"
+        ],
+        "solver": "converged"
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 2e-06,
+        "dynamic_range": 2e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 3e-06,
+        "dynamic_range": 3e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 2e-06,
+        "dynamic_range": 2e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 6e-06,
+        "dynamic_range": 6e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      {
+        "lambda": null,
+        "beta": null,
+        "rmse": null,
+        "max_abs_err": null,
+        "y_min": 0.0,
+        "y_max": 5e-06,
+        "dynamic_range": 5e-06,
+        "status": "insufficient_variation",
+        "accepted": false,
+        "flags": [],
+        "solver": null
+      },
+      null
+    ]
+  ],
+  "counts": {
+    "pairs": 153,
+    "accepted": 138,
+    "by_status": {
+      "accepted": 138,
+      "insufficient_variation": 15
+    }
+  },
+  "run": "SLD_benchmark1",
+  "source": {
+    "pairwise_file": "pairwise_s4_connectivity_p100_bare.json",
+    "pairwise_sha256": "72ab11f924ecc286403bd7772d77a406ac8323bef9c5ab10fc96a51e42967398",
+    "curve_file": "curve_s4_connectivity_p100_bare.json",
+    "curve_sha256": "d9e71791d02bfa8f3f0cd28a9a213eb17043f3e8cc5dacb1391205e78a3e98b2"
+  },
+  "review_stamp": "ed8474ac3e581d3f",
+  "fitted_at": "2026-10-30T00:13:31+00:00"
+}

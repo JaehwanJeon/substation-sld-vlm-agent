@@ -1,0 +1,394 @@
+{
+ "experiment": "Case 1 (SLD_benchmark1) grid x tools factorial, claude-sonnet-5, one run per cell",
+ "generated_utc": "2026-11-06T22:43:40Z",
+ "experiment_folder": "cases/benchmark1/analysis/factorial_grid_tools_sonnet5_20261106",
+ "execution": {
+  "status": "finished",
+  "protected_unchanged": true,
+  "source_unchanged": true,
+  "calls_cost_unknown": 0,
+  "manifest_sha256": "8d2baf03106292a41ad775c343ed3447e077c97d1afa7fab06e40edfb04658c6",
+  "manifest_sha256_now": "8d2baf03106292a41ad775c343ed3447e077c97d1afa7fab06e40edfb04658c6",
+  "order": [
+   "notools_grid",
+   "notools_nogrid",
+   "tools_grid",
+   "tools_nogrid"
+  ],
+  "controller_wall_seconds": 3467.4,
+  "retries_or_reruns": 0,
+  "further_inference": "none authorized"
+ },
+ "settings_verified_per_request": {
+  "model": "claude-sonnet-5",
+  "max_tokens": 64000,
+  "thinking": {
+   "type": "adaptive",
+   "display": "summarized"
+  },
+  "timeout_s": 3600,
+  "sdk_max_retries": 0,
+  "max_calls_cap": 80,
+  "inputs": "system prompt, kickoff, first image, tool definitions, scope and drawing identical to factorial_grid_tools_20261105 (Opus 5) by hash"
+ },
+ "cells": {
+  "notools_grid": {
+   "run": "factorial_benchmark1_sonnet5_notools_grid_20261106",
+   "display_title": "B1 · Sonnet 5 · Grid ON · Tools OFF",
+   "outcome": "network read",
+   "exit": "deliverable",
+   "calls": 1,
+   "errors": 0,
+   "stop_reasons": {
+    "end_turn": 1
+   },
+   "served": [
+    "claude-sonnet-5"
+   ],
+   "service_tier": [
+    "standard"
+   ],
+   "inference_geo": [
+    "global"
+   ],
+   "speed": [
+    "standard"
+   ],
+   "tokens": {
+    "input_uncached": 3262,
+    "cache_read": 0,
+    "cache_write_5m": 0,
+    "cache_write_1h": 0,
+    "output": 42544,
+    "thinking_in_output": 37367
+   },
+   "max_prompt_tokens_per_call": 3262,
+   "max_output_tokens_per_call": 42544,
+   "estimated_usd": 0.432,
+   "seconds": {
+    "controller_process_wall": 474.7,
+    "usage_json_seconds_total": 473.5,
+    "sum_api_call_time": 473.5
+   },
+   "inputs_preserved": true,
+   "sdk_max_retries": 0,
+   "grid_images": {
+    "drawn": 1,
+    "skipped": 0
+   },
+   "network": {
+    "nodes": 70,
+    "edges": 72,
+    "kinds": {
+     "breaker": 19,
+     "bus": 6,
+     "disconnect": 19,
+     "junction": 3,
+     "terminal": 21,
+     "transformer": 2
+    },
+    "duplicate_ids": 0,
+    "dangling_edges": 0,
+    "self_loops": 0,
+    "duplicate_edges": 0,
+    "xy_missing_or_outside": 0,
+    "isolated_nodes": 0,
+    "connected_components": 1,
+    "network_json_sha256": "0585522c5be1214550a46df6354fb9109dca09aeae6e905a719059c692fd2ff5"
+   },
+   "parse_report": {
+    "ok": true,
+    "stop": "end_turn",
+    "found_in": "fenced block",
+    "nodes": 70,
+    "edges": 72,
+    "problems": 0,
+    "coordinate_problems": 0
+   }
+  },
+  "notools_nogrid": {
+   "run": "factorial_benchmark1_sonnet5_notools_nogrid_20261106",
+   "display_title": "B1 · Sonnet 5 · Grid OFF · Tools OFF",
+   "outcome": "network read",
+   "exit": "deliverable",
+   "calls": 1,
+   "errors": 0,
+   "stop_reasons": {
+    "end_turn": 1
+   },
+   "served": [
+    "claude-sonnet-5"
+   ],
+   "service_tier": [
+    "standard"
+   ],
+   "inference_geo": [
+    "global"
+   ],
+   "speed": [
+    "standard"
+   ],
+   "tokens": {
+    "input_uncached": 3291,
+    "cache_read": 0,
+    "cache_write_5m": 0,
+    "cache_write_1h": 0,
+    "output": 50411,
+    "thinking_in_output": 45539
+   },
+   "max_prompt_tokens_per_call": 3291,
+   "max_output_tokens_per_call": 50411,
+   "estimated_usd": 0.5107,
+   "seconds": {
+    "controller_process_wall": 578.9,
+    "usage_json_seconds_total": 577.9,
+    "sum_api_call_time": 577.9
+   },
+   "inputs_preserved": true,
+   "sdk_max_retries": 0,
+   "grid_images": {
+    "drawn": 0,
+    "skipped": 0
+   },
+   "network": {
+    "nodes": 74,
+    "edges": 78,
+    "kinds": {
+     "breaker": 29,
+     "bus": 8,
+     "disconnect": 8,
+     "junction": 5,
+     "terminal": 22,
+     "transformer": 2
+    },
+    "duplicate_ids": 0,
+    "dangling_edges": 0,
+    "self_loops": 0,
+    "duplicate_edges": 0,
+    "xy_missing_or_outside": 0,
+    "isolated_nodes": 0,
+    "connected_components": 1,
+    "network_json_sha256": "fafe91579d59e88691070f5a3106f4f312213d1b3b21459d59f42b00ebaa04ab"
+   },
+   "parse_report": {
+    "ok": true,
+    "stop": "end_turn",
+    "found_in": "fenced block",
+    "nodes": 74,
+    "edges": 78,
+    "problems": 0,
+    "coordinate_problems": 0
+   }
+  },
+  "tools_grid": {
+   "run": "factorial_benchmark1_sonnet5_tools_grid_20261106",
+   "display_title": "B1 · Sonnet 5 · Grid ON · Tools ON",
+   "outcome": "submitted",
+   "exit": "deliverable",
+   "calls": 53,
+   "errors": 0,
+   "stop_reasons": {
+    "tool_use": 53
+   },
+   "served": [
+    "claude-sonnet-5"
+   ],
+   "service_tier": [
+    "standard"
+   ],
+   "inference_geo": [
+    "global"
+   ],
+   "speed": [
+    "standard"
+   ],
+   "tokens": {
+    "input_uncached": 106,
+    "cache_read": 4022429,
+    "cache_write_5m": 742639,
+    "cache_write_1h": 0,
+    "output": 107587,
+    "thinking_in_output": 72230
+   },
+   "max_prompt_tokens_per_call": 174854,
+   "max_output_tokens_per_call": 8838,
+   "estimated_usd": 3.7372,
+   "seconds": {
+    "controller_process_wall": 1196.5,
+    "usage_json_seconds_total": 1175.8,
+    "sum_api_call_time": 1190.3
+   },
+   "inputs_preserved": true,
+   "sdk_max_retries": 0,
+   "grid_images": {
+    "drawn": 45,
+    "skipped": 0
+   },
+   "network": {
+    "nodes": 111,
+    "edges": 130,
+    "kinds": {
+     "breaker": 33,
+     "bus": 8,
+     "disconnect": 28,
+     "junction": 22,
+     "terminal": 18,
+     "transformer": 2
+    },
+    "duplicate_ids": 0,
+    "dangling_edges": 0,
+    "self_loops": 0,
+    "duplicate_edges": 0,
+    "xy_missing_or_outside": 0,
+    "isolated_nodes": 0,
+    "connected_components": 1,
+    "network_json_sha256": "6bae1e161758357362329b0bb0b33b0cb1953f5c5ade3a374b2f07ea1b32a869"
+   }
+  },
+  "tools_nogrid": {
+   "run": "factorial_benchmark1_sonnet5_tools_nogrid_20261106",
+   "display_title": "B1 · Sonnet 5 · Grid OFF · Tools ON",
+   "outcome": "submitted",
+   "exit": "deliverable",
+   "calls": 62,
+   "errors": 0,
+   "stop_reasons": {
+    "tool_use": 62
+   },
+   "served": [
+    "claude-sonnet-5"
+   ],
+   "service_tier": [
+    "standard"
+   ],
+   "inference_geo": [
+    "global"
+   ],
+   "speed": [
+    "standard"
+   ],
+   "tokens": {
+    "input_uncached": 124,
+    "cache_read": 5724195,
+    "cache_write_5m": 318406,
+    "cache_write_1h": 0,
+    "output": 104625,
+    "thinking_in_output": 76695
+   },
+   "max_prompt_tokens_per_call": 173232,
+   "max_output_tokens_per_call": 9330,
+   "estimated_usd": 2.9874,
+   "seconds": {
+    "controller_process_wall": 1217.2,
+    "usage_json_seconds_total": 1196.7,
+    "sum_api_call_time": 1211.5
+   },
+   "inputs_preserved": true,
+   "sdk_max_retries": 0,
+   "grid_images": {
+    "drawn": 0,
+    "skipped": 41
+   },
+   "network": {
+    "nodes": 83,
+    "edges": 102,
+    "kinds": {
+     "breaker": 14,
+     "bus": 8,
+     "disconnect": 19,
+     "junction": 22,
+     "terminal": 18,
+     "transformer": 2
+    },
+    "duplicate_ids": 0,
+    "dangling_edges": 0,
+    "self_loops": 0,
+    "duplicate_edges": 0,
+    "xy_missing_or_outside": 0,
+    "isolated_nodes": 0,
+    "connected_components": 1,
+    "network_json_sha256": "6da98590ff5c5cd3991841da27ee10c16216877c578e3f76373ef7d32f7a0c86"
+   }
+  }
+ },
+ "totals": {
+  "calls": 117,
+  "errors": 0,
+  "tokens": {
+   "input_uncached": 6783,
+   "cache_read": 9746624,
+   "cache_write_5m": 1061045,
+   "cache_write_1h": 0,
+   "output": 305167,
+   "thinking_in_output": 231831
+  },
+  "estimated_usd": 7.6672,
+  "estimated_usd_by_category": {
+   "input_uncached": 0.0136,
+   "cache_write_5m": 2.6526,
+   "cache_read": 1.9493,
+   "output": 3.0517
+  },
+  "controller_recorded_usd": 7.6673,
+  "usd_note": "independent recomputation from raw usage = launcher per-call sum; 7.6672 unrounded vs 7.6673 = sum of per-run 4-dp roundings",
+  "wall_seconds": {
+   "controller": 3467.4,
+   "sum_of_run_processes": 3467.3
+  }
+ },
+ "cost": {
+  "tariff_usd_per_mtok": {
+   "input": 2.0,
+   "cache_write_5m": 2.5,
+   "cache_write_1h": 4.0,
+   "cache_read": 0.2,
+   "output_incl_thinking": 10.0
+  },
+  "source": "https://platform.claude.com/docs/en/about-claude/pricing.md (retrieved 2026-11-06T21:21:40Z, sha256 5864b14c...; copy in tariff/)",
+  "tiers_observed": "all 117 responses service_tier standard, inference_geo global, speed standard; no long-context price for Sonnet 5 (largest prompt 174,854 tokens)",
+  "caveats": [
+   "estimate from reported usage, not the invoice",
+   "requests.jsonl does not record request/response IDs; reconcile with the Anthropic Console usage by model and time window",
+   "all cache writes reported as 5-minute (ephemeral_1h 0 in every response)",
+   "no-tools calls had no cache activity; tools calls are mostly cache reads/writes of the growing conversation"
+  ]
+ },
+ "consistency_vs_accuracy": {
+  "checked_consistency": "per network: unique ids, no dangling edges, self-loops or duplicate edges, one connected component, no isolated node, numeric x/y inside 1280x506 for every node; no-tools parse_report problems 0 and coordinate_problems 0; tools runs passed the graph gate and submitted",
+  "not_checked": "drawing accuracy: no GED, no reference correspondence, no type/voltage correction count, no engineer review. Node/edge counts are size only, not accuracy",
+  "reference_size_only": {
+   "nodes": 161,
+   "edges": 180,
+   "kinds": {
+    "breaker": 33,
+    "bus": 8,
+    "disconnect": 78,
+    "junction": 22,
+    "terminal": 18,
+    "transformer": 2
+   }
+  },
+  "note": "tools_grid and tools_nogrid share no node ids; different graphs"
+ },
+ "integrity": {
+  "protected_unchanged": true,
+  "source_unchanged": true,
+  "deleted_opus_first_attempt": "runs/factorial_benchmark1_opus5_tools_nogrid_20261105 absent; not listed by /api/runs; _retry1 listed",
+  "opus_gpt_records": "not modified"
+ },
+ "recording_gaps": [
+  "no request/response IDs in requests.jsonl",
+  "tools runs have no parse_report.json (submit path), as in the Opus and GPT factorials"
+ ],
+ "post_steps": {
+  "display": {
+   "file": "runs/_display.json",
+   "sha256_before": "4ce2fa7769e297646dfdd14107e802e9b06950a2999c15414c5d7c618ea79b8d",
+   "sha256_after": "7d99787e4215bec24a8932a1eb0fb2c5a7f77115529866fa8de2f9770fda0368",
+   "entries": "19 kept unchanged + 4 added, all visible -> 23 entries, 14 visible",
+   "method": "read-before-write hash guard, byte-identical re-render of old entries, temp file + os.replace",
+   "api_readback": "GET http://127.0.0.1:8600/api/runs/display inside reverent_cray: 23 entries, 14 visible, ignored 0, error null, 4 Sonnet titles exact; /api/runs lists the 4 Sonnet run IDs; graph endpoint tools_grid 111/130, notools_nogrid 74/78",
+   "server_restart": "none (nf.review.server PID 1987206, started 2026-11-06 19:40 server time, unchanged)"
+  }
+ }
+}

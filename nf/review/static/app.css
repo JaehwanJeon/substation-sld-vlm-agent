@@ -1,0 +1,315 @@
+/* The canvas page. A header of two rows -- the run and its state; then the editing
+   tools and the assessment settings, as two groups -- and the map filling the rest.
+   Every row wraps instead of overflowing, so nothing is cut off on a narrow window. */
+html, body { height: 100%; margin: 0; font: 14px system-ui, sans-serif; }
+body { display: flex; flex-direction: column; overflow-x: hidden; }
+header {
+  display: flex; flex-direction: column; flex-wrap: wrap; gap: 4px;
+  padding: 5px 12px; background: #1e2430; color: #dde; min-width: 0;
+}
+header .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; min-width: 0; }
+header .group { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; min-width: 0;
+                padding: 2px 8px 2px 0; }
+#bar-assess { border-left: 1px solid #3a4558; padding-left: 10px; }
+header .group-label { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: #789; }
+header .brand { font-weight: 600; white-space: nowrap; }
+header select { font: inherit; padding: 2px 6px; }
+#run { min-width: 8em; max-width: min(34em, 45vw); overflow: hidden; text-overflow: ellipsis;
+       white-space: nowrap; }
+#stats, #progress { color: #9ab; min-width: 0; overflow-wrap: anywhere; }
+#cursor { margin-left: auto; font-variant-numeric: tabular-nums; color: #9ab; white-space: nowrap; }
+#tools { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+#bar-assess button, #bar-assess select { font: inherit; }
+#tools button, #tools select, #panel button {
+  font: inherit; padding: 2px 10px; border: 1px solid #456; border-radius: 4px;
+  background: #2a3242; color: #dde; cursor: pointer;
+}
+#tools button.on { background: #3d6fd0; border-color: #3d6fd0; }
+#msg { color: #fc6; max-width: min(28em, 100%); overflow: hidden; text-overflow: ellipsis;
+       white-space: nowrap; }
+
+/* the edit panel for the selected element */
+#panel {
+  position: absolute; top: 8px; right: 12px; z-index: 1000; width: 220px;
+  max-height: calc(100% - 16px); overflow: auto;
+  background: #1e2430; color: #dde; border-radius: 8px; padding: 10px 12px;
+  display: flex; flex-direction: column; gap: 8px; box-shadow: 0 4px 18px rgba(0,0,0,.35);
+}
+#panel[hidden] { display: none; }
+#panel label { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+#panel input, #panel select { font: inherit; width: 130px; padding: 2px 4px; }
+#panel .row { display: flex; gap: 8px; justify-content: space-between; align-items: center; }
+#p-state { color: #9ab; font-size: 12px; }
+
+/* selection & connect-pending rings */
+.glyph.selected svg { filter: drop-shadow(0 0 3px #3d6fd0); }
+.glyph.pending  svg { filter: drop-shadow(0 0 4px #f80); }
+
+/* the launch dialog and the running-job chip */
+#new-run { font: inherit; padding: 2px 10px; border-radius: 4px; cursor: pointer;
+           background: #2c7a3f; color: #fff; border: 1px solid #2c7a3f; }
+#jobchip { display: inline-flex; gap: 6px; align-items: center; color: #fc6; }
+#jobchip[hidden] { display: none; }
+#job-stop { font: inherit; padding: 0 8px; border-radius: 4px; cursor: pointer;
+            background: #7a2c2c; color: #fff; border: 1px solid #7a2c2c; }
+#launch { border: none; border-radius: 10px; padding: 0;
+          box-shadow: 0 8px 32px rgba(0,0,0,.4); }
+#launch::backdrop { background: rgba(0,0,0,.45); }
+#launch form { display: flex; flex-direction: column; gap: 10px;
+               padding: 18px 20px; min-width: 340px; font: 14px system-ui, sans-serif; }
+#launch h3 { margin: 0 0 4px; }
+#launch label { display: flex; justify-content: space-between; gap: 10px; align-items: center; }
+#launch input, #launch select { font: inherit; width: 200px; padding: 3px 5px; }
+#launch .cost { margin: 0; color: #86400c; background: #fff3e0;
+                border-radius: 6px; padding: 6px 8px; font-size: 13px; }
+#launch .row { display: flex; justify-content: flex-end; gap: 8px; }
+#launch button { font: inherit; padding: 4px 14px; border-radius: 4px; cursor: pointer; }
+#launch .pick { display: inline-flex; gap: 4px; width: 200px; }
+#launch .pick select { flex: 1; min-width: 0; width: auto; }
+#l-models-refresh { padding: 0 6px !important; }
+#launch .models-note { margin: -4px 0 0; max-width: 340px; color: #555; font-size: 12px; }
+#launch .models-note.bad { color: #a11; }
+#revise { border: none; border-radius: 10px; padding: 0; box-shadow: 0 8px 32px rgba(0,0,0,.4); }
+#revise::backdrop { background: rgba(0,0,0,.45); }
+#revise form { display: flex; flex-direction: column; gap: 10px; padding: 18px 20px;
+               width: min(520px, 92vw); box-sizing: border-box; font: 14px system-ui, sans-serif; }
+#revise h3 { margin: 0 0 4px; }
+#revise label { display: flex; justify-content: space-between; gap: 10px; align-items: center; }
+#revise label.v-req { align-items: flex-start; }
+#revise input, #revise select { font: inherit; width: 240px; padding: 3px 5px; }
+#revise textarea { font: inherit; flex: 1; min-width: 0; padding: 4px 6px; resize: vertical; }
+#revise .pick { display: inline-flex; gap: 4px; width: 240px; }
+#revise .pick select { flex: 1; min-width: 0; width: auto; }
+#revise .cost { margin: 0; color: #86400c; background: #fff3e0; border-radius: 6px; padding: 6px 8px; font-size: 13px; }
+#revise .models-note { margin: -4px 0 0; color: #555; font-size: 12px; }
+#revise .models-note.bad { color: #a11; }
+#revise .row { display: flex; justify-content: flex-end; gap: 8px; }
+#revise button { font: inherit; padding: 4px 14px; border-radius: 4px; cursor: pointer; }
+#revise .v-status { margin: 0; font-size: 13px; color: #a11; }
+#revise .v-status:empty { display: none; }
+#v-check[hidden] { display: none; }
+#v-send { background: #b4541c; color: #fff; border: 1px solid #b4541c; }
+#v-send:disabled { opacity: .5; cursor: wait; }
+#revise-go { font: inherit; padding: 2px 10px; border: 1px solid #456; border-radius: 4px;
+             background: #2a3242; color: #dde; cursor: pointer; }
+#revise-go:disabled, #tools button:disabled, #tools select:disabled { opacity: .45; cursor: not-allowed; }
+#revstate { color: #f0b95e; min-width: 0; overflow-wrap: anywhere; }
+#revstate[hidden] { display: none; }
+#rev-restore { font: inherit; font-size: 12px; padding: 0 8px; border-radius: 4px; cursor: pointer;
+               background: #2a3242; color: #dde; border: 1px solid #456; }
+#rev-restore[hidden] { display: none; }
+#l-go { background: #2c7a3f; color: #fff; border: 1px solid #2c7a3f; }
+/* the run's report: read only, the model's words as plain text, scrolled inside the dialog */
+#report-go { font: inherit; padding: 2px 10px; border: 1px solid #456; border-radius: 4px;
+             background: #2a3242; color: #dde; cursor: pointer; }
+#report { border: none; border-radius: 10px; padding: 16px 20px; width: min(720px, 92vw);
+          max-height: 86vh; overflow: auto; box-sizing: border-box; box-shadow: 0 8px 32px rgba(0,0,0,.4);
+          font: 14px system-ui, sans-serif; }
+#report[open] { display: flex; flex-direction: column; gap: 8px; }
+#report::backdrop { background: rgba(0,0,0,.45); }
+#report .rep-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+#report h3 { margin: 0; }
+#rep-close { font: inherit; background: none; border: none; color: #555; cursor: pointer; padding: 0 6px; }
+#report .rep-what { margin: 0; color: #555; font-size: 12px; line-height: 1.45; }
+#report .rep-none { margin: 0; color: #86400c; background: #fff3e0; border-radius: 6px;
+                    padding: 6px 8px; font-size: 13px; }
+#report .rep-what:empty, #report .rep-none:empty { display: none; }
+#rep-text { margin: 0; flex: 0 1 auto; min-height: min(9em, 25vh); overflow: auto; white-space: pre-wrap;
+            overflow-wrap: anywhere; font: 13px/1.5 ui-monospace, Menlo, Consolas, monospace;
+            background: #f6f7f9; border: 1px solid #dde; border-radius: 6px; padding: 10px 12px; }
+#rep-text[hidden] { display: none; }
+/* what a run is doing, and the box it last cropped (app.js showProgress) */
+#progress { color: #fc6; }
+#progress:empty, #stats:empty, #msg:empty { display: none; }
+#progress.finished { color: #9c9; }
+#progress.error { color: #f88; }
+.croptag {
+  background: #e11d48; color: #fff; border: none; box-shadow: none;
+  padding: 0 4px; font: bold 11px/1.5 system-ui, sans-serif;
+}
+.croptag::before { display: none; }
+.live { font-size: 12px; }
+.live.on  { color: #4c4; }
+.live.off { color: #666; }
+/* The map and its panels share one box below the header, so a panel placed in it can
+   never reach under the header, however many rows the header wraps to. */
+#stage { flex: 1; position: relative; min-height: 0; overflow: hidden; }
+#map { position: absolute; inset: 0; background: #f4f4f2; }
+
+/* The drawing is a raster being inspected: when zoomed past 1:1, show its real
+   pixels instead of a blur — the same honesty as the model's "raster interpolation" */
+.leaflet-image-layer { image-rendering: pixelated; }
+
+/* ── the topology layer: fixed SCREEN size, whatever the zoom ──
+   NB: no `position` rule here. Leaflet anchors each marker with its own absolute
+   positioning; overriding it puts the icons into normal document flow, which stacked
+   every glyph below the last one and made them all drift against the drawing on zoom. */
+.glyph svg { display: block; overflow: visible; }
+
+/* under the pointer: thicker and blue, so a glyph in a crowded bay separates itself.
+   The stroke colour is inline on every path (it carries the review state), so the
+   override has to win on specificity — hence !important, the one place it is used. */
+.glyph { cursor: pointer; }
+.glyph:hover svg *, .glyph.hot svg * {
+  stroke: #3d6fd0 !important; stroke-width: 3 !important;
+}
+.nodelabel {
+  background: rgba(255,255,255,.82); border: none; box-shadow: none;
+  padding: 0 3px; font: 11px/1.5 system-ui, sans-serif; color: #123;
+}
+.nodelabel::before { display: none; }   /* no tooltip arrow */
+
+/* an element that just arrived over the live stream announces itself */
+@keyframes pop { 0% { transform: scale(2.2); opacity: .2; } 100% { transform: scale(1); opacity: 1; } }
+.glyph.fresh svg { animation: pop .6s ease-out; }
+
+/* ── the review stage: the two tables, and one element's row ────
+   The panel is the width of a published table row, not of a form: the expert is
+   comparing an assignment against CIGRE's own columns, so band, source and holes
+   have to fit without wrapping into nonsense. */
+#link-go, #tables-toggle {
+  font: inherit; padding: 2px 10px; border-radius: 4px; cursor: pointer;
+  background: #2a3242; color: #dde; border: 1px solid #456;
+}
+#link-go.busy { background: #7a5c2c; border-color: #7a5c2c; }
+#tables-toggle.on { background: #3d6fd0; border-color: #3d6fd0; }
+
+#tables {
+  position: absolute; top: 8px; right: 12px; z-index: 1000; width: 400px;
+  max-height: calc(100% - 16px); overflow: auto;
+  background: #1e2430; color: #dde; border-radius: 8px; padding: 10px 12px;
+  box-shadow: 0 4px 18px rgba(0,0,0,.35);
+}
+#tables[hidden] { display: none; }
+#tables .row { display: flex; justify-content: space-between; align-items: center; }
+#tables h4 { margin: 12px 0 4px; font-size: 12px; color: #9ab; font-weight: 600;
+             text-transform: uppercase; letter-spacing: .04em; }
+#tables-close { font: inherit; background: none; border: none; color: #9ab; cursor: pointer; }
+body.tables-open #panel { right: 424px; }
+
+.tlist { display: flex; flex-direction: column; gap: 2px; }
+.trow {
+  display: flex; gap: 6px; align-items: baseline; cursor: pointer;
+  padding: 3px 5px; border-radius: 4px; font-size: 12px; line-height: 1.35;
+  border: 1px solid transparent;
+}
+.trow:hover { background: #2a3242; }
+.trow.on { background: #26344d; border-color: #3d6fd0; }
+.trow .k { font-weight: 600; min-width: 116px; }
+.trow .b { color: #9ab; min-width: 96px; font-variant-numeric: tabular-nums; }
+.trow .n { color: #9ab; margin-left: auto; white-space: nowrap; }
+.trow .note { color: #7f8fa3; font-size: 11px; }
+
+.chip { font-size: 11px; padding: 0 6px; border-radius: 8px; background: #2a3242; color: #9ab; }
+.chip.ok      { background: #16371f; color: #7cd39a; }
+.chip.empty   { background: #4a3410; color: #f0b95e; }
+.chip.unlinked{ background: #4a1f1f; color: #f08a8a; }
+.chip.judged  { background: #2f2a4a; color: #b3a8f0; }
+.chip.differs { background: #4a1f1f; color: #f08a8a; }
+.chip.expert  { background: #14364a; color: #79c4ea; }
+
+#panel hr { border: none; border-top: 1px solid #34405a; margin: 2px 0; width: 100%; }
+#panel .muted { color: #9ab; font-size: 11px; }
+#panel .why { font-style: italic; line-height: 1.4; }
+#p-classpick { width: 130px; }
+
+/* the curve, drawn here rather than fetched from a plotting library */
+#t-curve svg { display: block; margin: 4px 0 2px; }
+#t-curve .cap { color: #9ab; font-size: 11px; }
+#t-curve .facts { font-size: 12px; line-height: 1.5; }
+#t-curve .facts b { color: #dde; }
+
+/* an element whose row carries no number: what the review stage exists to surface */
+.glyph.hole svg { filter: drop-shadow(0 0 4px #f0b95e); }
+.glyph.classhit svg { filter: drop-shadow(0 0 5px #7cd39a); }
+
+/* ── the compute stage ──────────────────────────────────────────
+   Bottom-left, opposite the tables: the curve is read against the drawing, not
+   instead of it, so neither panel is allowed to cover the other. */
+#submit-go, #compute-go {
+  font: inherit; padding: 2px 10px; border-radius: 4px; cursor: pointer;
+  background: #2a3242; color: #dde; border: 1px solid #456;
+}
+#submit-go.done { background: #2c7a3f; border-color: #2c7a3f; color: #fff; }
+#submit-go.stale { background: #7a5c2c; border-color: #7a5c2c; color: #fff; }
+#compute-go:disabled { opacity: .45; cursor: not-allowed; }
+#compute-go.busy { background: #7a5c2c; border-color: #7a5c2c; }
+#scenario { font: inherit; padding: 2px 4px; }
+
+/* Wide enough to read a curve off, not just to know one exists: the panel takes a
+   little over half the window and the plot fills whatever it is given. */
+#result {
+  position: absolute; left: 12px; bottom: 12px; z-index: 1000;
+  width: min(58vw, 860px); resize: horizontal; overflow: auto; min-width: 360px;
+  background: #1e2430; color: #dde; border-radius: 8px; padding: 10px 12px;
+  box-shadow: 0 4px 18px rgba(0,0,0,.35);
+}
+#result[hidden] { display: none; }
+#result .row { display: flex; justify-content: space-between; align-items: center; }
+#r-close { font: inherit; background: none; border: none; color: #9ab; cursor: pointer; }
+#r-toggle { display: flex; gap: 4px; margin: 6px 0 2px; }
+#r-toggle button {
+  font: inherit; font-size: 12px; padding: 1px 8px; border-radius: 4px; cursor: pointer;
+  background: #2a3242; color: #9ab; border: 1px solid #456;
+}
+#r-toggle button.on { background: #3d6fd0; border-color: #3d6fd0; color: #fff; }
+#r-plot svg { display: block; margin: 4px 0; width: 100%; height: auto; }
+/* a curve swept before the latest change: still shown, never mistaken for the current one */
+#result.stale #r-title { color: #f0b95e; }
+#result.stale #r-plot { opacity: .45; }
+#result .cap { color: #9ab; font-size: 11px; line-height: 1.5; }
+#result { max-height: calc(100% - 24px); max-width: calc(100% - 24px); box-sizing: border-box; }
+/* the pair matrix: a fixed 0..1 scale; not-applicable cells hatched, never a colour of the scale */
+#r-matrix[hidden], #r-curve-view[hidden] { display: none; }
+#r-matrix .m-im { display: flex; gap: 8px; align-items: center; font-size: 12px; margin: 6px 0; }
+#m-im { flex: 1; min-width: 120px; }
+#m-im-val { font-variant-numeric: tabular-nums; min-width: 9em; }
+#m-plot svg { display: block; max-width: 100%; height: auto; }
+#m-plot svg rect.cell { cursor: crosshair; }
+#m-plot svg rect.cell.on { stroke: #fff; stroke-width: 2; }
+#r-matrix .m-read { font-size: 12px; min-height: 1.5em; font-variant-numeric: tabular-nums; }
+#r-matrix .m-none { font-size: 13px; color: #f0b95e; margin: 8px 0; }
+#result.stale #m-plot { opacity: .45; }
+
+/* what blocks Compute: a list, and an outer ring on the drawing for each element in it */
+#blockers-go { font: inherit; padding: 2px 10px; border-radius: 4px; cursor: pointer;
+               background: #5a2440; color: #ffd6e7; border: 1px solid #c2417a; }
+#blockers-go[hidden] { display: none; }
+#blockers {
+  position: absolute; top: 8px; left: 12px; z-index: 1001; width: min(400px, calc(100% - 24px));
+  max-height: calc(55% - 16px); overflow: auto; box-sizing: border-box;
+  background: #1e2430; color: #dde; border-radius: 8px; padding: 10px 12px;
+  box-shadow: 0 4px 18px rgba(0,0,0,.35); display: flex; flex-direction: column; gap: 6px;
+}
+#blockers[hidden] { display: none; }
+#blockers .row { display: flex; justify-content: space-between; align-items: center; }
+#b-close { font: inherit; background: none; border: none; color: #9ab; cursor: pointer; }
+#blockers .b-show { font-size: 12px; color: #9ab; display: flex; gap: 6px; align-items: center; }
+.b-list { display: flex; flex-direction: column; gap: 2px; }
+.b-row { font-size: 12px; line-height: 1.4; padding: 3px 6px; border-radius: 4px; cursor: pointer;
+         border-left: 3px solid #c2417a; background: #242b38; }
+.b-row:hover, .b-row.on { background: #34405a; }
+.b-row b { color: #fff; }
+.b-row .why { color: #f7a8c8; }
+.b-row .has { color: #9ab; }
+path.blockring { pointer-events: none; }
+
+/* the minimised / closed result panel: one small bar at the stage's bottom-left */
+#results-bar { position: absolute; left: 12px; bottom: 12px; z-index: 1000;
+               max-width: min(420px, calc(100% - 24px)); overflow: hidden; text-overflow: ellipsis;
+               white-space: nowrap; font: 12px system-ui, sans-serif; padding: 4px 10px;
+               border-radius: 6px; cursor: pointer; background: #1e2430; color: #dde;
+               border: 1px solid #456; box-shadow: 0 2px 10px rgba(0,0,0,.35); }
+#results-bar[hidden] { display: none; }
+#results-bar.stale { color: #f0b95e; }
+#result .r-win { display: inline-flex; gap: 2px; }
+#r-min { font: inherit; background: none; border: none; color: #9ab; cursor: pointer; padding: 0 6px; }
+
+/* one pair's curve: its Monte Carlo points, and its lognormal fit when one is accepted */
+#m-pair[hidden] { display: none; }
+#m-pair .row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+#m-back { font: inherit; font-size: 12px; padding: 1px 8px; border-radius: 4px; cursor: pointer;
+          background: #2a3242; color: #dde; border: 1px solid #456; }
+#m-pair-plot svg { display: block; width: 100%; height: auto; margin: 4px 0; }
+#m-pair .m-fn { font: 14px/1.6 "DejaVu Serif", Georgia, serif; color: #fff; }
+#m-pair .m-fn .warn, #m-pair .cap .warn { color: #f0b95e; font: 12px system-ui, sans-serif; }

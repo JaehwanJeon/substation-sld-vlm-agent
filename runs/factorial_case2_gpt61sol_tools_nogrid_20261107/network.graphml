@@ -1,0 +1,629 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="approved" attr.type="boolean" />
+  <key id="d5" for="node" attr.name="approved" attr.type="boolean" />
+  <key id="d4" for="node" attr.name="voltage_kv" attr.type="long" />
+  <key id="d3" for="node" attr.name="y" attr.type="long" />
+  <key id="d2" for="node" attr.name="x" attr.type="long" />
+  <key id="d1" for="node" attr.name="label" attr.type="string" />
+  <key id="d0" for="node" attr.name="kind" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="b500n">
+      <data key="d0">bus</data>
+      <data key="d1">500kV NORTH BUS</data>
+      <data key="d2">467</data>
+      <data key="d3">1030</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="b500s">
+      <data key="d0">bus</data>
+      <data key="d1">500kV SOUTH BUS</data>
+      <data key="d2">1319</data>
+      <data key="d3">1030</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="j500t1">
+      <data key="d0">junction</data>
+      <data key="d1" />
+      <data key="d2">1027</data>
+      <data key="d3">832</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d500u1">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">530</data>
+      <data key="d3">832</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d500u2">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">1266</data>
+      <data key="d3">832</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="j500line">
+      <data key="d0">junction</data>
+      <data key="d1" />
+      <data key="d2">750</data>
+      <data key="d3">1406</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="j500t2">
+      <data key="d0">junction</data>
+      <data key="d1" />
+      <data key="d2">1027</data>
+      <data key="d3">1406</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="tIV">
+      <data key="d0">terminal</data>
+      <data key="d1">500kV T/L TO IMPERIAL VALLEY</data>
+      <data key="d2">263</data>
+      <data key="d3">1331</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="jscL">
+      <data key="d0">junction</data>
+      <data key="d1" />
+      <data key="d2">353</data>
+      <data key="d3">1331</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="jscR">
+      <data key="d0">junction</data>
+      <data key="d1" />
+      <data key="d2">411</data>
+      <data key="d3">1331</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="jscBL">
+      <data key="d0">junction</data>
+      <data key="d1" />
+      <data key="d2">353</data>
+      <data key="d3">1395</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="jscBR">
+      <data key="d0">junction</data>
+      <data key="d1" />
+      <data key="d2">411</data>
+      <data key="d3">1395</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="dscUL">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">353</data>
+      <data key="d3">1302</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="dscUR">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">411</data>
+      <data key="d3">1302</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="dscBL">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">353</data>
+      <data key="d3">1364</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="dscBR">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">411</data>
+      <data key="d3">1364</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="cscU">
+      <data key="d0">breaker</data>
+      <data key="d1" />
+      <data key="d2">382</data>
+      <data key="d3">1280</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="cscB">
+      <data key="d0">breaker</data>
+      <data key="d1" />
+      <data key="d2">382</data>
+      <data key="d3">1427</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d500b1">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">494</data>
+      <data key="d3">1406</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="c500b1">
+      <data key="d0">breaker</data>
+      <data key="d1" />
+      <data key="d2">612</data>
+      <data key="d3">1406</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d500b2">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">719</data>
+      <data key="d3">1406</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d500b3">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">770</data>
+      <data key="d3">1406</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="c500b2">
+      <data key="d0">breaker</data>
+      <data key="d1" />
+      <data key="d2">888</data>
+      <data key="d3">1406</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d500b4">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">1003</data>
+      <data key="d3">1406</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d500b5">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">1050</data>
+      <data key="d3">1406</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="c500b3">
+      <data key="d0">breaker</data>
+      <data key="d1" />
+      <data key="d2">1167</data>
+      <data key="d3">1406</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d500b6">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">1292</data>
+      <data key="d3">1406</data>
+      <data key="d4">500</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="b230n">
+      <data key="d0">bus</data>
+      <data key="d1">230kV NORTH BUS</data>
+      <data key="d2">2099</data>
+      <data key="d3">1110</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="b230s">
+      <data key="d0">bus</data>
+      <data key="d1">230kV SOUTH BUS</data>
+      <data key="d2">3037</data>
+      <data key="d3">1110</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="j230t1">
+      <data key="d0">junction</data>
+      <data key="d1" />
+      <data key="d2">2426</data>
+      <data key="d3">769</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="j230l2">
+      <data key="d0">junction</data>
+      <data key="d1" />
+      <data key="d2">2729</data>
+      <data key="d3">769</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="tSC2">
+      <data key="d0">terminal</data>
+      <data key="d1">230kV T/L TO SYCAMORE CANYON #2</data>
+      <data key="d2">2926</data>
+      <data key="d3">661</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d230u1">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">2153</data>
+      <data key="d3">769</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="c230u1">
+      <data key="d0">breaker</data>
+      <data key="d1" />
+      <data key="d2">2269</data>
+      <data key="d3">769</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d230u2">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">2390</data>
+      <data key="d3">769</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d230u3">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">2461</data>
+      <data key="d3">769</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="c230u2">
+      <data key="d0">breaker</data>
+      <data key="d1" />
+      <data key="d2">2579</data>
+      <data key="d3">769</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d230u4">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">2696</data>
+      <data key="d3">769</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d230u5">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">2761</data>
+      <data key="d3">769</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="c230u3">
+      <data key="d0">breaker</data>
+      <data key="d1" />
+      <data key="d2">2877</data>
+      <data key="d3">769</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d230u6">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">2997</data>
+      <data key="d3">769</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="j230t2">
+      <data key="d0">junction</data>
+      <data key="d1" />
+      <data key="d2">2425</data>
+      <data key="d3">1481</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="j230l1">
+      <data key="d0">junction</data>
+      <data key="d1" />
+      <data key="d2">2729</data>
+      <data key="d3">1481</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="tSC1">
+      <data key="d0">terminal</data>
+      <data key="d1">230kV T/L TO SYCAMORE CANYON #1</data>
+      <data key="d2">2926</data>
+      <data key="d3">1373</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d230b1">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">2154</data>
+      <data key="d3">1481</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="c230b1">
+      <data key="d0">breaker</data>
+      <data key="d1" />
+      <data key="d2">2269</data>
+      <data key="d3">1481</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d230b2">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">2391</data>
+      <data key="d3">1481</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d230b3">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">2461</data>
+      <data key="d3">1481</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="c230b2">
+      <data key="d0">breaker</data>
+      <data key="d1" />
+      <data key="d2">2580</data>
+      <data key="d3">1481</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d230b4">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">2699</data>
+      <data key="d3">1481</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d230b5">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">2761</data>
+      <data key="d3">1481</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="c230b3">
+      <data key="d0">breaker</data>
+      <data key="d1" />
+      <data key="d2">2877</data>
+      <data key="d3">1481</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="d230b6">
+      <data key="d0">disconnect</data>
+      <data key="d1" />
+      <data key="d2">2998</data>
+      <data key="d3">1481</data>
+      <data key="d4">230</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="tr1">
+      <data key="d0">transformer</data>
+      <data key="d1">500/230-12kV AUTO TRANSFORMER #1</data>
+      <data key="d2">1744</data>
+      <data key="d3">678</data>
+      <data key="d4">0</data>
+      <data key="d5">False</data>
+    </node>
+    <node id="tr2">
+      <data key="d0">transformer</data>
+      <data key="d1">500/230-12kV AUTO TRANSFORMER #2</data>
+      <data key="d2">1744</data>
+      <data key="d3">1365</data>
+      <data key="d4">0</data>
+      <data key="d5">False</data>
+    </node>
+    <edge source="b500n" target="d500u1">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="b500n" target="d500b1">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="b500s" target="d500u2">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="b500s" target="d500b6">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j500t1" target="d500u1">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j500t1" target="d500u2">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j500t1" target="tr1">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j500line" target="jscR">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j500line" target="d500b2">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j500line" target="d500b3">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j500t2" target="d500b4">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j500t2" target="d500b5">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j500t2" target="tr2">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="tIV" target="jscL">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="jscL" target="dscUL">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="jscL" target="dscBL">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="jscR" target="dscUR">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="jscR" target="dscBR">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="jscBL" target="dscBL">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="jscBL" target="jscBR">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="jscBL" target="cscB">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="jscBR" target="dscBR">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="jscBR" target="cscB">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="dscUL" target="cscU">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="dscUR" target="cscU">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="d500b1" target="c500b1">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="c500b1" target="d500b2">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="d500b3" target="c500b2">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="c500b2" target="d500b4">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="d500b5" target="c500b3">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="c500b3" target="d500b6">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="b230n" target="d230u1">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="b230n" target="d230b1">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="b230s" target="d230u6">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="b230s" target="d230b6">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j230t1" target="tr1">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j230t1" target="d230u2">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j230t1" target="d230u3">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j230l2" target="d230u4">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j230l2" target="d230u5">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j230l2" target="tSC2">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="d230u1" target="c230u1">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="c230u1" target="d230u2">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="d230u3" target="c230u2">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="c230u2" target="d230u4">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="d230u5" target="c230u3">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="c230u3" target="d230u6">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j230t2" target="tr2">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j230t2" target="d230b2">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j230t2" target="d230b3">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j230l1" target="d230b4">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j230l1" target="d230b5">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="j230l1" target="tSC1">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="d230b1" target="c230b1">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="c230b1" target="d230b2">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="d230b3" target="c230b2">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="c230b2" target="d230b4">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="d230b5" target="c230b3">
+      <data key="d6">False</data>
+    </edge>
+    <edge source="c230b3" target="d230b6">
+      <data key="d6">False</data>
+    </edge>
+  </graph>
+</graphml>

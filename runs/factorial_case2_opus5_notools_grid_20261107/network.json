@@ -1,0 +1,674 @@
+{
+  "nodes": [
+    {
+      "id": "bus500n",
+      "kind": "bus",
+      "label": "500KV NORTH BUS",
+      "x": 423,
+      "y": 822,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "bus500s",
+      "kind": "bus",
+      "label": "500KV SOUTH BUS",
+      "x": 1265,
+      "y": 822,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "t_iv",
+      "kind": "terminal",
+      "label": "500KV T/L TO IMPERIAL VALLEY",
+      "x": 238,
+      "y": 1310,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "ds_iv1",
+      "kind": "disconnect",
+      "label": "",
+      "x": 299,
+      "y": 1273,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "ds_iv2",
+      "kind": "disconnect",
+      "label": "",
+      "x": 393,
+      "y": 1273,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "ds_b1_1",
+      "kind": "disconnect",
+      "label": "",
+      "x": 475,
+      "y": 1384,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "cb_b1_1",
+      "kind": "breaker",
+      "label": "",
+      "x": 576,
+      "y": 1384,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "ds_b1_2",
+      "kind": "disconnect",
+      "label": "",
+      "x": 677,
+      "y": 1384,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "j_b1_iv",
+      "kind": "junction",
+      "label": "",
+      "x": 710,
+      "y": 1384,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "ds_b1_3",
+      "kind": "disconnect",
+      "label": "",
+      "x": 734,
+      "y": 1384,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "cb_b1_2",
+      "kind": "breaker",
+      "label": "",
+      "x": 834,
+      "y": 1384,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "ds_b1_4",
+      "kind": "disconnect",
+      "label": "",
+      "x": 938,
+      "y": 1384,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "j_b1_t2",
+      "kind": "junction",
+      "label": "",
+      "x": 984,
+      "y": 1384,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "ds_b1_5",
+      "kind": "disconnect",
+      "label": "",
+      "x": 1025,
+      "y": 1384,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "cb_b1_3",
+      "kind": "breaker",
+      "label": "",
+      "x": 1115,
+      "y": 1384,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "ds_b1_6",
+      "kind": "disconnect",
+      "label": "",
+      "x": 1224,
+      "y": 1384,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "ds_b2_1",
+      "kind": "disconnect",
+      "label": "",
+      "x": 503,
+      "y": 814,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "j_b2_t1",
+      "kind": "junction",
+      "label": "",
+      "x": 984,
+      "y": 814,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "ds_b2_2",
+      "kind": "disconnect",
+      "label": "",
+      "x": 1199,
+      "y": 814,
+      "voltage_kv": 500,
+      "by": "model"
+    },
+    {
+      "id": "xfmr1",
+      "kind": "transformer",
+      "label": "500/230-12KV AUTO TRANSFORMER #1",
+      "x": 1547,
+      "y": 682,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "xfmr2",
+      "kind": "transformer",
+      "label": "500/230-12KV AUTO TRANSFORMER #2",
+      "x": 1547,
+      "y": 1360,
+      "voltage_kv": null,
+      "by": "model"
+    },
+    {
+      "id": "bus230n",
+      "kind": "bus",
+      "label": "230KV NORTH BUS",
+      "x": 2039,
+      "y": 1070,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "bus230s",
+      "kind": "bus",
+      "label": "230KV SOUTH BUS",
+      "x": 2964,
+      "y": 1070,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "ds_u1",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2102,
+      "y": 748,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "cb_u1",
+      "kind": "breaker",
+      "label": "",
+      "x": 2206,
+      "y": 748,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "ds_u2",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2308,
+      "y": 748,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "j_u_t1",
+      "kind": "junction",
+      "label": "",
+      "x": 2362,
+      "y": 748,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "ds_u3",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2411,
+      "y": 748,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "cb_u2",
+      "kind": "breaker",
+      "label": "",
+      "x": 2509,
+      "y": 748,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "ds_u4",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2607,
+      "y": 748,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "j_u_syc2",
+      "kind": "junction",
+      "label": "",
+      "x": 2672,
+      "y": 748,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "ds_u5",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2721,
+      "y": 748,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "cb_u3",
+      "kind": "breaker",
+      "label": "",
+      "x": 2811,
+      "y": 748,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "ds_u6",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2914,
+      "y": 748,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "t_syc2",
+      "kind": "terminal",
+      "label": "230KV T/L TO SYCAMORE CANYON #2",
+      "x": 2835,
+      "y": 640,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "ds_l1",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2102,
+      "y": 1426,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "cb_l1",
+      "kind": "breaker",
+      "label": "",
+      "x": 2206,
+      "y": 1426,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "ds_l2",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2308,
+      "y": 1426,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "j_l_t2",
+      "kind": "junction",
+      "label": "",
+      "x": 2362,
+      "y": 1426,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "ds_l3",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2411,
+      "y": 1426,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "cb_l2",
+      "kind": "breaker",
+      "label": "",
+      "x": 2509,
+      "y": 1426,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "ds_l4",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2607,
+      "y": 1426,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "j_l_syc1",
+      "kind": "junction",
+      "label": "",
+      "x": 2672,
+      "y": 1426,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "ds_l5",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2721,
+      "y": 1426,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "cb_l3",
+      "kind": "breaker",
+      "label": "",
+      "x": 2811,
+      "y": 1426,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "ds_l6",
+      "kind": "disconnect",
+      "label": "",
+      "x": 2914,
+      "y": 1426,
+      "voltage_kv": 230,
+      "by": "model"
+    },
+    {
+      "id": "t_syc1",
+      "kind": "terminal",
+      "label": "230KV T/L TO SYCAMORE CANYON #1",
+      "x": 2835,
+      "y": 1326,
+      "voltage_kv": 230,
+      "by": "model"
+    }
+  ],
+  "edges": [
+    {
+      "a": "bus500n",
+      "b": "ds_b1_1",
+      "by": "model"
+    },
+    {
+      "a": "ds_b1_1",
+      "b": "cb_b1_1",
+      "by": "model"
+    },
+    {
+      "a": "cb_b1_1",
+      "b": "ds_b1_2",
+      "by": "model"
+    },
+    {
+      "a": "ds_b1_2",
+      "b": "j_b1_iv",
+      "by": "model"
+    },
+    {
+      "a": "j_b1_iv",
+      "b": "ds_b1_3",
+      "by": "model"
+    },
+    {
+      "a": "ds_b1_3",
+      "b": "cb_b1_2",
+      "by": "model"
+    },
+    {
+      "a": "cb_b1_2",
+      "b": "ds_b1_4",
+      "by": "model"
+    },
+    {
+      "a": "ds_b1_4",
+      "b": "j_b1_t2",
+      "by": "model"
+    },
+    {
+      "a": "j_b1_t2",
+      "b": "ds_b1_5",
+      "by": "model"
+    },
+    {
+      "a": "ds_b1_5",
+      "b": "cb_b1_3",
+      "by": "model"
+    },
+    {
+      "a": "cb_b1_3",
+      "b": "ds_b1_6",
+      "by": "model"
+    },
+    {
+      "a": "ds_b1_6",
+      "b": "bus500s",
+      "by": "model"
+    },
+    {
+      "a": "bus500n",
+      "b": "ds_b2_1",
+      "by": "model"
+    },
+    {
+      "a": "ds_b2_1",
+      "b": "j_b2_t1",
+      "by": "model"
+    },
+    {
+      "a": "j_b2_t1",
+      "b": "ds_b2_2",
+      "by": "model"
+    },
+    {
+      "a": "ds_b2_2",
+      "b": "bus500s",
+      "by": "model"
+    },
+    {
+      "a": "t_iv",
+      "b": "ds_iv1",
+      "by": "model"
+    },
+    {
+      "a": "ds_iv1",
+      "b": "ds_iv2",
+      "by": "model"
+    },
+    {
+      "a": "ds_iv2",
+      "b": "j_b1_iv",
+      "by": "model"
+    },
+    {
+      "a": "xfmr1",
+      "b": "j_b2_t1",
+      "by": "model"
+    },
+    {
+      "a": "xfmr2",
+      "b": "j_b1_t2",
+      "by": "model"
+    },
+    {
+      "a": "xfmr1",
+      "b": "j_u_t1",
+      "by": "model"
+    },
+    {
+      "a": "xfmr2",
+      "b": "j_l_t2",
+      "by": "model"
+    },
+    {
+      "a": "bus230n",
+      "b": "ds_u1",
+      "by": "model"
+    },
+    {
+      "a": "ds_u1",
+      "b": "cb_u1",
+      "by": "model"
+    },
+    {
+      "a": "cb_u1",
+      "b": "ds_u2",
+      "by": "model"
+    },
+    {
+      "a": "ds_u2",
+      "b": "j_u_t1",
+      "by": "model"
+    },
+    {
+      "a": "j_u_t1",
+      "b": "ds_u3",
+      "by": "model"
+    },
+    {
+      "a": "ds_u3",
+      "b": "cb_u2",
+      "by": "model"
+    },
+    {
+      "a": "cb_u2",
+      "b": "ds_u4",
+      "by": "model"
+    },
+    {
+      "a": "ds_u4",
+      "b": "j_u_syc2",
+      "by": "model"
+    },
+    {
+      "a": "j_u_syc2",
+      "b": "ds_u5",
+      "by": "model"
+    },
+    {
+      "a": "ds_u5",
+      "b": "cb_u3",
+      "by": "model"
+    },
+    {
+      "a": "cb_u3",
+      "b": "ds_u6",
+      "by": "model"
+    },
+    {
+      "a": "ds_u6",
+      "b": "bus230s",
+      "by": "model"
+    },
+    {
+      "a": "t_syc2",
+      "b": "j_u_syc2",
+      "by": "model"
+    },
+    {
+      "a": "bus230n",
+      "b": "ds_l1",
+      "by": "model"
+    },
+    {
+      "a": "ds_l1",
+      "b": "cb_l1",
+      "by": "model"
+    },
+    {
+      "a": "cb_l1",
+      "b": "ds_l2",
+      "by": "model"
+    },
+    {
+      "a": "ds_l2",
+      "b": "j_l_t2",
+      "by": "model"
+    },
+    {
+      "a": "j_l_t2",
+      "b": "ds_l3",
+      "by": "model"
+    },
+    {
+      "a": "ds_l3",
+      "b": "cb_l2",
+      "by": "model"
+    },
+    {
+      "a": "cb_l2",
+      "b": "ds_l4",
+      "by": "model"
+    },
+    {
+      "a": "ds_l4",
+      "b": "j_l_syc1",
+      "by": "model"
+    },
+    {
+      "a": "j_l_syc1",
+      "b": "ds_l5",
+      "by": "model"
+    },
+    {
+      "a": "ds_l5",
+      "b": "cb_l3",
+      "by": "model"
+    },
+    {
+      "a": "cb_l3",
+      "b": "ds_l6",
+      "by": "model"
+    },
+    {
+      "a": "ds_l6",
+      "b": "bus230s",
+      "by": "model"
+    },
+    {
+      "a": "t_syc1",
+      "b": "j_l_syc1",
+      "by": "model"
+    }
+  ]
+}

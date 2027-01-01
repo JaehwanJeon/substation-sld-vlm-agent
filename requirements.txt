@@ -1,0 +1,12 @@
+numpy
+scipy
+matplotlib
+pillow
+networkx
+pydantic
+anthropic
+openai
+fastapi
+uvicorn
+python-multipart
+cairosvg

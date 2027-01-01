@@ -1,0 +1,21 @@
+Scope: connectivity between external line terminals only. Three terminals found: 500kV T/L to Imperial Valley (left), 230kV T/L to Sycamore Canyon #1 and #2 (right). All three end up in one connected component (graph check passed), which is expected since the 500kV and 230kV sides are linked only through the two autotransformers.
+
+What I modeled:
+- 500kV North Bus and 500kV South Bus, and 230kV North Bus and 230kV South Bus, each as one continuous bus net (verified each is an unbroken vertical line the full height of the drawing, with no section breaks).
+- Imperial Valley terminal feeds a dual-path switching cluster (junctions J2/J3) to the 500kV North Bus: a top path (disconnect-breaker-disconnect) and a bottom path (disconnect into junction A, then two parallel branches to junction B — a multi-break disconnect switch and a breaker — then disconnect to J3). Both paths run in parallel between J2 and J3.
+- 500kV North↔South bus ties: Bay 2 uses a simple 2-disconnect tie (with an instrument-only mid tap, no line); Bay 1 uses a 3-breaker tie (two mid taps, both instrument-only, no line).
+- Two autotransformers (500/230/12kV), each modeled as a single two-winding transformer device connecting 500kV South Bus to 230kV North Bus directly (the drawing shows no switchgear between a transformer's H1/X1 bushings and its bus — the switching is on the bus-tie strings instead).
+- 230kV North↔South bus ties: Bay 2 and Bay 1 each use a 3-breaker breaker-and-a-half-like string with two mid taps; in each string one mid tap feeds a Sycamore Canyon terminal (the other mid tap is instrument-only, no line), matching the drawing exactly.
+
+Excluded from the model (per scope — not needed for line-terminal connectivity, and matching the "measurement/telemetry/shunt" exclusion):
+- Lightning arresters (LA), CVTs, CTs — all shunt/instrument taps to ground.
+- Wave-trap-like coil symbols strung along many of the horizontal runs — treated as plain conductor (they do not isolate), not placed as separate nodes.
+- Each transformer's tertiary (12kV delta) winding, its "SPARE" winding, and the station-service transformers and 4×45MVAR / 69MVAR shunt reactor banks hanging off it — all dead-end loads/shunts that don't reach another external terminal.
+
+Uncertain / would want a second look:
+1. The "bypass" element in the Imperial Valley bottom path (node n15, labeled "bypass disconnect") — drawn as a row of three chevron/break symbols in series between junctions A and B, in parallel with a breaker (n16). I interpreted it as a multi-break EHV disconnect switch (common at 500kV for insulation reasons) rather than a current-transformer or wave-trap bank, based on its visual similarity to other disconnect symbols elsewhere in the drawing and because a permanently-conducting element in parallel with a breaker would defeat the breaker's purpose. If it is in fact just instrumentation (e.g. CTs), it should be removed and the two junctions merged, but I kept the distinct element to err on the side of faithfulness given the ambiguity.
+2. Exact pixel placement of some disconnect/breaker centers in the long breaker-and-a-half strings is interpolated/estimated between measured anchor points (bus crossings, junction taps) rather than individually re-measured for every single symbol; visual spot-checks via view_network confirmed good alignment on all checked groups, but a few interior symbols in the longer strings were positioned by consistent spacing rather than individual re-measurement.
+3. I assumed the two "mid taps" in each bus-tie / breaker-and-a-half string that only show a CVT/LA/CT drop (no outgoing line) are genuinely dead-end instrument points with no further circuit, based on what's visible in the crops; nothing else emerged from those points within the cropped regions I inspected.
+4. Bus label text was read as "500KV NORTH BUS" / "500KV SOUTH BUS" / "230KV NORTH BUS" / "230KV SOUTH BUS" (no suffix like "#2" found on close inspection, despite an early guess otherwise).
+
+Everything else (bus segmentation, transformer-to-bus connections, breaker/disconnect chains, and the two line taps that do go out to Sycamore Canyon #1/#2) was traced directly and confidently from sharp crops of the drawing.
